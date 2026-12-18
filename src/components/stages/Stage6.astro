@@ -2,9 +2,10 @@
 import StageSection from '../StageSection.astro';
 import ExampleCard from '../ExampleCard.astro';
 import { countRule, examples, products } from '../../lib/results';
+import enrichment from '../../../data/generated/stage6-enrichment.json';
 
 const parent = examples(6, ['ai-generate-copy'], { skip: (p) => p.issues.length > 0 })[0];
-// A variant of the same parent, so the derivation is visible.
+// A variant of the same parent, so the inheritance is visible.
 const variant = examples(6, ['derive-from-parent-copy'], {
   skip: (p) => p.issues.length > 0 || p.final.parent_sku !== parent.sku,
 }).map((e) => ({
@@ -14,9 +15,11 @@ const variant = examples(6, ['derive-from-parent-copy'], {
 const p = products.find((x) => x.row === parent.row)!.final;
 const title = String(p.meta_title);
 const desc = String(p.meta_description);
+const sources = (enrichment as Record<string, { sources: string[] }>)[parent.sku]?.sources ?? [];
 // Magento builds the URL key from the product name.
 const urlKey = String(p.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const generatedCount = products.filter((x) => x.stages.some((s) => s.changes.some((c) => c.rules.includes('ai-generate-copy')))).length;
+const parentCount = products.filter((x) => x.stages.some((s) => s.changes.some((c) => c.rules.includes('ai-generate-copy')))).length;
+const variantCount = products.filter((x) => x.stages.some((s) => s.changes.some((c) => c.rules.includes('derive-from-parent-copy')))).length;
 
 const meters = [
   { label: 'Meta-Titel', len: title.length, max: 60 },
@@ -27,7 +30,7 @@ const meters = [
 <StageSection
   n={6}
   kinds={['KI']}
-  result={`${generatedCount} Hauptprodukte mit generierten Texten, ${countRule(6, 'derive-from-parent-copy') / 4} Varianten davon abgeleitet`}
+  result={`${parentCount} Hauptprodukte mit generierten Texten, ${variantCount} Varianten erben sie · ${countRule(6, 'ai-generate-copy')} Felder geschrieben`}
 >
   <Fragment slot="source">
     Meta-Titel, Meta-Beschreibung, Keywords und Kurzbeschreibung sind im Export bei jedem einzelnen Produkt leer. Diese
@@ -35,11 +38,25 @@ const meters = [
     Suchergebnissen von Google.
   </Fragment>
   <Fragment slot="why">
-    Die Texte entstehen erst jetzt, aus Name, bereinigter Kategorie, Material und Beschreibung. Aus Rohdaten
-    geschrieben, stünde dort „Sweatshits“ oder ein falsches Material. Die KI darf nur behaupten, was in der Beschreibung
-    steht. Das Skript prüft die Längen, die Suchmaschinen anzeigen, und überschreibt nie vorhandene Texte. Varianten
-    übernehmen den Text ihres Hauptprodukts und bekommen nur einen eigenen Titel.
+    Die Texte entstehen erst jetzt, aus Name, bereinigter Kategorie, Material und der vorhandenen Beschreibung. Aus
+    Rohdaten geschrieben, stünde dort „Sweatshits“ oder ein falsches Material. Das Skript prüft die Längen, die
+    Suchmaschinen anzeigen, und überschreibt nie vorhandene Texte. Geschrieben wird nur auf Ebene der Hauptprodukte,
+    die Varianten erben die Texte.
   </Fragment>
+
+  <aside class="reveal rounded-xl border-2 border-ai/30 bg-ai-bg p-4 sm:p-5" aria-labelledby="verankert">
+    <h3 id="verankert" class="text-lg font-bold text-ai">Nichts erfunden</h3>
+    <p class="mt-2 leading-relaxed">
+      Jeder Text basiert auf der vorhandenen Produktbeschreibung und erfindet keine Merkmale. Steht dort nichts von
+      wasserdicht, steht es auch im Meta-Text nicht. Zu jedem Text sind die Stellen der Beschreibung hinterlegt, auf
+      denen er beruht, und das Skript prüft bei jedem Lauf, dass jede davon wörtlich in der Beschreibung steht. Fehlt
+      eine, wird der Text abgelehnt und das Produkt zur Prüfung markiert.
+    </p>
+    <p class="mt-2 text-sm text-muted">
+      Die Maschine prüft die Quellstellen, nicht jeden deutschen Satz. Ob ein Text darüber hinausgeht, sieht ein Mensch
+      an diesen Stellen in Sekunden. Für einen Shop heißt das: keine Werbeversprechen, die das Produkt nicht hält.
+    </p>
+  </aside>
 
   <figure class="reveal rounded-xl border border-line bg-white p-4 sm:p-5">
     <figcaption class="text-xs font-semibold tracking-wide text-muted uppercase">So erscheint es in der Suche</figcaption>
@@ -67,6 +84,40 @@ const meters = [
     </div>
   </figure>
 
-  <ExampleCard example={parent} />
-  {variant.map((e) => <ExampleCard example={e} />)}
+  <ExampleCard example={parent}>
+    {
+      sources.length > 0 && (
+        <div class="border-t border-line bg-ai-bg/60 px-4 py-3 sm:px-5">
+          <p class="text-xs font-semibold tracking-wide text-ai uppercase">Quellstellen in der Beschreibung</p>
+          <ul class="mt-2 flex flex-wrap gap-1.5">
+            {sources.map((s) => (
+              <li class="rounded bg-ai/10 px-2 py-0.5 text-sm text-ai" lang="en">
+                {s}
+              </li>
+            ))}
+          </ul>
+          <p class="mt-2 text-xs text-muted">Jede Stelle wurde wörtlich in der Beschreibung von {parent.sku} gefunden.</p>
+        </div>
+      )
+    }
+    <p class="border-t border-line px-4 py-2.5 text-sm text-muted sm:px-5">
+      <strong class="font-semibold text-ink">Meta-Keywords sind ein Altfeld.</strong> Google wertet das Feld seit 2009 nicht
+      mehr aus. Es wird trotzdem gefüllt, weil Magento es im Datensatz führt: Der Export bleibt vollständig, und das Feld
+      kostet nichts.
+    </p>
+  </ExampleCard>
+
+  {
+    variant.map((e) => (
+      <ExampleCard example={e}>
+        <p class="border-t border-line px-4 py-2.5 text-sm text-muted sm:px-5">
+          <strong class="font-semibold text-ink">Varianten erben vom Hauptprodukt.</strong> Meta-Beschreibung und
+          Kurzbeschreibung übernimmt {e.sku} unverändert von {parent.sku}, nur der Titel nennt Farbe und Größe. In
+          Magento sind Varianten eines konfigurierbaren Produkts meist „Nicht einzeln sichtbar“: Google sieht nur die
+          Seite des Hauptprodukts. Die Vererbung hält die Daten trotzdem vollständig, falls eine Variante doch eine
+          eigene Seite bekommt.
+        </p>
+      </ExampleCard>
+    ))
+  }
 </StageSection>
