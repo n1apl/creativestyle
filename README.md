@@ -62,6 +62,17 @@ Visible Individually", so search engines only see the parent page.
 `meta_keywords` is filled because Magento carries the field, although search
 engines have ignored it for years (Google since 2009).
 
+### Output: a validated intermediate, not a Magento import file
+
+The site offers the cleaned catalog as `magento_clean_output.csv`, generated
+from `results.json` at build time. It is a cleaned, validated intermediate plus
+a review queue (`pipeline_status`, `review_reason`), not a finished Magento
+import file. Two steps remain before Magento's importer would accept it:
+resolving the flagged rows, and mapping to the shop's import schema
+(`attribute_set_code`, `product_websites`, `visibility`,
+`additional_attributes` for color/size/material, `configurable_variations`
+built from `parent_sku`). Those values depend on the shop, not on the data.
+
 If the input changes and a value is missing, the script writes the cleaned
 input it needs to `data/generated/pending.json` and flags the product. The
 missing answers are then added to the matching file, and the pipeline is run

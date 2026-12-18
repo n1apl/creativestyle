@@ -24,9 +24,9 @@ const COLS = ['sku', 'product_type', 'parent_sku', 'name', 'color', 'size', 'mat
   >
     <Fragment slot="lead">
       Dieselben Zeilen wie oben im Export, nach allen sieben Stufen. Die Datei enthält {ok + review} Produkte: die {dropped}
-      exakten Dubletten sind entfernt, {ok} Zeilen sind bereit für den Import, {review} tragen in
+      exakten Dubletten sind entfernt, {ok} Zeilen haben keine offenen Befunde, {review} tragen in
       <code class="font-mono text-sm text-ink">review_reason</code> den Grund, warum ein Mensch draufschauen sollte.
-      Die Formate sind die, die der Magento-Import erwartet: Preis mit Dezimalpunkt, Gewicht als Zahl in kg, Online als
+      Die Werte sind in den Formaten, die Magento erwartet: Preis mit Dezimalpunkt, Gewicht als Zahl in kg, Online als
       1/0, der volle Kategoriepfad und <code class="font-mono text-sm text-ink">parent_sku</code> als Verknüpfung der
       Varianten.
     </Fragment>
@@ -35,5 +35,32 @@ const COLS = ['sku', 'product_type', 'parent_sku', 'name', 'color', 'size', 'mat
       (Beschreibung, Kurzbeschreibung, Meta-Beschreibung, Keywords) ausgeblendet, in der Datei sind alle {RESULT_COLUMNS.length}
       Spalten enthalten.
     </Fragment>
+    <aside slot="note" class="reveal mt-6 rounded-xl border-2 border-ink p-4 sm:p-5" aria-labelledby="zwischenergebnis">
+      <h3 id="zwischenergebnis" class="text-lg font-bold">Zwischenergebnis, kein fertiges Importfile</h3>
+      <p class="mt-2 leading-relaxed">
+        Die Datei ist ein bereinigter, validierter Datenstand plus Review-Queue. Sie ist die Grundlage für den Import,
+        nicht der Import selbst. Bis zu einer Datei, die der Magento-Import annimmt, fehlen noch zwei Schritte:
+      </p>
+      <ul class="mt-3 space-y-2 leading-relaxed">
+        <li class="border-l-2 border-line pl-3">
+          <strong class="font-semibold">Die Review-Queue abarbeiten.</strong> {review} Zeilen brauchen eine Entscheidung:
+          fehlende Preise, Material ohne Beleg in der Beschreibung, zwei widersprüchliche Dubletten mit derselben SKU, ein
+          SKU-Tippfehler. Die Pipeline rät hier
+          bewusst nicht.
+        </li>
+        <li class="border-l-2 border-line pl-3">
+          <strong class="font-semibold">Auf das Importschema des Shops abbilden.</strong> Magento erwartet unter anderem{' '}
+          <code class="font-mono text-sm">attribute_set_code</code>, <code class="font-mono text-sm">product_websites</code>{' '}
+          und <code class="font-mono text-sm">visibility</code>, Farbe, Größe und Material in{' '}
+          <code class="font-mono text-sm">additional_attributes</code> und die Varianten am Hauptprodukt in{' '}
+          <code class="font-mono text-sm">configurable_variations</code>. Welche Werte dort hingehören, hängt vom
+          einzelnen Shop ab, nicht von den Daten.
+        </li>
+      </ul>
+      <p class="mt-3 text-sm text-muted">
+        Für diese Demo endet die Pipeline deshalb bewusst hier: bei sauberen, geprüften Daten und einer klaren Liste
+        dessen, was ein Mensch entscheiden muss.
+      </p>
+    </aside>
   </CsvPreview>
 </div>
