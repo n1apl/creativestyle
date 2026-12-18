@@ -1,0 +1,108 @@
+---
+import { column, data } from '../lib/results';
+import { STAGES, anchor } from '../lib/stages';
+
+const rows = data.profile.rows;
+const stats = [
+  { value: column('price').shapes.length, label: 'verschiedene Preisformate in einer einzigen Spalte' },
+  { value: `${column('color').empty} / ${rows}`, label: 'Zeilen ohne Farbe im Farbfeld' },
+  { value: column('categories').distinct, label: 'Schreibweisen für eigentlich 2 Kategorien' },
+  { value: `${column('meta_description').empty} / ${rows}`, label: 'Zeilen ohne Meta-Beschreibung' },
+];
+
+const sources = [
+  ['ERP- und Warenwirtschaftsexporte', 'mit eigenen Zahlen-, Einheiten- und Ja/Nein-Formaten.'],
+  ['Lieferantentabellen aus Excel', 'mit deutschem Dezimalkomma, Währungszeichen und Leerzeichen am Zellenrand.'],
+  ['Handpflege im Shop-Admin', 'jede Person schreibt „Black“ ein bisschen anders: black, BLK, Schwarz.'],
+  ['Übersetzungen und Shop-Migrationen', 'die Kategoriepfade halb übersetzt und mit Tippfehlern zurücklassen.'],
+  ['Mehrfache Importe', 'aus verschiedenen Quellen, die dieselbe SKU zweimal anlegen, mal identisch, mal mit anderem Preis.'],
+];
+
+const problems = [
+  ['Filter finden nichts.', 'Wer in der Navigation nach „Black“ filtert, sieht die Produkte mit „blk“ nicht.'],
+  ['Importe brechen ab oder speichern Falsches.', 'Aus „52,00“ wird je nach System 52 oder 5200.'],
+  ['Varianten hängen lose.', 'Ohne saubere Größe und Farbe kann Magento keine konfigurierbaren Produkte bauen.'],
+  ['Suchmaschinen raten.', 'Ohne Meta-Titel und -Beschreibung baut sich Google selbst ein Snippet zusammen.'],
+  ['Dubletten überschreiben sich.', 'Zwei Zeilen mit derselben SKU und verschiedenen Preisen: Welcher gilt im Shop?'],
+];
+---
+
+<header class="mx-auto max-w-5xl px-5 pt-16 pb-12 sm:px-8 sm:pt-24 lg:pt-32">
+  <p class="reveal font-mono text-xs tracking-widest text-accent uppercase">Magento · Produktdaten · 7 Stufen</p>
+  <h1 class="reveal mt-4 max-w-3xl text-4xl leading-tight font-bold tracking-tight text-balance sm:text-5xl lg:text-6xl">
+    Vom Export-Chaos zum importfähigen Katalog
+  </h1>
+  <p class="reveal mt-6 max-w-2xl text-lg leading-relaxed text-muted sm:text-xl">
+    {rows} Zeilen aus einem Magento-Export der Luma-Demo, versetzt mit Fehlern, wie sie in echten Shops vorkommen.
+    Diese Seite zeigt Stufe für Stufe, was eine Pipeline daran repariert. Jedes Beispiel ist eine echte Zeile aus
+    dem Datensatz.
+  </p>
+
+  <dl class="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+    {
+      stats.map((s) => (
+        <div class="reveal bg-paper p-5">
+          <dt class="sr-only">{s.label}</dt>
+          <dd class="font-mono text-3xl font-semibold">{s.value}</dd>
+          <dd class="mt-1 text-sm leading-snug text-muted">{s.label}</dd>
+        </div>
+      ))
+    }
+  </dl>
+</header>
+
+<section class="mx-auto grid max-w-5xl gap-12 px-5 pb-16 sm:px-8 lg:grid-cols-2 lg:gap-16" aria-labelledby="woher">
+  <div class="reveal">
+    <h2 id="woher" class="text-2xl font-bold tracking-tight">Woher das Chaos kommt</h2>
+    <p class="mt-3 leading-relaxed text-muted">
+      Produktdaten entstehen selten an einem Ort. Sie wandern durch viele Systeme und Hände, und jede Station
+      hinterlässt ihre eigenen Spuren:
+    </p>
+    <ul class="mt-5 space-y-3">
+      {sources.map(([t, d]) => (
+        <li class="border-l-2 border-line pl-4 leading-relaxed"><strong class="font-semibold">{t}</strong> {d}</li>
+      ))}
+    </ul>
+  </div>
+  <div class="reveal">
+    <h2 class="text-2xl font-bold tracking-tight">Warum das ein echtes Problem ist</h2>
+    <p class="mt-3 leading-relaxed text-muted">
+      Unsaubere Daten fallen nicht im Export auf, sondern später, im Shop und an der Kasse:
+    </p>
+    <ul class="mt-5 space-y-3">
+      {problems.map(([t, d]) => (
+        <li class="border-l-2 border-accent/40 pl-4 leading-relaxed"><strong class="font-semibold">{t}</strong> {d}</li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<section class="mx-auto max-w-5xl px-5 pb-20 sm:px-8" aria-labelledby="prinzip">
+  <div class="reveal rounded-2xl bg-ink p-6 text-paper sm:p-10">
+    <h2 id="prinzip" class="text-2xl font-bold tracking-tight">Das Prinzip: erst Regeln, dann KI</h2>
+    <div class="mt-4 grid gap-6 leading-relaxed text-paper/80 md:grid-cols-2">
+      <p>
+        Zuerst laufen feste Regeln: billig, schnell und bei jedem Lauf gleich. Erst was keine Regel lösen kann, geht an
+        die KI. Und Texte werden nur aus bereits bereinigten Daten erzeugt, nie aus dem Rohzustand.
+      </p>
+      <p>
+        Die KI-Ergebnisse wurden einmalig offline mit Claude Code erzeugt und als statische Daten eingebettet. Das
+        Skript prüft jeden dieser Werte, bevor es ihn übernimmt. Diese Seite selbst ruft keine KI auf.
+      </p>
+    </div>
+    <nav class="mt-8 border-t border-paper/15 pt-6" aria-label="Stufen">
+      <ol class="grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          STAGES.map((s) => (
+            <li>
+              <a href={`#${anchor(s.n)}`} class="group flex gap-2 py-1 text-sm hover:text-white">
+                <span class="font-mono text-paper/50 group-hover:text-accent">{s.n}</span>
+                <span>{s.title}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </nav>
+  </div>
+</section>
