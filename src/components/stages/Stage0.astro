@@ -1,5 +1,6 @@
 ---
 import StageSection from '../StageSection.astro';
+import Mono from '../Mono.astro';
 import { column, data, fieldLabel, visible } from '../../lib/results';
 
 // Columns whose variety tells the story best; each shows its value formats.
@@ -40,7 +41,7 @@ const findings = data.profile.columns.reduce(
             .slice(0, 6)
             .map((v) => (
               <li class="flex max-w-full items-center gap-2 rounded-md bg-before-bg px-2 py-1 font-mono text-sm">
-                <span class="truncate text-before">{visible(v.example)}</span>
+                <span class="truncate text-before"><Mono text={visible(v.example)} /></span>
                 <span class="shrink-0 text-xs text-muted">×{v.count}</span>
               </li>
             ))}
@@ -54,6 +55,6 @@ const findings = data.profile.columns.reduce(
     ))
   }
   <p class="reveal text-sm text-muted">
-    ␣ markiert ein Leerzeichen, das man sonst nicht sehen würde. Bei langen Spalten steht ein Beispiel pro Format.
+    <span class="font-mono font-bold text-accent">·</span> markiert ein Leerzeichen, das man sonst nicht sehen würde. Bei langen Spalten steht ein Beispiel pro Format.
   </p>
 </StageSection>

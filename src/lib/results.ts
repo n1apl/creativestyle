@@ -81,12 +81,16 @@ export function flagged(stage: number, match: (i: Issue) => boolean, limit: numb
 
 // ---- Display helpers -------------------------------------------------------
 
-/** Make invisible whitespace visible: leading/trailing and doubled spaces become "␣". */
+/** Markers for invisible characters; Mono.astro highlights them. */
+export const WS_MARK = '·';
+export const NL_MARK = '↵';
+
+/** Make invisible whitespace visible: leading/trailing and doubled spaces become WS_MARK. */
 export function visible(s: string): string {
   return s
-    .replace(/^ +| +$/g, (m) => '␣'.repeat(m.length))
-    .replace(/ {2,}/g, (m) => '␣'.repeat(m.length))
-    .replace(/\n/g, '↵');
+    .replace(/^ +| +$/g, (m) => WS_MARK.repeat(m.length))
+    .replace(/ {2,}/g, (m) => WS_MARK.repeat(m.length))
+    .replace(/\n/g, NL_MARK);
 }
 
 export function formatValue(v: Value | undefined): { text: string; empty: boolean } {
