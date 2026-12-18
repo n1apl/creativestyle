@@ -1,0 +1,132 @@
+---
+import StageSection from '../StageSection.astro';
+import ExampleCard from '../ExampleCard.astro';
+import Mono from '../Mono.astro';
+import { changesIn, countRule, examples, fieldLabel, flagged, isAi, products, visible } from '../../lib/results';
+
+// Every distinct category spelling and where it went.
+const catMap = new Map<string, { after: string; ai: boolean; count: number }>();
+for (const { c } of changesIn(5).filter(({ c }) => c.field === 'categories')) {
+  const e = catMap.get(String(c.before)) ?? { after: String(c.after), ai: c.rules.some(isAi), count: 0 };
+  e.count++;
+  catMap.set(String(c.before), e);
+}
+const categories = [...catMap].sort((a, b) => Number(a[1].ai) - Number(b[1].ai) || b[1].count - a[1].count);
+const short = (p: string) => p.replace('Default Category/', '');
+
+const linked = examples(5, ['inherit-from-parent'], {
+  skip: (p) => p.issues.length > 0,
+  show: ['link-parent-by-sku-prefix', 'inherit-from-parent'],
+});
+
+// Exact duplicates: different raw rows that became identical after cleaning.
+const dropped = products
+  .filter((p) => p.dropped)
+  .map((p) => {
+    const twin = products.find((o) => !o.dropped && o.final.sku === p.final.sku)!;
+    const rawDiff = Object.keys(p.raw).filter((k) => p.raw[k] !== twin.raw[k]);
+    return { p, twin, rawDiff };
+  })
+  // Most instructive first: rows that only matched after cleaning.
+  .sort((a, b) => b.rawDiff.length - a.rawDiff.length);
+
+const nearDup = flagged(5, (i) => i.message.startsWith('possible duplicate'), 2);
+const conflicts = products.filter((p) => !p.dropped && p.issues.some((i) => i.stage === 5 && i.message.startsWith('SKU occurs'))).length;
+---
+
+<StageSection
+  n={5}
+  kinds={['Regeln', 'KI']}
+  result={`${countRule(5, 'link-parent-by-sku-prefix')} Varianten verknüpft, ${catMap.size} Kategorie-Schreibweisen → 2 Pfade, ${countRule(5, 'drop-exact-duplicate')} Dubletten entfernt, ${conflicts / 2} Konflikte markiert`}
+>
+  <Fragment slot="source">
+    Exporte aus mehreren Quellen werden zusammengeführt: Eine liefert Kategoriepfade mit
+    <code class="font-mono text-sm">&gt;</code>, eine andere mit <code class="font-mono text-sm">/</code>, eine dritte
+    auf Deutsch, irgendwo steckt ein Tippfehler. Wird derselbe Export zweimal importiert, steht ein Produkt doppelt da,
+    manchmal mit anderem Preis.
+  </Fragment>
+  <Fragment slot="why">
+    Magento braucht genau einen Pfad pro Kategorie und Varianten, die an ihrem Hauptprodukt hängen. Separatoren
+    vereinheitlicht eine Regel. Übersetzungen und Tippfehler ordnet die KI einem Pfad aus dem echten Kategoriebaum zu.
+    Dubletten werden erst nach der Bereinigung verglichen. Sind sie dann identisch, fliegt die Kopie raus. Widersprechen
+    sie sich, entscheidet ein Mensch.
+  </Fragment>
+
+  <div class="reveal overflow-hidden rounded-xl border border-line bg-white">
+    <h3 class="border-b border-line bg-paper/60 px-4 py-2.5 text-sm font-semibold sm:px-5">
+      Alle Kategorie-Schreibweisen im Export
+    </h3>
+    <ul class="divide-y divide-line">
+      {
+        categories.map(([before, e]) => (
+          <li class="flex flex-col gap-1 px-4 py-2.5 sm:flex-row sm:items-center sm:gap-3 sm:px-5">
+            <span class="min-w-0 flex-1 font-mono text-sm break-words text-before">
+              <Mono text={visible(before)} />
+            </span>
+            <span class="flex shrink-0 items-center gap-2 text-sm">
+              <span class="text-muted" aria-hidden="true">→</span>
+              <span class="font-mono text-after">{short(e.after)}</span>
+              <span class:list={['rounded px-1.5 py-0.5 text-xs', e.ai ? 'bg-ai-bg text-ai' : 'bg-line/70 text-muted']}>
+                {e.ai ? 'KI' : 'Regel'} · {e.count}×
+              </span>
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="border-t border-line px-4 py-2 text-xs text-muted sm:px-5">
+      Zielpfade ohne das gemeinsame Präfix „Default Category/“. Bereits korrekte Pfade sind nicht aufgeführt.
+    </p>
+  </div>
+
+  {linked.map((e) => <ExampleCard example={e} />)}
+
+  {
+    dropped.slice(0, 2).map(({ p, twin, rawDiff }) => (
+      <article class="reveal overflow-hidden rounded-xl border border-line bg-white">
+        <header class="flex flex-wrap items-baseline justify-between gap-2 border-b border-line bg-paper/60 px-4 py-2.5 sm:px-5">
+          <p class="font-mono text-sm font-semibold">
+            {String(p.final.sku)} <span class="font-sans text-xs font-normal text-muted">· Exakte Dublette entfernt</span>
+          </p>
+          <p class="font-mono text-xs text-muted">Zeile {p.row} = Zeile {twin.row}</p>
+        </header>
+        <div class="px-4 py-4 text-sm leading-relaxed sm:px-5">
+          {rawDiff.length === 0 ? (
+            <p>Schon im Rohzustand Zeichen für Zeichen gleich: dieselbe Zeile wurde zweimal importiert.</p>
+          ) : (
+          <>
+          <p>Im Rohzustand sahen die beiden Zeilen verschieden aus:</p>
+          <ul class="mt-2 space-y-1.5">
+            {rawDiff.map((k) => (
+              <li class="grid gap-1 sm:grid-cols-[7rem_1fr_1fr] sm:gap-2">
+                <span class="font-semibold">{fieldLabel(k)}</span>
+                <span class="rounded bg-before-bg px-2 py-0.5 font-mono break-words text-before">
+                  Z. {p.row}: <Mono text={visible(String(p.raw[k]))} />
+                </span>
+                <span class="rounded bg-before-bg px-2 py-0.5 font-mono break-words text-before">
+                  Z. {twin.row}: <Mono text={visible(String(twin.raw[k]))} />
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p class="mt-3 text-muted">
+            Nach der Bereinigung sind sie identisch. Ein Vergleich der Rohdaten hätte diese Dublette übersehen.
+          </p>
+          </>
+          )}
+        </div>
+      </article>
+    ))
+  }
+
+  {
+    nearDup
+      .filter((e) => !/^[A-Z0-9]+-(XS|S|M|L|XL)-(Black|Blue|Brown|Gray|Green|Lavender|Orange|Purple|Red|White|Yellow)$/.test(e.sku))
+      .map((e) => (
+        <ExampleCard
+          example={e}
+          note={`Die SKU ${e.sku} weicht nur durch einen Tippfehler von einer bestehenden Variante ab. Vermutlich dasselbe Produkt, aber das entscheidet ein Mensch.`}
+        />
+      ))
+  }
+</StageSection>
