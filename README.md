@@ -1,79 +1,101 @@
 # creativestyle
 
-Scrollytelling demo: cleaning and enriching a messy Magento product export in 7 stages.
-
 Live: https://n1apl.github.io/creativestyle/
+
+## What this is
+
+A scrollytelling demo that takes a messy Magento product-data export and runs it
+through a 7-stage cleaning and enrichment pipeline. The page walks through each
+stage with real rows before and after, lets you toggle one product between raw
+and cleaned, and offers both the raw input and the cleaned output as CSV
+downloads. Built as part of an application to creativestyle. Site copy is German.
+
+## The problem
+
+Real Magento exports have attributes trapped in product names and SKUs
+(`MH01-XS-Black`), inconsistent price, weight and boolean formats, empty or
+missing SEO fields, and duplicate or conflicting rows. The basis here is
+Magento's Luma sample data (men's hoodies and jackets: 16 configurable products
+and their variants).
+
+## The pipeline
+
+`pipeline/run.ts` reads `data/input/magento_messy_input_100.csv` and writes
+`src/data/results.json` with, for every row, the raw state, each change per
+stage (with the rule that made it) and the final state. Ordering principle:
+deterministic and cheap first, fuzzy and AI last; no text is generated from
+uncleaned data.
+
+0. **Profiling**: empties and inconsistent formats per column. No changes.
+1. **Syntactic**: trim whitespace, collapse double spaces, decode HTML entities.
+2. **Format/type**: price to decimal, weight to number + unit, `product_online` to boolean.
+3. **Value standardization**: color/size variants to a canonical vocabulary (`blk` -> `Black`, `x-small` -> `XS`); leftovers via AI.
+4. **Attribute extraction**: color/size from the SKU by rule; material from the description via AI, accepted only with a verbatim quote.
+5. **Relationships + duplicates**: link variants to their configurable parent, unify category paths and match typos via AI, drop exact duplicates, flag conflicting ones.
+6. **Enrichment**: German `meta_title`, `meta_description`, `meta_keywords`, `short_description` per parent via AI; variants inherit and get their own title.
+7. **Validation**: required fields, allowed values, variant links, value-in-wrong-column fixes; anything unresolved is flagged for review.
+
+Result on the current input: 116 rows -> 91 without findings, 22 flagged for
+review, 3 exact duplicates dropped.
+
+## Tech stack
+
+- Astro (static build) + Tailwind CSS v4
+- One vanilla-TypeScript island (the raw/cleaned toggle, ~350 bytes); no UI framework
+- Native IntersectionObserver for scroll reveals
+- Deployed to GitHub Pages by GitHub Actions (`.github/workflows/deploy.yml`) on push to `main`
+- Pipeline: TypeScript on Node, no npm dependencies
+
+## Honest scope (what's real, what's mocked)
+
+**Input data.** The products, names, descriptions and SKUs are real Luma sample
+data. The errors were injected on purpose: realistic, controlled defects such as
+padded whitespace, HTML entities, mixed price/weight/boolean formats, attributes
+only in the name or SKU, a size in the material column, German and misspelled
+category paths, empty SEO fields, missing prices, and 6 added duplicate rows
+(exact, conflicting, and one with a SKU typo).
+
+**Generative stages.** These were run once, offline, by Claude Code, not via live
+API calls. Their output is committed as static JSON in `data/generated/`, which
+the pipeline reads and checks before applying anything. The site makes zero
+LLM/API calls at runtime, and no API key is needed anywhere. Changes from these
+files carry rule ids starting with `ai-`. If the input changes and an answer is
+missing, the pipeline writes the open requests to `data/generated/pending.json`
+and flags the product.
+
+**Grounded enrichment.** The German meta fields and `short_description` are
+based on the existing product descriptions; no product features were invented.
+Each generated text lists the description passages it is based on, and stage 6
+rejects the copy (and flags the product family) if any passage is not found
+verbatim in the cleaned description. The check covers those passages, not every
+German sentence; the passages make a human check quick. `meta_keywords` is
+filled because Magento carries the field, though search engines ignore it.
+
+**Output.** `magento_clean_output.csv` (built from `results.json`, downloadable
+on the site) is a clean, validated intermediate plus a review queue: rows with
+`pipeline_status=review` and a `review_reason` for a human (missing price,
+material not named in the description, conflicting duplicates, SKU typo). It is
+not a drop-in Magento import file. Turning it into one would require resolving
+the review queue and mapping to the shop's import schema: adding
+`attribute_set_code`, `product_websites` and `visibility`, moving color/size/
+material into `additional_attributes`, and converting `parent_sku` into
+Magento's native `configurable_variations` linkage on the parent rows.
+
+## Run it locally
+
+Requires Node 22.23.4 or later (see `engines`); the pipeline runs `.ts` files
+directly, without a build step.
 
 ```sh
 npm install
-npm run dev     # localhost:4321/creativestyle/
-npm run build   # static build to ./dist/
+npm run dev        # http://localhost:4321/creativestyle/
+npm run build      # static site in ./dist/
+npm run preview    # serve the build locally
+npm run pipeline   # re-run all stages: data/input -> src/data/results.json
+npm run typecheck  # type-check the pipeline
 ```
 
-Pushes to `main` are built and deployed to GitHub Pages by `.github/workflows/deploy.yml`.
+## Built with
 
-## Data pipeline
-
-```sh
-npm run pipeline   # data/input/*.csv -> src/data/results.json
-```
-
-The stages run in order: rules first, generative work last, and nothing is
-generated from uncleaned data. For every product, `results.json` records the
-raw row, each change per stage (with the rule that made it) and the final state.
-
-### Generative parts: created once, offline, by Claude Code
-
-No stage calls an LLM API, and the website never calls one at runtime. There is
-no API key. The generative results were **created once, offline, by Claude Code**
-and committed as static data in `data/generated/`:
-
-| File | Stage | Content |
-|---|---|---|
-| `stage3-values.json` | 3 | Size/color spellings no rule knows (`Small` -> `S`) |
-| `stage4-material.json` | 4 | Material named in each description, with the quoted source text |
-| `stage5-categories.json` | 5 | German paths and typos (`Sweatshits`) matched to the category tree |
-| `stage6-enrichment.json` | 6 | German `meta_title`, `meta_description`, `meta_keywords`, `short_description` per configurable product, with the description passages each text is based on |
-
-The pipeline script only reads these files and checks every value before using
-it. Values must be allowed options, material evidence and copy sources must
-appear word for word in the description, and SEO texts must stay within length
-limits. Anything that fails a check is flagged for review, not applied. Changes that come from these
-files carry rule ids starting with `ai-`.
-
-### Enrichment is grounded in the existing description
-
-The generated copy is based on each product's existing description and invents
-no product features. If the description does not say "waterproof", neither does
-the meta text. Material and brand names come only from the description too.
-
-This is checked, not just promised: every text in `stage6-enrichment.json` lists
-the passages of the description it is based on, and stage 6 rejects the copy if
-a passage is missing or does not occur verbatim in the cleaned description. The
-whole product family is then flagged for review instead of published. The check
-covers the source passages, not every German sentence; the passages make it a
-matter of seconds for a person to confirm that a text says nothing beyond them.
-
-Copy is written once per configurable product. Variants inherit the parent's
-meta description and short description unchanged, its keywords plus their own
-color, and get their own title with color and size. In Magento, variants of a configurable product are usually "Not
-Visible Individually", so search engines only see the parent page.
-
-`meta_keywords` is filled because Magento carries the field, although search
-engines have ignored it for years (Google since 2009).
-
-### Output: a validated intermediate, not a Magento import file
-
-The site offers the cleaned catalog as `magento_clean_output.csv`, generated
-from `results.json` at build time. It is a cleaned, validated intermediate plus
-a review queue (`pipeline_status`, `review_reason`), not a finished Magento
-import file. Two steps remain before Magento's importer would accept it:
-resolving the flagged rows, and mapping to the shop's import schema
-(`attribute_set_code`, `product_websites`, `visibility`,
-`additional_attributes` for color/size/material, `configurable_variations`
-built from `parent_sku`). Those values depend on the shop, not on the data.
-
-If the input changes and a value is missing, the script writes the cleaned
-input it needs to `data/generated/pending.json` and flags the product. The
-missing answers are then added to the matching file, and the pipeline is run
-again.
+The site and the pipeline were built with Claude Code, which also produced the
+committed generative outputs in `data/generated/`.
