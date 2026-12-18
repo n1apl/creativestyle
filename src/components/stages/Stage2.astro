@@ -1,0 +1,37 @@
+---
+import StageSection from '../StageSection.astro';
+import ExampleCard from '../ExampleCard.astro';
+import { column, countRule, examples, products } from '../../lib/results';
+
+const ALL = ['to-decimal', 'strip-currency', 'comma-decimal', 'split-number-unit', 'convert-g-to-kg', 'assume-shop-unit-kg', 'to-boolean', 'empty-to-null'];
+const shown = examples(2, ['comma-decimal', 'strip-currency', 'empty-to-null'], { show: ALL });
+const formats = column('price').shapes.length + column('weight').shapes.length + column('product_online').distinct;
+---
+
+<StageSection
+  n={2}
+  kinds={['Regeln']}
+  result={`${formats} Formate in 3 Spalten → je eines · ${countRule(2, 'comma-decimal')}× Dezimalkomma, ${countRule(2, 'convert-g-to-kg')}× Gramm umgerechnet, ${countRule(2, 'empty-to-null')} fehlende Preise markiert`}
+>
+  <Fragment slot="source">
+    Jedes System schreibt Zahlen nach seiner eigenen Gewohnheit. Excel mit deutschem Gebietsschema exportiert
+    <code class="font-mono text-sm">52,00</code>, ein Kassensystem hängt die Währung an, die Lagerverwaltung wiegt in
+    Gramm. Und „online“ heißt mal <code class="font-mono text-sm">1</code>, mal <code class="font-mono text-sm">yes</code>,
+    mal <code class="font-mono text-sm">true</code>.
+  </Fragment>
+  <Fragment slot="why">
+    Magento erwartet einen Preis als Dezimalzahl mit Punkt, das Gewicht als Zahl in der Shop-Einheit und den Status als
+    Ja/Nein. Ein falsch gelesenes Komma macht aus 52 Euro schnell 5200 Euro. Die Regeln erkennen jedes Format eindeutig.
+    Ein fehlender Preis wird nicht geraten, sondern als leer markiert und landet bei der Prüfung.
+  </Fragment>
+
+  {
+    shown.map((e) => (
+      <ExampleCard example={e} note={e.issues.some((i) => i.field === 'price') ? 'Der Preis fehlt im Export. Ein Mensch muss ihn nachtragen.' : undefined} />
+    ))
+  }
+  <p class="reveal text-sm text-muted">
+    Vorher steht Text in Anführungszeichen, nachher der gespeicherte Wert: eine echte Zahl mit Dezimalpunkt, ein
+    Gewicht in kg, ein Wahrheitswert. So liegen alle {products.length} Zeilen in einem Format vor.
+  </p>
+</StageSection>

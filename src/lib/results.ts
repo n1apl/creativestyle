@@ -44,7 +44,12 @@ export type Example = { row: number; sku: string; changes: Change[]; issues: Iss
  * that rule (not picked yet), with only the changes made by the showcased rules.
  * Picking by rule instead of row number keeps the page right when the input changes.
  */
-export function examples(stage: number, rules: string[], opts: { skip?: (p: Product) => boolean } = {}): Example[] {
+export function examples(
+  stage: number,
+  rules: string[],
+  opts: { skip?: (p: Product) => boolean; /** Rules whose changes to show; default: `rules`. */ show?: string[] } = {},
+): Example[] {
+  const show = opts.show ?? rules;
   const picked = new Set<number>();
   const out: Example[] = [];
   for (const rule of rules) {
@@ -59,7 +64,7 @@ export function examples(stage: number, rules: string[], opts: { skip?: (p: Prod
     out.push({
       row: p.row,
       sku: String(p.final.sku ?? p.raw.sku).trim(),
-      changes: p.stages.find((s) => s.stage === stage)!.changes.filter((c) => c.rules.some((r) => rules.includes(r))),
+      changes: p.stages.find((s) => s.stage === stage)!.changes.filter((c) => c.rules.some((r) => show.includes(r))),
       issues: p.issues.filter((i) => i.stage === stage),
     });
   }
@@ -94,10 +99,12 @@ export function visible(s: string): string {
 }
 
 export function formatValue(v: Value | undefined): { text: string; empty: boolean } {
-  if (v === null || v === undefined || v === '') return { text: 'leer', empty: true };
-  if (typeof v === 'object') return { text: `${String(v.value).replace('.', ',')} ${v.unit}`, empty: false };
-  if (typeof v === 'boolean') return { text: v ? 'true (online)' : 'false (offline)', empty: false };
-  if (typeof v === 'number') return { text: `${v.toFixed(2).replace('.', ',')}`, empty: false };
+  // Typed values are shown in their stored form (decimal point), so the change is visible.
+  if (v === '' || v === undefined) return { text: 'leer', empty: true };
+  if (v === null) return { text: 'fehlt (null)', empty: true };
+  if (typeof v === 'object') return { text: `${v.value} ${v.unit}`, empty: false };
+  if (typeof v === 'boolean') return { text: v ? 'true' : 'false', empty: false };
+  if (typeof v === 'number') return { text: v.toFixed(2), empty: false };
   return { text: visible(v), empty: false };
 }
 
@@ -105,6 +112,8 @@ export function formatValue(v: Value | undefined): { text: string; empty: boolea
 export function displayPair(before: Value, after: Value, width = 90): [ReturnType<typeof formatValue>, ReturnType<typeof formatValue>] {
   const b = formatValue(before);
   const a = formatValue(after);
+  // Text that became a typed value: quote the text so "true" -> true reads as a change.
+  if (typeof before === 'string' && before !== '' && after !== null && typeof after !== 'string') b.text = `"${b.text}"`;
   if (b.empty || a.empty || typeof before !== 'string' || typeof after !== 'string') return [b, a];
   if (before.length <= width && after.length <= width) return [b, a];
   let i = 0;

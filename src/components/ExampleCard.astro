@@ -4,8 +4,10 @@ import { displayPair, fieldLabel, isAi, ruleLabel, type Example } from '../lib/r
 
 interface Props {
   example: Example;
+  /** Shown below the changes, e.g. why the row is flagged for review. */
+  note?: string;
 }
-const { example } = Astro.props;
+const { example, note } = Astro.props;
 ---
 
 <article class="reveal overflow-hidden rounded-xl border border-line bg-white">
@@ -59,5 +61,11 @@ const { example } = Astro.props;
       })
     }
   </ul>
-  <slot />
+  {
+    note && (
+      <p class="border-t border-amber-200 bg-amber-50 px-4 py-2.5 text-sm text-amber-900 sm:px-5">
+        <strong class="font-semibold">Zur Prüfung:</strong> {note}
+      </p>
+    )
+  }
 </article>
