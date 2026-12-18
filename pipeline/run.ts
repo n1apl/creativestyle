@@ -6,12 +6,14 @@ import { parseCsv } from './csv.ts';
 import { profile, printProfile } from './stages/stage0-profile.ts';
 import { syntactic } from './stages/stage1-syntactic.ts';
 import { format } from './stages/stage2-format.ts';
+import { standardize } from './stages/stage3-standardize.ts';
+import { writePending } from './generated.ts';
 import type { Product, Record_, Stage, Value } from './types.ts';
 
 const INPUT = 'data/input/magento_messy_input_100.csv';
 const OUTPUT = 'src/data/results.json';
 
-const STAGES: Stage[] = [syntactic, format];
+const STAGES: Stage[] = [syntactic, format, standardize];
 
 const [header, ...body] = parseCsv(readFileSync(INPUT, 'utf8'));
 const rows: Product[] = body
@@ -44,6 +46,7 @@ function showChange(before: Value, after: Value): string {
 }
 
 for (const stage of STAGES) {
+  await stage.prepare?.(records);
   const ruleCounts = new Map<string, { count: number; examples: { field: string; text: string }[] }>();
   for (const rec of records) {
     const { changes, issues = [] } = stage.apply(rec);
@@ -75,6 +78,9 @@ if (allIssues.length) {
   console.log(`\n=== Open issues for review: ${allIssues.length} ===`);
   for (const i of allIssues.slice(0, 10)) console.log(`  row ${i.row} [stage ${i.stage}] ${i.field}: ${i.message}`);
 }
+
+const pendingCount = writePending();
+if (pendingCount) console.log(`\n=== ${pendingCount} generated values missing: see data/generated/pending.json ===`);
 
 mkdirSync(dirname(OUTPUT), { recursive: true });
 writeFileSync(

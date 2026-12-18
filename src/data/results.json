@@ -597,6 +597,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -686,14 +691,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "black",
+              "after": "Black",
+              "rules": [
+                "case-normalize"
+              ]
+            },
+            {
+              "field": "size",
+              "before": "xs",
+              "after": "XS",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH01-XS-Black",
         "name": "Chaz Kangeroo Hoodie-XS-Black",
-        "color": "black",
-        "size": "xs",
+        "color": "Black",
+        "size": "XS",
         "material": "",
         "price": 52,
         "weight": {
@@ -766,6 +793,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "x-small",
+              "after": "XS",
+              "rules": [
+                "alias-table"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -773,7 +814,7 @@
         "sku": "MH01-XS-Gray",
         "name": "Chaz Kangeroo Hoodie-XS-Gray",
         "color": "",
-        "size": "x-small",
+        "size": "XS",
         "material": "",
         "price": 52,
         "weight": {
@@ -856,6 +897,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -936,14 +982,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "black",
+              "after": "Black",
+              "rules": [
+                "case-normalize"
+              ]
+            },
+            {
+              "field": "size",
+              "before": "s",
+              "after": "S",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH01-S-Black",
         "name": "Chaz Kangeroo Hoodie-S-Black",
-        "color": "black",
-        "size": "s",
+        "color": "Black",
+        "size": "S",
         "material": "",
         "price": 52,
         "weight": {
@@ -1017,13 +1085,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "gray",
+              "after": "Gray",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH01-S-Gray",
         "name": "Chaz Kangeroo Hoodie-S-Gray",
-        "color": "gray",
+        "color": "Gray",
         "size": "",
         "material": "",
         "price": 52,
@@ -1106,13 +1188,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "orange",
+              "after": "Orange",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH01-S-Orange",
         "name": "Chaz Kangeroo Hoodie-S-Orange",
-        "color": "orange",
+        "color": "Orange",
         "size": "",
         "material": "",
         "price": 52,
@@ -1194,6 +1290,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -1273,6 +1374,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -1353,13 +1459,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "purple",
+              "after": "Purple",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH02-XS-Purple",
         "name": "Teton Pullover Hoodie-XS-Purple",
-        "color": "purple",
+        "color": "Purple",
         "size": "",
         "material": "",
         "price": 70,
@@ -1441,6 +1561,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -1530,13 +1655,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "BLK",
+              "after": "Black",
+              "rules": [
+                "alias-table"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH02-S-Black",
         "name": "Teton Pullover Hoodie-S-Black",
-        "color": "BLK",
+        "color": "Black",
         "size": "",
         "material": "",
         "price": 70,
@@ -1611,6 +1750,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1618,7 +1771,7 @@
         "sku": "MH02-S-Purple",
         "name": "Teton Pullover Hoodie-S-Purple",
         "color": "",
-        "size": "Small",
+        "size": "S",
         "material": "",
         "price": 70,
         "weight": {
@@ -1692,6 +1845,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -1781,6 +1939,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -1870,6 +2033,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -1950,6 +2118,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2031,14 +2204,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "green",
+              "after": "Green",
+              "rules": [
+                "case-normalize"
+              ]
+            },
+            {
+              "field": "size",
+              "before": "xs",
+              "after": "XS",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH03-XS-Green",
         "name": "Bruno Compete Hoodie-XS-Green",
-        "color": "green",
-        "size": "xs",
+        "color": "Green",
+        "size": "XS",
         "material": "",
         "price": 63,
         "weight": {
@@ -2111,6 +2306,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2200,6 +2400,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2288,6 +2493,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2386,6 +2596,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2474,6 +2689,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2564,6 +2784,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2653,6 +2878,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [
@@ -2756,13 +2986,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "green",
+              "after": "Green",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH04-S-Green",
         "name": "Frankie Sweatshirt-S-Green",
-        "color": "green",
+        "color": "Green",
         "size": "",
         "material": "S",
         "price": 60,
@@ -2845,6 +3089,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2934,6 +3183,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "s",
+              "after": "S",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -2947,7 +3210,7 @@
         "sku": "MH04-S-Yellow",
         "name": "Frankie Sweatshirt-S-Yellow",
         "color": "",
-        "size": "s",
+        "size": "S",
         "material": "",
         "price": null,
         "weight": {
@@ -3029,6 +3292,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -3110,6 +3378,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -3189,13 +3462,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "red",
+              "after": "Red",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH05-XS-Red",
         "name": "Hollister Backyard Sweatshirt-XS-Red",
-        "color": "red",
+        "color": "Red",
         "size": "",
         "material": "",
         "price": 52,
@@ -3268,6 +3555,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -3348,6 +3640,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -3429,6 +3726,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -3509,6 +3811,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -3597,6 +3904,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -3676,6 +3988,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "xs",
+              "after": "XS",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3683,7 +4009,7 @@
         "sku": "MH06-XS-Black",
         "name": "Stark Fundamental Hoodie-XS-Black",
         "color": "Black",
-        "size": "xs",
+        "size": "XS",
         "material": "",
         "price": 42,
         "weight": {
@@ -3756,13 +4082,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "blue",
+              "after": "Blue",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH06-XS-Blue",
         "name": "Stark Fundamental Hoodie-XS-Blue",
-        "color": "blue",
+        "color": "Blue",
         "size": "XS",
         "material": "",
         "price": 42,
@@ -3837,6 +4177,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -3927,6 +4272,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4016,6 +4366,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4113,6 +4468,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4202,6 +4562,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4282,6 +4647,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "x-small",
+              "after": "XS",
+              "rules": [
+                "alias-table"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4289,7 +4668,7 @@
         "sku": "MH07-XS-Black",
         "name": "Hero Hoodie-XS-Black",
         "color": "",
-        "size": "x-small",
+        "size": "XS",
         "material": "",
         "price": 54,
         "weight": {
@@ -4363,6 +4742,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4443,14 +4827,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "green",
+              "after": "Green",
+              "rules": [
+                "case-normalize"
+              ]
+            },
+            {
+              "field": "size",
+              "before": "xs",
+              "after": "XS",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH07-XS-Green",
         "name": "Hero Hoodie-XS-Green",
-        "color": "green",
-        "size": "xs",
+        "color": "Green",
+        "size": "XS",
         "material": "",
         "price": 54,
         "weight": {
@@ -4533,6 +4939,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4621,6 +5032,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4701,6 +5117,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4791,6 +5212,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4872,6 +5298,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4961,13 +5392,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "purple",
+              "after": "Purple",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH08-XS-Purple",
         "name": "Oslo Trek Hoodie-XS-Purple",
-        "color": "purple",
+        "color": "Purple",
         "size": "",
         "material": "XS",
         "price": 42,
@@ -5040,6 +5485,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Extra Small",
+              "after": "XS",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5047,7 +5506,7 @@
         "sku": "MH08-XS-Red",
         "name": "Oslo Trek Hoodie-XS-Red",
         "color": "",
-        "size": "Extra Small",
+        "size": "XS",
         "material": "",
         "price": 42,
         "weight": {
@@ -5121,6 +5580,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -5201,6 +5665,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -5290,6 +5759,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -5379,6 +5853,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -5459,13 +5938,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "blue",
+              "after": "Blue",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH09-XS-Blue",
         "name": "Abominable Hoodie-XS-Blue",
-        "color": "blue",
+        "color": "Blue",
         "size": "",
         "material": "",
         "price": 69,
@@ -5538,6 +6031,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -5634,6 +6132,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -5714,6 +6217,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5721,7 +6238,7 @@
         "sku": "MH09-S-Blue",
         "name": "Abominable Hoodie-S-Blue",
         "color": "",
-        "size": "Small",
+        "size": "S",
         "material": "",
         "price": 69,
         "weight": {
@@ -5795,6 +6312,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -5875,6 +6397,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -5981,6 +6508,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6061,6 +6593,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6142,6 +6679,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6231,6 +6773,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6320,6 +6867,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6400,6 +6952,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6407,7 +6973,7 @@
         "sku": "MH10-S-Blue",
         "name": "Mach Street Sweatshirt -S-Blue",
         "color": "",
-        "size": "Small",
+        "size": "S",
         "material": "",
         "price": 62,
         "weight": {
@@ -6481,6 +7047,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6578,6 +7149,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [
@@ -6663,6 +7239,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6752,6 +7333,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6831,6 +7417,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -6912,13 +7503,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "orange",
+              "after": "Orange",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH11-S-Orange",
         "name": "Grayson Crewneck Sweatshirt -S-Orange",
-        "color": "orange",
+        "color": "Orange",
         "size": "",
         "material": "",
         "price": 64,
@@ -6991,6 +7596,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -7070,6 +7680,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -7167,6 +7782,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -7247,6 +7867,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [
@@ -7333,13 +7958,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "green",
+              "after": "Green",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH12-XS-Green",
         "name": "Ajax Full-Zip Sweatshirt -XS-Green",
-        "color": "green",
+        "color": "Green",
         "size": "",
         "material": "",
         "price": 69,
@@ -7422,6 +8061,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -7511,6 +8155,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -7590,6 +8239,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -7670,6 +8324,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7677,7 +8345,7 @@
         "sku": "MH12-S-Red",
         "name": "Ajax Full-Zip Sweatshirt -S-Red",
         "color": "",
-        "size": "Small",
+        "size": "S",
         "material": "",
         "price": 69,
         "weight": {
@@ -7759,6 +8427,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -7839,13 +8512,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "blue",
+              "after": "Blue",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH13-XS-Blue",
         "name": "Marco Lightweight Active Hoodie-XS-Blue",
-        "color": "blue",
+        "color": "Blue",
         "size": "",
         "material": "",
         "price": 74,
@@ -7918,6 +8605,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -7999,13 +8691,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "lavender",
+              "after": "Lavender",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH13-XS-Lavender",
         "name": "Marco Lightweight Active Hoodie-XS-Lavender",
-        "color": "lavender",
+        "color": "Lavender",
         "size": "",
         "material": "",
         "price": 74,
@@ -8079,6 +8785,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -8160,6 +8871,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -8239,6 +8955,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -8252,7 +8982,7 @@
         "sku": "MH13-S-Lavender",
         "name": "Marco Lightweight Active Hoodie-S-Lavender",
         "color": "",
-        "size": "Small",
+        "size": "S",
         "material": "",
         "price": null,
         "weight": {
@@ -8334,6 +9064,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -8414,13 +9149,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "orange",
+              "after": "Orange",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ01-XS-Orange",
         "name": "Beaumont Summit Kit-XS-Orange",
-        "color": "orange",
+        "color": "Orange",
         "size": "XS",
         "material": "",
         "price": 42,
@@ -8493,6 +9242,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -8572,13 +9326,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "yellow",
+              "after": "Yellow",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ01-XS-Yellow",
         "name": "Beaumont Summit Kit-XS-Yellow",
-        "color": "yellow",
+        "color": "Yellow",
         "size": "",
         "material": "",
         "price": 42,
@@ -8651,6 +9419,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -8664,7 +9446,7 @@
         "sku": "MJ01-S-Orange",
         "name": "Beaumont Summit Kit-S-Orange",
         "color": "Orange",
-        "size": "Small",
+        "size": "S",
         "material": "",
         "price": null,
         "weight": {
@@ -8738,14 +9520,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "red",
+              "after": "Red",
+              "rules": [
+                "case-normalize"
+              ]
+            },
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ01-S-Red",
         "name": "Beaumont Summit Kit-S-Red",
-        "color": "red",
-        "size": "Small",
+        "color": "Red",
+        "size": "S",
         "material": "",
         "price": 42,
         "weight": {
@@ -8827,6 +9631,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -8916,6 +9725,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9006,6 +9820,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9085,6 +9904,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9164,13 +9988,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "red",
+              "after": "Red",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ02-XS-Red",
         "name": "Hyperion Elements Jacket-XS-Red",
-        "color": "red",
+        "color": "Red",
         "size": "",
         "material": "XS",
         "price": 51,
@@ -9253,6 +10091,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9334,6 +10177,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9413,6 +10261,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9420,7 +10282,7 @@
         "sku": "MJ02-S-Red",
         "name": "Hyperion Elements Jacket-S-Red",
         "color": "Red",
-        "size": "Small",
+        "size": "S",
         "material": "",
         "price": 51,
         "weight": {
@@ -9503,6 +10365,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9584,6 +10451,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9673,13 +10545,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "color",
+              "before": "blue",
+              "after": "Blue",
+              "rules": [
+                "case-normalize"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ04-XS-Blue",
         "name": "Kenobi Trail Jacket-XS-Blue",
-        "color": "blue",
+        "color": "Blue",
         "size": "",
         "material": "",
         "price": 47,
@@ -9753,6 +10639,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9832,6 +10723,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "Small",
+              "after": "S",
+              "rules": [
+                "ai-map-to-vocabulary"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9839,7 +10744,7 @@
         "sku": "MJ04-S-Black",
         "name": "Kenobi Trail Jacket-S-Black",
         "color": "Black",
-        "size": "Small",
+        "size": "S",
         "material": "",
         "price": 47,
         "weight": {
