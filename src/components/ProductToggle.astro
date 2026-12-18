@@ -1,0 +1,167 @@
+---
+// The page's one interactive island: switch a real product between its raw and
+// cleaned state. Both states are rendered at build time; the script only flips
+// data-state, so no product data is shipped as JavaScript.
+import Mono from './Mono.astro';
+import { fieldLabel, formatValue, products, visible, type Product } from '../lib/results';
+
+/** The importable product the pipeline changed the most: most fields, then most stages. */
+function pick(): Product {
+  const score = (p: Product) => {
+    const fields = new Set<string>();
+    const stages = new Set<number>();
+    for (const s of p.stages) for (const c of s.changes) {
+      fields.add(c.field);
+      stages.add(s.stage);
+    }
+    return fields.size * 10 + stages.size;
+  };
+  return products.filter((p) => p.status === 'ok' && p.final.product_type === 'simple').sort((a, b) => score(b) - score(a))[0];
+}
+const p = pick();
+
+// Raw columns first, then fields the pipeline added (product_type, parent_sku).
+const fields = [...new Set([...Object.keys(p.raw), ...Object.keys(p.final)])];
+// Text that became a typed value is quoted in the raw view and tagged in the
+// cleaned one, so "true" -> true reads as a change (same convention as the stages).
+const TYPE_LABEL: Record<string, string> = { number: 'Zahl', boolean: 'Ja/Nein-Wert', object: 'Zahl + Einheit' };
+const rows = fields.map((f) => {
+  const rawV = p.raw[f];
+  const finalV = p.final[f];
+  const typed = finalV !== null && finalV !== '' && typeof finalV !== 'string' && typeof finalV !== 'undefined';
+  const raw =
+    rawV === '' || rawV === undefined
+      ? { text: 'leer', empty: true }
+      : { text: typed ? `"${visible(String(rawV))}"` : visible(String(rawV)), empty: false };
+  const clean = formatValue(finalV);
+  const type = typed && rawV !== '' && rawV !== undefined ? TYPE_LABEL[typeof finalV] : undefined;
+  const stages = p.stages.filter((s) => s.changes.some((c) => c.field === f)).map((s) => s.stage);
+  return { f, raw, clean, type, stages, changed: stages.length > 0 };
+});
+const changed = rows.filter((r) => r.changed).length;
+---
+
+<section id="vorher-nachher" class="border-t border-line bg-white" aria-labelledby="vorher-nachher-title">
+  <div class="mx-auto max-w-5xl px-5 py-16 sm:px-8 sm:py-20">
+    <div class="reveal max-w-2xl">
+      <p class="font-mono text-xs tracking-widest text-accent uppercase">Alles zusammen</p>
+      <h2 id="vorher-nachher-title" class="mt-3 text-3xl font-bold tracking-tight text-balance">
+        Ein Produkt, vorher und nachher
+      </h2>
+      <p class="mt-3 leading-relaxed text-muted">
+        Die Variante <code class="font-mono text-sm text-ink">{String(p.final.sku)}</code> aus Zeile {p.row} ist durch
+        alle Stufen gegangen. Schalte um und sieh, welche Felder sich geändert haben. Die Zahlen neben einem Feld nennen
+        die Stufen, die es angefasst haben.
+      </p>
+    </div>
+
+    <div class="toggle reveal mt-8" data-toggle>
+      <div class="sticky top-0 z-10 -mx-5 flex flex-wrap items-center justify-between gap-3 bg-white/95 px-5 py-3 backdrop-blur sm:mx-0 sm:px-0">
+        <div class="inline-flex rounded-lg border border-ink p-0.5" role="group" aria-label="Ansicht wählen" data-controls hidden>
+          <button type="button" data-set="raw" aria-pressed="true" class="rounded-md px-4 py-1.5 text-sm font-semibold">
+            Roh
+          </button>
+          <button type="button" data-set="clean" aria-pressed="false" class="rounded-md px-4 py-1.5 text-sm font-semibold">
+            Bereinigt
+          </button>
+        </div>
+        <p class="font-mono text-sm text-muted" aria-live="polite">
+          <span data-label-raw>Rohzustand aus dem Export · </span><span data-label-clean>Nach Stufe 7 · </span>{changed} von {rows.length} Feldern geändert
+        </p>
+      </div>
+
+      <dl class="mt-2 divide-y divide-line overflow-hidden rounded-xl border border-line">
+        {
+          rows.map((r) => (
+            <div class:list={['field grid gap-1 px-4 py-3 sm:grid-cols-[11rem_1fr] sm:gap-4 sm:px-5', r.changed && 'is-changed']}>
+              <dt class="flex flex-wrap items-center gap-1.5 text-sm font-semibold">
+                {fieldLabel(r.f)}
+                {r.stages.map((s) => (
+                  <span class="stage-badge rounded px-1 font-mono text-xs font-normal" title={`geändert in Stufe ${s}`}>
+                    {s}
+                  </span>
+                ))}
+              </dt>
+              <dd class="min-w-0 font-mono text-sm break-words">
+                <span data-raw class:list={['value block', r.raw.empty && 'text-muted italic']}>
+                  <span class="sr-only">Roh: </span>
+                  <Mono text={r.raw.text.length > 220 ? r.raw.text.slice(0, 217) + '…' : r.raw.text} />
+                </span>
+                <span data-clean class:list={['value block', r.clean.empty && 'text-muted italic']}>
+                  <span class="sr-only">Bereinigt: </span>
+                  {r.clean.text.length > 220 ? r.clean.text.slice(0, 217) + '…' : r.clean.text}
+                  {r.type && <span class="ml-2 font-sans text-xs text-muted">war Text, jetzt {r.type}</span>}
+                </span>
+              </dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Without JS (no data-state yet) both values are shown, raw above cleaned. */
+  [data-state='raw'] [data-clean],
+  [data-state='clean'] [data-raw],
+  [data-state='raw'] [data-label-clean],
+  [data-state='clean'] [data-label-raw],
+  .toggle:not([data-state]) [data-label-raw],
+  .toggle:not([data-state]) [data-label-clean] {
+    display: none;
+  }
+  .toggle:not([data-state]) [data-clean] {
+    margin-top: 0.25rem;
+    color: var(--color-after);
+  }
+
+  .field {
+    transition: background-color 0.3s ease-out, box-shadow 0.3s ease-out;
+  }
+  .stage-badge {
+    background: var(--color-line);
+    color: var(--color-muted);
+  }
+  [data-state='raw'] .is-changed {
+    background: var(--color-before-bg);
+    box-shadow: inset 3px 0 0 var(--color-before);
+    color: var(--color-before);
+  }
+  [data-state='clean'] .is-changed {
+    background: var(--color-after-bg);
+    box-shadow: inset 3px 0 0 var(--color-after);
+    color: var(--color-after);
+  }
+  .is-changed dt {
+    color: var(--color-ink);
+  }
+
+  [aria-pressed='true'] {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  [aria-pressed='false']:hover {
+    background: var(--color-line);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .field {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  // Vanilla TS island: wire up the raw/cleaned switch.
+  for (const root of document.querySelectorAll<HTMLElement>('[data-toggle]')) {
+    const buttons = root.querySelectorAll<HTMLButtonElement>('[data-set]');
+    const set = (state: string) => {
+      root.dataset.state = state;
+      for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.set === state));
+    };
+    for (const b of buttons) b.addEventListener('click', () => set(b.dataset.set!));
+    root.querySelector('[data-controls]')?.removeAttribute('hidden');
+    set('raw');
+  }
+</script>
