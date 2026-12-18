@@ -12,7 +12,7 @@ type MaterialAnswer = { material: string[]; evidence: string | null };
 const generated = loadGenerated<MaterialAnswer>(FILE);
 
 /** "MH01-XS-Black" -> { size: "XS", color: "Black" } (Magento's configurable child SKU pattern). */
-function parseVariantSku(sku: string): { size: string; color: string } | undefined {
+export function parseVariantSku(sku: string): { size: string; color: string } | undefined {
   const m = /^[A-Z0-9]+-([A-Z]+)-([A-Za-z]+)$/.exec(sku);
   if (!m) return undefined;
   const size = (SIZES as readonly string[]).find((s) => s === m[1].toUpperCase());
@@ -35,6 +35,9 @@ export const extract: Stage = {
 
     // Rules: color/size from the variant SKU.
     const variant = typeof cur.sku === 'string' ? parseVariantSku(cur.sku) : undefined;
+    if (!variant && String(cur.sku).includes('-')) {
+      issues.push({ stage: 4, field: 'sku', message: `variant SKU ${cur.sku} does not match PARENT-SIZE-COLOR` });
+    }
     if (variant) {
       for (const field of ['size', 'color'] as const) {
         const before = cur[field];
