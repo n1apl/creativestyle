@@ -1,9 +1,12 @@
 ---
-import { column, data } from '../lib/results';
+import { column, data, products } from '../lib/results';
 import { STAGES, anchor } from '../lib/stages';
-import ExportPreview from './ExportPreview.astro';
+import { statSync } from 'node:fs';
+import CsvPreview from './CsvPreview.astro';
 
 const rows = data.profile.rows;
+const INPUT_FILE = 'magento_messy_input_100.csv';
+const PREVIEW_COLS = ['sku', 'name', 'color', 'size', 'material', 'price', 'weight', 'product_online', 'categories', 'description'];
 const stats = [
   { value: column('price').shapes.length, label: 'verschiedene Preisformate in einer einzigen Spalte' },
   { value: `${column('color').empty} / ${rows}`, label: 'Zeilen ohne Farbe im Farbfeld' },
@@ -52,7 +55,24 @@ const problems = [
   </dl>
 </header>
 
-<ExportPreview />
+<CsvPreview
+  id="export"
+  title="Ein Blick in den Export"
+  file={INPUT_FILE}
+  size={statSync(`data/input/${INPUT_FILE}`).size}
+  buttonLabel="Export herunterladen"
+  columns={PREVIEW_COLS}
+  rows={products.slice(0, 7).map((p) => ({ cells: Object.fromEntries(PREVIEW_COLS.map((c) => [c, String(p.raw[c] ?? '')])) }))}
+  markEmpty
+>
+  <Fragment slot="lead">
+    Die ersten 7 von {data.profile.rows} Zeilen, so wie sie im Export stehen: ein Hoodie und seine Varianten.
+  </Fragment>
+  <Fragment slot="legend">
+    Rot hinterlegt: leeres Feld. <span class="font-bold text-accent">·</span>: unsichtbares Leerzeichen. Lange Werte
+    gekürzt, {data.profile.columns.length - PREVIEW_COLS.length} leere Spalten (short_description, meta_*) ausgeblendet.
+  </Fragment>
+</CsvPreview>
 
 <section class="mx-auto grid max-w-5xl gap-12 px-5 pb-16 sm:px-8 lg:grid-cols-2 lg:gap-16" aria-labelledby="woher">
   <div class="reveal">

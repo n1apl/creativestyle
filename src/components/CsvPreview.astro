@@ -1,0 +1,74 @@
+---
+// A manageable look into a CSV file: a few rows, selected columns, and a download.
+// Used for the raw export (intro) and the cleaned result (closing).
+import { statSync } from 'node:fs';
+import Mono from './Mono.astro';
+import { visible } from '../lib/results';
+
+interface Props {
+  id: string;
+  title: string;
+  /** Path served under the site's base, e.g. "magento_clean_output.csv". */
+  file: string;
+  /** File size in bytes. */
+  size: number;
+  buttonLabel: string;
+  columns: string[];
+  rows: { cells: Record<string, string>; flag?: boolean }[];
+  /** Tint empty cells: right for the raw export, wrong where empty is valid. */
+  markEmpty?: boolean;
+  maxLength?: number;
+}
+const { id, title, file, size, buttonLabel, columns, rows, markEmpty = false, maxLength = 28 } = Astro.props;
+const href = `${import.meta.env.BASE_URL}${file}`;
+const sizeKb = Math.max(1, Math.round(size / 1024));
+
+const cell = (s: string) => (s.length > maxLength ? s.slice(0, maxLength - 2) + '…' : s);
+---
+
+<section class="mx-auto max-w-5xl px-5 pb-16 sm:px-8" aria-labelledby={id}>
+  <div class="reveal flex flex-wrap items-end justify-between gap-4">
+    <div class="max-w-2xl">
+      <h2 id={id} class="text-2xl font-bold tracking-tight">{title}</h2>
+      <div class="mt-1 leading-relaxed text-muted"><slot name="lead" /></div>
+    </div>
+    <a
+      href={href}
+      download
+      class="inline-flex items-center gap-2 rounded-lg border border-ink px-4 py-2 text-sm font-semibold transition-colors hover:bg-ink hover:text-paper"
+    >
+      <svg aria-hidden="true" viewBox="0 0 16 16" class="size-4" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M8 2v8m0 0L5 7m3 3 3-3M3 13h10" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      {buttonLabel} <span class="font-mono font-normal text-muted">CSV · {sizeKb} KB</span>
+    </a>
+  </div>
+
+  <div class="reveal mt-5 overflow-x-auto rounded-xl border border-line bg-white" tabindex="0" aria-label={`${title}, seitlich scrollbar`}>
+    <table class="w-full min-w-[56rem] text-left font-mono text-xs">
+      <thead class="bg-paper/60 text-muted">
+        <tr>{columns.map((c) => <th class="px-3 py-2 font-medium whitespace-nowrap">{c}</th>)}</tr>
+      </thead>
+      <tbody class="divide-y divide-line">
+        {
+          rows.map((r) => (
+            <tr class:list={[r.flag && 'bg-amber-50']}>
+              {columns.map((c) => {
+                const v = cell(r.cells[c] ?? '');
+                return (
+                  <td class:list={['px-3 py-2 whitespace-nowrap', markEmpty && v === '' && 'bg-before-bg/60']}>
+                    <Mono text={visible(v).replace(/↵/g, ' ')} />
+                  </td>
+                );
+              })}
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <p class="reveal mt-2 text-xs text-muted">
+    <span class="sm:hidden">Seitlich scrollen für alle Spalten. </span>
+    <slot name="legend" />
+  </p>
+</section>

@@ -1,0 +1,39 @@
+---
+// Closing: the cleaned catalog, previewed like the raw export in the intro and downloadable.
+import CsvPreview from './CsvPreview.astro';
+import { data } from '../lib/results';
+import { RESULT_COLUMNS, RESULT_FILE, resultCsv, resultProducts, resultRow } from '../lib/export';
+
+const { ok, review, dropped } = data.summary;
+const size = Buffer.byteLength(resultCsv(), 'utf8');
+// The same product family as the intro preview, so the two tables compare directly.
+const rows = resultProducts.slice(0, 7).map((p) => ({ cells: resultRow(p), flag: p.status === 'review' }));
+const COLS = ['sku', 'product_type', 'parent_sku', 'name', 'color', 'size', 'material', 'price', 'weight', 'product_online', 'categories', 'meta_title', 'pipeline_status', 'review_reason'];
+---
+
+<div class="border-t border-line pt-16 sm:pt-20">
+  <CsvPreview
+    id="ergebnis"
+    title="Das Ergebnis"
+    file={RESULT_FILE}
+    size={size}
+    buttonLabel="Ergebnis herunterladen"
+    columns={COLS}
+    rows={rows}
+    maxLength={44}
+  >
+    <Fragment slot="lead">
+      Dieselben Zeilen wie oben im Export, nach allen sieben Stufen. Die Datei enthält {ok + review} Produkte: die {dropped}
+      exakten Dubletten sind entfernt, {ok} Zeilen sind bereit für den Import, {review} tragen in
+      <code class="font-mono text-sm text-ink">review_reason</code> den Grund, warum ein Mensch draufschauen sollte.
+      Die Formate sind die, die der Magento-Import erwartet: Preis mit Dezimalpunkt, Gewicht als Zahl in kg, Online als
+      1/0, der volle Kategoriepfad und <code class="font-mono text-sm text-ink">parent_sku</code> als Verknüpfung der
+      Varianten.
+    </Fragment>
+    <Fragment slot="legend">
+      Gelb hinterlegt: zur Prüfung markiert. Lange Werte gekürzt, {RESULT_COLUMNS.length - COLS.length} Textspalten
+      (Beschreibung, Kurzbeschreibung, Meta-Beschreibung, Keywords) ausgeblendet, in der Datei sind alle {RESULT_COLUMNS.length}
+      Spalten enthalten.
+    </Fragment>
+  </CsvPreview>
+</div>

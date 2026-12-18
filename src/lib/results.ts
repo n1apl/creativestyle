@@ -164,3 +164,23 @@ const FIELD_LABELS: Record<string, string> = {
   meta_keywords: 'Meta-Keywords', product_type: 'Produkttyp', parent_sku: 'Hauptprodukt',
 };
 export const fieldLabel = (f: string) => FIELD_LABELS[f] ?? f;
+
+/**
+ * Why a row needs a human, in plain German. The first four are the reasons the
+ * validation section counts; anything else falls back to the field it concerns.
+ */
+export const REVIEW_REASONS: [string, (message: string, field: string) => boolean][] = [
+  ['Preis fehlt im Export', (m, f) => f === 'price'],
+  ['Beschreibung nennt kein Material', (m, f) => f === 'material'],
+  ['Widersprüchliche Dublette', (m) => m.startsWith('SKU occurs') || m.startsWith('same variant')],
+  ['SKU mit Tippfehler', (m) => m.startsWith('possible duplicate') || m.includes('does not match')],
+];
+
+export function reviewReasons(p: Product): string[] {
+  const labels = p.issues.map((i) => {
+    const hit = REVIEW_REASONS.find(([, match]) => match(i.message, i.field));
+    if (hit) return hit[0];
+    return i.message.startsWith('required field') ? `Pflichtfeld leer: ${fieldLabel(i.field)}` : `Prüfen: ${fieldLabel(i.field)}`;
+  });
+  return [...new Set(labels)];
+}
