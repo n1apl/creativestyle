@@ -8,8 +8,13 @@ const FIELDS = ['meta_title', 'meta_description', 'meta_keywords', 'short_descri
 type Field = (typeof FIELDS)[number];
 type Copy = Record<Field, string>;
 
-/** Generated per configurable product (by SKU): German storefront copy. */
-const generated = loadGenerated<Copy>(FILE);
+/**
+ * Generated per configurable product (by SKU): German storefront copy, plus the
+ * passages of the existing description it is based on. The copy may only say
+ * what those passages say; the script checks each passage is really there.
+ */
+type Generated = Copy & { sources: string[] };
+const generated = loadGenerated<Generated>(FILE);
 
 /**
  * Fields the copy is written from. An open issue on one of them blocks generation.
@@ -17,9 +22,14 @@ const generated = loadGenerated<Copy>(FILE);
  */
 const SOURCE_FIELDS = ['name', 'categories', 'description'];
 
-/** Limits that search engines and Magento's admin hints use. */
-function checkCopy(c: Copy): string[] {
+/** Limits that search engines and Magento's admin hints use, and the grounding check. */
+function checkCopy(c: Generated, description: string): string[] {
   const problems: string[] = [];
+  if (!c.sources?.length) problems.push('no source passages from the description');
+  const text = description.toLowerCase();
+  for (const s of c.sources ?? []) {
+    if (!text.includes(s.toLowerCase())) problems.push(`source not in description: ${JSON.stringify(s)}`);
+  }
   if (c.meta_title.length > 60) problems.push(`meta_title is ${c.meta_title.length} chars (max 60)`);
   if (c.meta_description.length < 70 || c.meta_description.length > 160)
     problems.push(`meta_description is ${c.meta_description.length} chars (70-160)`);
@@ -71,7 +81,7 @@ export const enrich: Stage = {
       issues.push({ stage: 6, field: 'meta_title', message: 'no generated copy yet' });
       return { changes, issues };
     }
-    const problems = checkCopy(copy);
+    const problems = checkCopy(copy, plainText(String(parent.current.description)));
     if (problems.length) {
       issues.push({ stage: 6, field: 'meta_title', message: `generated copy rejected: ${problems.join('; ')}` });
       return { changes, issues };
@@ -79,6 +89,7 @@ export const enrich: Stage = {
 
     // Variants reuse the parent's copy; only the title names the variant.
     let values: Copy = copy;
+    // `sources` is evidence for review, not a product field.
     let rule = 'ai-generate-copy';
     if (rec !== parent) {
       if (!cur.color || !cur.size) {
