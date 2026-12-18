@@ -22,8 +22,9 @@ not to describe one.
   committed as static JSON that the site reads.
 - GitHub Pages is a PROJECT page (served under /creativestyle/). Set
   `base` in astro.config accordingly, or assets break after deploy.
-- Secrets: the pipeline's Anthropic API key comes from a local .env
-  (ANTHROPIC_API_KEY). .env is gitignored. Never hardcode or commit the key.
+- Generative stages run OFFLINE via Claude Code itself, not via API calls.
+  No API key, no .env. Their outputs are committed as static JSON that the
+  site reads. The site never calls any LLM at runtime.
 
 ## Site content language
 - All user-facing copy is GERMAN (their customers are DACH).
