@@ -24,3 +24,9 @@ export const VOCAB = { color: COLORS, size: SIZES } as const;
 export const MATERIALS = [
   'Cocona®', 'Cotton', 'Fleece', 'LumaTech™', 'Nylon', 'Polyester', 'Wool',
 ] as const;
+
+/** German color names for generated storefront copy (DACH store view). */
+export const COLORS_DE: Record<(typeof COLORS)[number], string> = {
+  Black: 'Schwarz', Blue: 'Blau', Brown: 'Braun', Gray: 'Grau', Green: 'Grün', Lavender: 'Lavendel',
+  Orange: 'Orange', Purple: 'Lila', Red: 'Rot', White: 'Weiß', Yellow: 'Gelb',
+};

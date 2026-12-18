@@ -9,13 +9,14 @@ import { format } from './stages/stage2-format.ts';
 import { standardize } from './stages/stage3-standardize.ts';
 import { extract } from './stages/stage4-extract.ts';
 import { relations } from './stages/stage5-relations.ts';
+import { enrich } from './stages/stage6-enrich.ts';
 import { writePending } from './generated.ts';
 import type { Product, Record_, Stage, Value } from './types.ts';
 
 const INPUT = 'data/input/magento_messy_input_100.csv';
 const OUTPUT = 'src/data/results.json';
 
-const STAGES: Stage[] = [syntactic, format, standardize, extract, relations];
+const STAGES: Stage[] = [syntactic, format, standardize, extract, relations, enrich];
 
 const [header, ...body] = parseCsv(readFileSync(INPUT, 'utf8'));
 const rows: Product[] = body
