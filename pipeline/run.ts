@@ -8,13 +8,14 @@ import { syntactic } from './stages/stage1-syntactic.ts';
 import { format } from './stages/stage2-format.ts';
 import { standardize } from './stages/stage3-standardize.ts';
 import { extract } from './stages/stage4-extract.ts';
+import { relations } from './stages/stage5-relations.ts';
 import { writePending } from './generated.ts';
 import type { Product, Record_, Stage, Value } from './types.ts';
 
 const INPUT = 'data/input/magento_messy_input_100.csv';
 const OUTPUT = 'src/data/results.json';
 
-const STAGES: Stage[] = [syntactic, format, standardize, extract];
+const STAGES: Stage[] = [syntactic, format, standardize, extract, relations];
 
 const [header, ...body] = parseCsv(readFileSync(INPUT, 'utf8'));
 const rows: Product[] = body
@@ -50,6 +51,7 @@ for (const stage of STAGES) {
   await stage.prepare?.(records);
   const ruleCounts = new Map<string, { count: number; examples: { field: string; text: string }[] }>();
   for (const rec of records) {
+    if (rec.dropped) continue;
     const { changes, issues = [] } = stage.apply(rec);
     rec.stages.push({ stage: stage.stage, name: stage.name, changes });
     rec.issues.push(...issues);

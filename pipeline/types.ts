@@ -30,6 +30,8 @@ export type Record_ = {
   current: Product;
   stages: StageLog[];
   issues: Issue[];
+  /** Set when the row is removed from the output (e.g. exact duplicate); says why. */
+  dropped?: string;
 };
 
 export type Stage = {

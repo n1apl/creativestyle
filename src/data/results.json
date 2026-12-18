@@ -607,6 +607,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -628,12 +650,13 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "<p>Ideal for cold-weather training or work outdoors, the Chaz Hoodie promises superior warmth with every wear. Thick material blocks out the wind as ribbed cuffs and bottom band seal in body heat.</p>\n<p>• Two-tone gray heather hoodie.<br />• Drawstring-adjustable hood. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -729,6 +752,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -749,7 +794,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH01"
       }
     },
     {
@@ -837,6 +884,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -857,7 +926,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH01"
       }
     },
     {
@@ -954,6 +1025,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -974,7 +1067,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH01"
       }
     },
     {
@@ -1061,6 +1156,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1081,7 +1198,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH01"
       }
     },
     {
@@ -1170,6 +1289,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1190,7 +1331,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH01"
       }
     },
     {
@@ -1287,6 +1430,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1307,7 +1472,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH01"
       }
     },
     {
@@ -1385,6 +1552,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -1406,12 +1595,13 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>• Black pullover hoodie.<br />• Soft, brushed interior. <br />• Front hand pockets. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -1497,6 +1687,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1512,12 +1732,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH02"
       }
     },
     {
@@ -1605,6 +1827,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1620,12 +1872,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH02"
       }
     },
     {
@@ -1712,6 +1966,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1732,7 +2008,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH02"
       }
     },
     {
@@ -1829,6 +2107,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1849,7 +2149,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH02"
       }
     },
     {
@@ -1938,6 +2240,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1953,12 +2285,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH02"
       }
     },
     {
@@ -2038,6 +2372,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2058,7 +2414,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH02"
       }
     },
     {
@@ -2137,6 +2495,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -2158,12 +2538,13 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "<p>Stay comfortable and stay in the race no matter what the weather's up to. The Bruno Compete Hoodie's water-repellent exterior shields you from the elements, while advanced fabric technology inside wicks moisture to keep you dry.</p>\n<p>• Full zip black hoodie pullover. <br />• Adjustable drawstring hood. <br />• Ribbed cuffs/waistband. <br />• Kangaroo pocket. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -2259,6 +2640,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH03",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2279,7 +2682,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH03"
       }
     },
     {
@@ -2358,6 +2763,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH03",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2373,12 +2808,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH03"
       }
     },
     {
@@ -2466,6 +2903,36 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH03",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2481,12 +2948,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH03"
       }
     },
     {
@@ -2573,6 +3042,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH03",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2588,12 +3087,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH03"
       }
     },
     {
@@ -2689,6 +3190,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH03",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2709,7 +3232,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH03"
       }
     },
     {
@@ -2796,6 +3321,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH03",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2811,12 +3366,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH03"
       }
     },
     {
@@ -2913,6 +3470,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2933,7 +3504,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -3028,6 +3600,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3036,19 +3646,21 @@
         "name": "Frankie Sweatshirt-XS-Green",
         "color": "Green",
         "size": "XS",
-        "material": "",
+        "material": "Fleece",
         "price": 60,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH04"
       }
     },
     {
@@ -3137,6 +3749,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3145,19 +3795,21 @@
         "name": "Frankie Sweatshirt-XS-White",
         "color": "White",
         "size": "XS",
-        "material": "",
+        "material": "Fleece",
         "price": 60,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH04"
       }
     },
     {
@@ -3253,6 +3905,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -3267,7 +3949,7 @@
         "name": "Frankie Sweatshirt-XS-Yellow",
         "color": "Yellow",
         "size": "XS",
-        "material": "",
+        "material": "Fleece",
         "price": null,
         "weight": {
           "value": 1,
@@ -3279,7 +3961,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH04"
       }
     },
     {
@@ -3384,6 +4068,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3399,12 +4113,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH04"
       }
     },
     {
@@ -3492,6 +4208,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3500,7 +4246,7 @@
         "name": "Frankie Sweatshirt-S-White",
         "color": "White",
         "size": "S",
-        "material": "",
+        "material": "Fleece",
         "price": 60,
         "weight": {
           "value": 1,
@@ -3512,7 +4258,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH04"
       }
     },
     {
@@ -3609,6 +4357,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -3623,19 +4409,21 @@
         "name": "Frankie Sweatshirt-S-Yellow",
         "color": "Yellow",
         "size": "S",
-        "material": "",
+        "material": "Fleece",
         "price": null,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH04"
       }
     },
     {
@@ -3714,6 +4502,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -3735,12 +4545,13 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "<p>Kick off your weekend in the Hollister Backyard Sweatshirt. Whether you're raking leaves or flipping burgers, this comfy layer blocks the bite of the crisp autumn air. Puffy thick from hood to hem, it traps heat against your core.</p>\n<p>• Cream crewneck sweatshirt with navy sleeves/trim.<br />• Relaxed fit. <br />• Ribbed cuffs and hem. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -3828,6 +4639,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH05",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3843,12 +4684,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH05"
       }
     },
     {
@@ -3935,6 +4778,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH05",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3955,7 +4820,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH05"
       }
     },
     {
@@ -4033,6 +4900,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH05",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4048,12 +4945,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH05"
       }
     },
     {
@@ -4140,6 +5039,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH05",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4155,12 +5084,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH05"
       }
     },
     {
@@ -4248,6 +5179,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH05",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4268,7 +5221,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH05"
       }
     },
     {
@@ -4355,6 +5310,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH05",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4370,12 +5355,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH05"
       }
     },
     {
@@ -4453,6 +5440,20 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -4479,7 +5480,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -4557,6 +5559,36 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH06",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4572,12 +5604,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH06"
       }
     },
     {
@@ -4656,6 +5690,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH06",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4676,7 +5732,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH06"
       }
     },
     {
@@ -4756,6 +5814,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH06",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4776,7 +5856,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH06"
       }
     },
     {
@@ -4873,6 +5955,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH06",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men>Tops>Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -4888,12 +6000,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men>Tops>Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH06"
       }
     },
     {
@@ -4989,6 +6103,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH06",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5009,7 +6145,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH06"
       }
     },
     {
@@ -5113,6 +6251,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH06",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5133,7 +6293,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH06"
       }
     },
     {
@@ -5212,6 +6374,20 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -5238,7 +6414,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -5326,6 +6503,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH07",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men>Tops>Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5341,12 +6548,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men>Tops>Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH07"
       }
     },
     {
@@ -5434,6 +6643,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH07",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5454,7 +6685,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH07"
       }
     },
     {
@@ -5541,6 +6774,36 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH07",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies & Sweatshits",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5556,12 +6819,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Default Category/Men/Tops/Hoodies & Sweatshits",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH07"
       }
     },
     {
@@ -5650,6 +6915,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH07",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5670,7 +6957,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH07"
       }
     },
     {
@@ -5765,6 +7054,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH07",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men>Tops>Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5780,12 +7099,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men>Tops>Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH07"
       }
     },
     {
@@ -5872,6 +7193,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH07",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5892,7 +7235,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH07"
       }
     },
     {
@@ -5972,6 +7317,20 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -5998,7 +7357,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -6086,6 +7446,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH08",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6101,12 +7491,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH08"
       }
     },
     {
@@ -6203,6 +7595,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH08",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6223,7 +7637,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH08"
       }
     },
     {
@@ -6310,6 +7726,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH08",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6330,7 +7768,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH08"
       }
     },
     {
@@ -6418,6 +7858,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH08",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies & Sweatshits",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6433,12 +7903,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Default Category/Men/Tops/Hoodies & Sweatshits",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH08"
       }
     },
     {
@@ -6525,6 +7997,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH08",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men>Tops>Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6540,12 +8042,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men>Tops>Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH08"
       }
     },
     {
@@ -6624,6 +8128,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH08",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6644,7 +8170,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH08"
       }
     },
     {
@@ -6723,6 +8251,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -6744,12 +8294,13 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "<p>It took CoolTech™ weather apparel know-how and lots of wind-resistant fabric to get the Abominable Hoodie just right. It's aggressively warm when it needs to be, while maintaining your comfort in milder climes.</p>\n<p>• Blue heather hoodie.<br />• Relaxed fit. <br />• Moisture-wicking. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -6837,6 +8388,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH09",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6852,12 +8433,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH09"
       }
     },
     {
@@ -6943,6 +8526,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH09",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6963,7 +8568,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH09"
       }
     },
     {
@@ -7058,6 +8665,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH09",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7078,7 +8707,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH09"
       }
     },
     {
@@ -7166,6 +8797,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH09",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7181,12 +8842,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH09"
       }
     },
     {
@@ -7266,6 +8929,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH09",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7281,12 +8974,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH09"
       }
     },
     {
@@ -7373,6 +9068,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH09",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7393,7 +9110,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH09"
       }
     },
     {
@@ -7498,6 +9217,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7518,7 +9251,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -7605,6 +9339,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH10",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "LumaTech™",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies & Sweatshits",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7613,19 +9385,21 @@
         "name": "Mach Street Sweatshirt -XS-Black",
         "color": "Black",
         "size": "XS",
-        "material": "",
+        "material": "LumaTech™",
         "price": 62,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Default Category/Men/Tops/Hoodies & Sweatshits",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH10"
       }
     },
     {
@@ -7713,6 +9487,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH10",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "LumaTech™",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7721,19 +9533,21 @@
         "name": "Mach Street Sweatshirt -XS-Blue",
         "color": "Blue",
         "size": "XS",
-        "material": "",
+        "material": "LumaTech™",
         "price": 62,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH10"
       }
     },
     {
@@ -7829,6 +9643,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH10",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "LumaTech™",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7837,7 +9681,7 @@
         "name": "Mach Street Sweatshirt -XS-Red",
         "color": "Red",
         "size": "XS",
-        "material": "",
+        "material": "LumaTech™",
         "price": 62,
         "weight": {
           "value": 1,
@@ -7849,7 +9693,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH10"
       }
     },
     {
@@ -7945,6 +9791,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH10",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "LumaTech™",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7953,7 +9829,7 @@
         "name": "Mach Street Sweatshirt -S-Black",
         "color": "Black",
         "size": "S",
-        "material": "",
+        "material": "LumaTech™",
         "price": 62,
         "weight": {
           "value": 1,
@@ -7965,7 +9841,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH10"
       }
     },
     {
@@ -8053,6 +9931,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH10",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "LumaTech™",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8061,7 +9969,7 @@
         "name": "Mach Street Sweatshirt -S-Blue",
         "color": "Blue",
         "size": "S",
-        "material": "",
+        "material": "LumaTech™",
         "price": 62,
         "weight": {
           "value": 1,
@@ -8073,7 +9981,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH10"
       }
     },
     {
@@ -8161,6 +10071,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH10",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "LumaTech™",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8169,19 +10117,21 @@
         "name": "Mach Street Sweatshirt -S-Red",
         "color": "Red",
         "size": "S",
-        "material": "",
+        "material": "LumaTech™",
         "price": 62,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH10"
       }
     },
     {
@@ -8277,6 +10227,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -8298,12 +10270,13 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "<p>The Grayson Crewneck Sweatshirt gives you that ageless, classic look – a style that comes back around nearly every season. What's more, its performance and temp-control values are always in vogue.</p>\n<p>• Cream crewneck sweatshirt with black accents.<br />• 80% cotton/20% polyester fleece. <br />• Patterned knit hood lining. <br />• Knit cuffs and waist. <br />• Pouch pocket. <br />• Curl edged seam detail</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -8389,6 +10362,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH11",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cotton, Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies & Sweatshits",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8397,19 +10408,21 @@
         "name": "Grayson Crewneck Sweatshirt -XS-Orange",
         "color": "Orange",
         "size": "XS",
-        "material": "",
+        "material": "Cotton, Polyester, Fleece",
         "price": 64,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Default Category/Men/Tops/Hoodies & Sweatshits",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH11"
       }
     },
     {
@@ -8505,6 +10518,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH11",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cotton, Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8513,19 +10564,21 @@
         "name": "Grayson Crewneck Sweatshirt -XS-Red",
         "color": "Red",
         "size": "XS",
-        "material": "",
+        "material": "Cotton, Polyester, Fleece",
         "price": 64,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH11"
       }
     },
     {
@@ -8611,6 +10664,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH11",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cotton, Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8619,19 +10710,21 @@
         "name": "Grayson Crewneck Sweatshirt -XS-White",
         "color": "White",
         "size": "XS",
-        "material": "",
+        "material": "Cotton, Polyester, Fleece",
         "price": 64,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH11"
       }
     },
     {
@@ -8720,6 +10813,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH11",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cotton, Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8728,7 +10851,7 @@
         "name": "Grayson Crewneck Sweatshirt -S-Orange",
         "color": "Orange",
         "size": "S",
-        "material": "",
+        "material": "Cotton, Polyester, Fleece",
         "price": 64,
         "weight": {
           "value": 1,
@@ -8740,7 +10863,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH11"
       }
     },
     {
@@ -8818,6 +10943,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH11",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cotton, Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men>Tops>Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8826,19 +10989,21 @@
         "name": "Grayson Crewneck Sweatshirt -S-Red",
         "color": "Red",
         "size": "S",
-        "material": "",
+        "material": "Cotton, Polyester, Fleece",
         "price": 64,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men>Tops>Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH11"
       }
     },
     {
@@ -8924,6 +11089,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH11",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cotton, Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8932,7 +11127,7 @@
         "name": "Grayson Crewneck Sweatshirt -S-White",
         "color": "White",
         "size": "S",
-        "material": "",
+        "material": "Cotton, Polyester, Fleece",
         "price": 64,
         "weight": {
           "value": 1,
@@ -8944,7 +11139,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH11"
       }
     },
     {
@@ -9040,6 +11237,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9060,7 +11271,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -9147,6 +11359,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH12",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -9161,19 +11411,21 @@
         "name": "Ajax Full-Zip Sweatshirt -XS-Blue",
         "color": "Blue",
         "size": "XS",
-        "material": "",
+        "material": "Polyester, Fleece",
         "price": null,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH12"
       }
     },
     {
@@ -9261,6 +11513,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH12",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9269,7 +11551,7 @@
         "name": "Ajax Full-Zip Sweatshirt -XS-Green",
         "color": "Green",
         "size": "XS",
-        "material": "",
+        "material": "Polyester, Fleece",
         "price": 69,
         "weight": {
           "value": 1,
@@ -9281,7 +11563,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH12"
       }
     },
     {
@@ -9377,6 +11661,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH12",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9385,19 +11707,21 @@
         "name": "Ajax Full-Zip Sweatshirt -XS-Red",
         "color": "Red",
         "size": "XS",
-        "material": "",
+        "material": "Polyester, Fleece",
         "price": 69,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH12"
       }
     },
     {
@@ -9485,6 +11809,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH12",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9493,19 +11855,21 @@
         "name": "Ajax Full-Zip Sweatshirt -S-Blue",
         "color": "Blue",
         "size": "S",
-        "material": "",
+        "material": "Polyester, Fleece",
         "price": 69,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH12"
       }
     },
     {
@@ -9574,6 +11938,44 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH12",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men>Tops>Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9582,19 +11984,21 @@
         "name": "Ajax Full-Zip Sweatshirt -S-Green",
         "color": "Green",
         "size": "S",
-        "material": "",
+        "material": "Polyester, Fleece",
         "price": 69,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men>Tops>Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH12"
       }
     },
     {
@@ -9682,6 +12086,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH12",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Polyester, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9690,19 +12132,21 @@
         "name": "Ajax Full-Zip Sweatshirt -S-Red",
         "color": "Red",
         "size": "S",
-        "material": "",
+        "material": "Polyester, Fleece",
         "price": 69,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH12"
       }
     },
     {
@@ -9790,6 +12234,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9805,12 +12271,13 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "<p>For cold-weather training or post-game layering, you need something more than a basic fleece. Our Marco Lightweight Active Hoodie brings both style and performance to the plate, court, or touchline. The smooth-faced, brushed-back fabric blocks wind and traps body heat, while integrated Cocona® fibers pull moisture away.</p>\n<p>• Light blue heather full zip hoodie.<br />• Fitted flatlock seams.<br />• Matching lining and drawstring. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -9898,6 +12365,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH13",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cocona®",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9906,19 +12411,21 @@
         "name": "Marco Lightweight Active Hoodie-XS-Blue",
         "color": "Blue",
         "size": "XS",
-        "material": "",
+        "material": "Cocona®",
         "price": 74,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH13"
       }
     },
     {
@@ -10004,6 +12511,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH13",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cocona®",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies & Sweatshits",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10012,19 +12557,21 @@
         "name": "Marco Lightweight Active Hoodie-XS-Green",
         "color": "Green",
         "size": "XS",
-        "material": "",
+        "material": "Cocona®",
         "price": 74,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Default Category/Men/Tops/Hoodies & Sweatshits",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH13"
       }
     },
     {
@@ -10113,6 +12660,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH13",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cocona®",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10121,7 +12698,7 @@
         "name": "Marco Lightweight Active Hoodie-XS-Lavender",
         "color": "Lavender",
         "size": "XS",
-        "material": "",
+        "material": "Cocona®",
         "price": 74,
         "weight": {
           "value": 1,
@@ -10133,7 +12710,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH13"
       }
     },
     {
@@ -10220,6 +12799,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH13",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cocona®",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10228,7 +12837,7 @@
         "name": "Marco Lightweight Active Hoodie-S-Blue",
         "color": "Blue",
         "size": "S",
-        "material": "",
+        "material": "Cocona®",
         "price": 74,
         "weight": {
           "value": 1,
@@ -10240,7 +12849,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH13"
       }
     },
     {
@@ -10320,6 +12931,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH13",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cocona®",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies & Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10328,19 +12977,21 @@
         "name": "Marco Lightweight Active Hoodie-S-Green",
         "color": "Green",
         "size": "S",
-        "material": "",
+        "material": "Cocona®",
         "price": 74,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH13"
       }
     },
     {
@@ -10427,6 +13078,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH13",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cocona®",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -10441,7 +13122,7 @@
         "name": "Marco Lightweight Active Hoodie-S-Lavender",
         "color": "Lavender",
         "size": "S",
-        "material": "",
+        "material": "Cocona®",
         "price": null,
         "weight": {
           "value": 1,
@@ -10453,7 +13134,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH13"
       }
     },
     {
@@ -10541,6 +13224,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10561,7 +13258,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -10640,6 +13338,36 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Nylon, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10648,7 +13376,7 @@
         "name": "Beaumont Summit Kit-XS-Orange",
         "color": "Orange",
         "size": "XS",
-        "material": "",
+        "material": "Nylon, Fleece",
         "price": 42,
         "weight": {
           "value": 1,
@@ -10660,7 +13388,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ01"
       }
     },
     {
@@ -10746,6 +13476,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Nylon, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men>Tops>Jackets",
+              "after": "Default Category/Men/Tops/Jackets",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10754,19 +13522,21 @@
         "name": "Beaumont Summit Kit-XS-Red",
         "color": "Red",
         "size": "XS",
-        "material": "",
+        "material": "Nylon, Fleece",
         "price": 42,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men>Tops>Jackets",
+        "categories": "Default Category/Men/Tops/Jackets",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ01"
       }
     },
     {
@@ -10853,6 +13623,44 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Nylon, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Jackets",
+              "after": "Default Category/Men/Tops/Jackets",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10861,19 +13669,21 @@
         "name": "Beaumont Summit Kit-XS-Yellow",
         "color": "Yellow",
         "size": "XS",
-        "material": "",
+        "material": "Nylon, Fleece",
         "price": 42,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Jackets",
+        "categories": "Default Category/Men/Tops/Jackets",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ01"
       }
     },
     {
@@ -10951,6 +13761,36 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Nylon, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -10965,7 +13805,7 @@
         "name": "Beaumont Summit Kit-S-Orange",
         "color": "Orange",
         "size": "S",
-        "material": "",
+        "material": "Nylon, Fleece",
         "price": null,
         "weight": {
           "value": 1,
@@ -10977,7 +13817,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ01"
       }
     },
     {
@@ -11065,6 +13907,44 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Nylon, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Jackets",
+              "after": "Default Category/Men/Tops/Jackets",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -11073,19 +13953,21 @@
         "name": "Beaumont Summit Kit-S-Red",
         "color": "Red",
         "size": "S",
-        "material": "",
+        "material": "Nylon, Fleece",
         "price": 42,
         "weight": {
           "value": 1,
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Jackets",
+        "categories": "Default Category/Men/Tops/Jackets",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ01"
       }
     },
     {
@@ -11173,6 +14055,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Nylon, Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -11181,7 +14093,7 @@
         "name": "Beaumont Summit Kit-S-Yellow",
         "color": "Yellow",
         "size": "S",
-        "material": "",
+        "material": "Nylon, Fleece",
         "price": 42,
         "weight": {
           "value": 1,
@@ -11193,7 +14105,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ01"
       }
     },
     {
@@ -11272,6 +14186,20 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -11298,7 +14226,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -11395,6 +14324,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men>Tops>Jackets",
+              "after": "Default Category/Men/Tops/Jackets",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -11410,12 +14369,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men>Tops>Jackets",
+        "categories": "Default Category/Men/Tops/Jackets",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ02"
       }
     },
     {
@@ -11493,6 +14454,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Jackets",
+              "after": "Default Category/Men/Tops/Jackets",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -11508,12 +14499,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Herren/Oberteile/Jackets",
+        "categories": "Default Category/Men/Tops/Jackets",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ02"
       }
     },
     {
@@ -11600,6 +14593,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -11620,7 +14635,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ02"
       }
     },
     {
@@ -11708,6 +14725,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -11728,7 +14767,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ02"
       }
     },
     {
@@ -11816,6 +14857,36 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Men > Tops > Jackets",
+              "after": "Default Category/Men/Tops/Jackets",
+              "rules": [
+                "normalize-category-path"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -11831,12 +14902,14 @@
           "unit": "kg"
         },
         "product_online": true,
-        "categories": "Men > Tops > Jackets",
+        "categories": "Default Category/Men/Tops/Jackets",
         "description": "",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ02"
       }
     },
     {
@@ -11914,6 +14987,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ02",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -11934,7 +15029,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ02"
       }
     },
     {
@@ -12014,6 +15111,20 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "configurable",
+              "rules": [
+                "type-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -12040,7 +15151,8 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "configurable"
       }
     },
     {
@@ -12128,6 +15240,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -12148,7 +15282,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ04"
       }
     },
     {
@@ -12245,6 +15381,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -12265,7 +15423,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ04"
       }
     },
     {
@@ -12352,6 +15512,28 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -12372,7 +15554,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ04"
       }
     },
     {
@@ -12450,6 +15634,28 @@
           "stage": 4,
           "name": "Attribut-Extraktion",
           "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MJ04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -12470,7 +15676,9 @@
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
-        "meta_keywords": ""
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MJ04"
       }
     }
   ]
