@@ -1,0 +1,78 @@
+---
+import StageSection from '../StageSection.astro';
+import ExampleCard from '../ExampleCard.astro';
+import { countRule, examples, flagged, products } from '../../lib/results';
+import materials from '../../../data/generated/stage4-material.json';
+import { plainText } from '../../../pipeline/stages/stage4-extract';
+
+const evidenceOf = (sku: string) => (materials as Record<string, { evidence: string | null }>)[sku]?.evidence ?? null;
+
+// A variant where both color and size were empty, then two material extractions.
+const fromSku = examples(4, ['extract-from-sku'], {
+  skip: (p) => (p.stages.find((s) => s.stage === 4)?.changes.length ?? 0) < 2,
+});
+const fromText = examples(4, ['ai-extract-from-description', 'ai-extract-from-description'], {
+  skip: (p) => String(p.final.material).split(',').length < 2,
+});
+const noMaterial = flagged(4, (i) => i.field === 'material', 1);
+
+/** The sentence around the evidence, with the evidence itself marked. */
+function context(sku: string): { pre: string; hit: string; post: string } | null {
+  const ev = evidenceOf(sku);
+  const p = products.find((x) => x.final.sku === sku);
+  if (!ev || !p) return null;
+  const text = plainText(String(p.final.description));
+  const i = text.toLowerCase().indexOf(ev.toLowerCase());
+  if (i < 0) return null;
+  const pre = text.slice(Math.max(0, i - 60), i);
+  return { pre: (i > 60 ? '…' : '') + pre, hit: text.slice(i, i + ev.length), post: text.slice(i + ev.length, i + ev.length + 40) + '…' };
+}
+const missing = products.filter((p) => !p.dropped && p.issues.some((i) => i.stage === 4 && i.field === 'material')).length;
+---
+
+<StageSection
+  n={4}
+  kinds={['Regeln', 'KI']}
+  result={`${countRule(4, 'extract-from-sku')} Farb- und Größenfelder aus der SKU, ${countRule(4, 'ai-extract-from-description')} Materialangaben aus Text, ${missing} Produkte ohne Angabe markiert`}
+>
+  <Fragment slot="source">
+    Oft steckt die Information schon im Datensatz, nur nicht im richtigen Feld. Die Variante
+    <code class="font-mono text-sm">MH01-XS-Orange</code> trägt Größe und Farbe im Namen, die Felder dafür sind leer.
+    Das Material steht, wenn überhaupt, im Fließtext der Beschreibung.
+  </Fragment>
+  <Fragment slot="why">
+    Filter und Varianten brauchen echte Felder. Die SKU folgt einem festen Muster, dafür reicht eine Regel. Fließtext
+    braucht Sprachverständnis, dafür die KI. Damit sie nichts erfindet, muss sie die Textstelle zitieren, und das
+    Skript prüft, dass dieses Zitat wörtlich in der Beschreibung steht. Nennt der Text kein Material, bleibt das Feld
+    leer.
+  </Fragment>
+
+  {fromSku.map((e) => <ExampleCard example={e} />)}
+
+  {
+    fromText.map((e) => {
+      const c = context(e.sku);
+      return (
+        <ExampleCard example={e}>
+          {c && (
+            <blockquote class="border-t border-line bg-ai-bg/60 px-4 py-3 text-sm leading-relaxed text-muted sm:px-5">
+              <span class="block text-xs font-semibold tracking-wide text-ai uppercase">Beleg in der Beschreibung</span>
+              {c.pre}
+              <mark class="rounded-sm bg-ai/15 px-0.5 text-ai">{c.hit}</mark>
+              {c.post}
+            </blockquote>
+          )}
+        </ExampleCard>
+      );
+    })
+  }
+
+  {
+    noMaterial.map((e) => (
+      <ExampleCard
+        example={e}
+        note="Die Beschreibung nennt kein Material. Statt zu raten, bleibt das Feld leer und ein Mensch entscheidet."
+      />
+    ))
+  }
+</StageSection>
