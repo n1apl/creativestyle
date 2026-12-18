@@ -7,13 +7,14 @@ import { profile, printProfile } from './stages/stage0-profile.ts';
 import { syntactic } from './stages/stage1-syntactic.ts';
 import { format } from './stages/stage2-format.ts';
 import { standardize } from './stages/stage3-standardize.ts';
+import { extract } from './stages/stage4-extract.ts';
 import { writePending } from './generated.ts';
 import type { Product, Record_, Stage, Value } from './types.ts';
 
 const INPUT = 'data/input/magento_messy_input_100.csv';
 const OUTPUT = 'src/data/results.json';
 
-const STAGES: Stage[] = [syntactic, format, standardize];
+const STAGES: Stage[] = [syntactic, format, standardize, extract];
 
 const [header, ...body] = parseCsv(readFileSync(INPUT, 'utf8'));
 const rows: Product[] = body

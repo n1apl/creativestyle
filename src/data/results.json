@@ -602,9 +602,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MH01",
         "name": "Chaz Kangeroo Hoodie",
@@ -713,6 +724,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -807,13 +823,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Gray",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH01-XS-Gray",
         "name": "Chaz Kangeroo Hoodie-XS-Gray",
-        "color": "",
+        "color": "Gray",
         "size": "XS",
         "material": "",
         "price": 52,
@@ -902,14 +932,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Orange",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH01-XS-Orange",
         "name": "Chaz Kangeroo Hoodie-XS-Orange",
-        "color": "",
-        "size": "",
+        "color": "Orange",
+        "size": "XS",
         "material": "",
         "price": 52,
         "weight": {
@@ -1004,6 +1056,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -1099,6 +1156,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1106,7 +1177,7 @@
         "sku": "MH01-S-Gray",
         "name": "Chaz Kangeroo Hoodie-S-Gray",
         "color": "Gray",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 52,
         "weight": {
@@ -1202,6 +1273,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1209,7 +1294,7 @@
         "sku": "MH01-S-Orange",
         "name": "Chaz Kangeroo Hoodie-S-Orange",
         "color": "Orange",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 52,
         "weight": {
@@ -1295,9 +1380,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MH02",
         "name": "Teton Pullover Hoodie",
@@ -1379,14 +1475,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH02-XS-Black",
         "name": "Teton Pullover Hoodie-XS-Black",
-        "color": "",
-        "size": "",
+        "color": "Black",
+        "size": "XS",
         "material": "",
         "price": 70,
         "weight": {
@@ -1473,6 +1591,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1480,7 +1612,7 @@
         "sku": "MH02-XS-Purple",
         "name": "Teton Pullover Hoodie-XS-Purple",
         "color": "Purple",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 70,
         "weight": {
@@ -1566,6 +1698,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1573,7 +1719,7 @@
         "sku": "MH02-XS-Red",
         "name": "Teton Pullover Hoodie-XS-Red",
         "color": "Red",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 70,
         "weight": {
@@ -1669,6 +1815,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -1676,7 +1836,7 @@
         "sku": "MH02-S-Black",
         "name": "Teton Pullover Hoodie-S-Black",
         "color": "Black",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 70,
         "weight": {
@@ -1764,13 +1924,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Purple",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH02-S-Purple",
         "name": "Teton Pullover Hoodie-S-Purple",
-        "color": "",
+        "color": "Purple",
         "size": "S",
         "material": "",
         "price": 70,
@@ -1850,13 +2024,27 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH02-S-Red",
         "name": "Teton Pullover Hoodie-S-Red",
-        "color": "",
+        "color": "Red",
         "size": "S",
         "material": "",
         "price": 70,
@@ -1944,9 +2132,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MH03",
         "name": "Bruno Compete Hoodie",
@@ -2038,14 +2237,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH03-XS-Black",
         "name": "Bruno Compete Hoodie-XS-Black",
-        "color": "",
-        "size": "",
+        "color": "Black",
+        "size": "XS",
         "material": "",
         "price": 63,
         "weight": {
@@ -2123,6 +2344,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2130,7 +2365,7 @@
         "sku": "MH03-XS-Blue",
         "name": "Bruno Compete Hoodie-XS-Blue",
         "color": "Blue",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 63,
         "weight": {
@@ -2226,6 +2461,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -2311,14 +2551,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH03-S-Black",
         "name": "Bruno Compete Hoodie-S-Black",
-        "color": "",
-        "size": "",
+        "color": "Black",
+        "size": "S",
         "material": "",
         "price": 63,
         "weight": {
@@ -2405,14 +2667,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Blue",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH03-S-Blue",
         "name": "Bruno Compete Hoodie-S-Blue",
-        "color": "",
-        "size": "",
+        "color": "Blue",
+        "size": "S",
         "material": "S",
         "price": 63,
         "weight": {
@@ -2498,6 +2782,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2505,7 +2803,7 @@
         "sku": "MH03-S-Green",
         "name": "Bruno Compete Hoodie-S-Green",
         "color": "Green",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 63,
         "weight": {
@@ -2601,6 +2899,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "material",
+              "before": "",
+              "after": "Fleece",
+              "rules": [
+                "ai-extract-from-description"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -2609,7 +2921,7 @@
         "name": "Frankie Sweatshirt",
         "color": "",
         "size": "",
-        "material": "",
+        "material": "Fleece",
         "price": 60,
         "weight": {
           "value": 1,
@@ -2694,14 +3006,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH04-XS-Green",
         "name": "Frankie Sweatshirt-XS-Green",
-        "color": "",
-        "size": "",
+        "color": "Green",
+        "size": "XS",
         "material": "",
         "price": 60,
         "weight": {
@@ -2789,13 +3123,27 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "White",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH04-XS-White",
         "name": "Frankie Sweatshirt-XS-White",
-        "color": "",
+        "color": "White",
         "size": "XS",
         "material": "",
         "price": 60,
@@ -2883,6 +3231,28 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Yellow",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -2895,8 +3265,8 @@
       "final": {
         "sku": "MH04-XS-Yellow",
         "name": "Frankie Sweatshirt-XS-Yellow",
-        "color": "",
-        "size": "",
+        "color": "Yellow",
+        "size": "XS",
         "material": "",
         "price": null,
         "weight": {
@@ -3000,6 +3370,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3007,7 +3391,7 @@
         "sku": "MH04-S-Green",
         "name": "Frankie Sweatshirt-S-Green",
         "color": "Green",
-        "size": "",
+        "size": "S",
         "material": "S",
         "price": 60,
         "weight": {
@@ -3094,13 +3478,27 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "White",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH04-S-White",
         "name": "Frankie Sweatshirt-S-White",
-        "color": "",
+        "color": "White",
         "size": "S",
         "material": "",
         "price": 60,
@@ -3197,6 +3595,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Yellow",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -3209,7 +3621,7 @@
       "final": {
         "sku": "MH04-S-Yellow",
         "name": "Frankie Sweatshirt-S-Yellow",
-        "color": "",
+        "color": "Yellow",
         "size": "S",
         "material": "",
         "price": null,
@@ -3297,9 +3709,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MH05",
         "name": "Hollister Backyard Sweatshirt",
@@ -3383,14 +3806,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH05-XS-Green",
         "name": "Hollister Backyard Sweatshirt-XS-Green",
-        "color": "",
-        "size": "",
+        "color": "Green",
+        "size": "XS",
         "material": "",
         "price": 52,
         "weight": {
@@ -3476,6 +3921,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3483,7 +3942,7 @@
         "sku": "MH05-XS-Red",
         "name": "Hollister Backyard Sweatshirt-XS-Red",
         "color": "Red",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 52,
         "weight": {
@@ -3560,6 +4019,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -3567,7 +4040,7 @@
         "sku": "MH05-XS-White",
         "name": "Hollister Backyard Sweatshirt-XS-White",
         "color": "White",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 52,
         "weight": {
@@ -3645,14 +4118,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH05-S-Green",
         "name": "Hollister Backyard Sweatshirt-S-Green",
-        "color": "",
-        "size": "",
+        "color": "Green",
+        "size": "S",
         "material": "",
         "price": 52,
         "weight": {
@@ -3731,14 +4226,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH05-S-Red",
         "name": "Hollister Backyard Sweatshirt-S-Red",
-        "color": "",
-        "size": "",
+        "color": "Red",
+        "size": "S",
         "material": "",
         "price": 52,
         "weight": {
@@ -3816,14 +4333,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "White",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH05-S-White",
         "name": "Hollister Backyard Sweatshirt-S-White",
-        "color": "",
-        "size": "",
+        "color": "White",
+        "size": "S",
         "material": "",
         "price": 52,
         "weight": {
@@ -3909,9 +4448,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MH06",
         "name": "Stark Fundamental Hoodie",
@@ -4002,6 +4552,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4096,6 +4651,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4182,13 +4742,27 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Purple",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH06-XS-Purple",
         "name": "Stark Fundamental Hoodie-XS-Purple",
-        "color": "",
+        "color": "Purple",
         "size": "XS",
         "material": "",
         "price": 42,
@@ -4277,14 +4851,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH06-S-Black",
         "name": "Stark Fundamental Hoodie-S-Black",
-        "color": "",
-        "size": "",
+        "color": "Black",
+        "size": "S",
         "material": "",
         "price": 42,
         "weight": {
@@ -4371,14 +4967,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Blue",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH06-S-Blue",
         "name": "Stark Fundamental Hoodie-S-Blue",
-        "color": "",
-        "size": "",
+        "color": "Blue",
+        "size": "S",
         "material": "",
         "price": 42,
         "weight": {
@@ -4473,14 +5091,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Purple",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH06-S-Purple",
         "name": "Stark Fundamental Hoodie-S-Purple",
-        "color": "",
-        "size": "",
+        "color": "Purple",
+        "size": "S",
         "material": "",
         "price": 42,
         "weight": {
@@ -4567,9 +5207,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MH07",
         "name": "Hero Hoodie",
@@ -4661,13 +5312,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH07-XS-Black",
         "name": "Hero Hoodie-XS-Black",
-        "color": "",
+        "color": "Black",
         "size": "XS",
         "material": "",
         "price": 54,
@@ -4747,14 +5412,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Gray",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH07-XS-Gray",
         "name": "Hero Hoodie-XS-Gray",
-        "color": "",
-        "size": "",
+        "color": "Gray",
+        "size": "XS",
         "material": "",
         "price": 54,
         "weight": {
@@ -4849,6 +5536,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -4944,13 +5636,27 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH07-S-Black",
         "name": "Hero Hoodie-S-Black",
-        "color": "",
+        "color": "Black",
         "size": "S",
         "material": "",
         "price": 54,
@@ -5037,14 +5743,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Gray",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH07-S-Gray",
         "name": "Hero Hoodie-S-Gray",
-        "color": "",
-        "size": "",
+        "color": "Gray",
+        "size": "S",
         "material": "",
         "price": 54,
         "weight": {
@@ -5122,14 +5850,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH07-S-Green",
         "name": "Hero Hoodie-S-Green",
-        "color": "",
-        "size": "",
+        "color": "Green",
+        "size": "S",
         "material": "",
         "price": 54,
         "weight": {
@@ -5217,9 +5967,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MH08",
         "name": "Oslo Trek Hoodie",
@@ -5303,14 +6064,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Brown",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH08-XS-Brown",
         "name": "Oslo Trek Hoodie-XS-Brown",
-        "color": "",
-        "size": "",
+        "color": "Brown",
+        "size": "XS",
         "material": "XS",
         "price": 42,
         "weight": {
@@ -5406,6 +6189,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5413,7 +6210,7 @@
         "sku": "MH08-XS-Purple",
         "name": "Oslo Trek Hoodie-XS-Purple",
         "color": "Purple",
-        "size": "",
+        "size": "XS",
         "material": "XS",
         "price": 42,
         "weight": {
@@ -5499,13 +6296,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH08-XS-Red",
         "name": "Oslo Trek Hoodie-XS-Red",
-        "color": "",
+        "color": "Red",
         "size": "XS",
         "material": "",
         "price": 42,
@@ -5585,14 +6396,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Brown",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH08-S-Brown",
         "name": "Oslo Trek Hoodie-S-Brown",
-        "color": "",
-        "size": "",
+        "color": "Brown",
+        "size": "S",
         "material": "",
         "price": 42,
         "weight": {
@@ -5670,14 +6503,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Purple",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH08-S-Purple",
         "name": "Oslo Trek Hoodie-S-Purple",
-        "color": "",
-        "size": "",
+        "color": "Purple",
+        "size": "S",
         "material": "",
         "price": 42,
         "weight": {
@@ -5763,6 +6618,11 @@
         {
           "stage": 3,
           "name": "Werte-Standardisierung",
+          "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
           "changes": []
         }
       ],
@@ -5858,9 +6718,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MH09",
         "name": "Abominable Hoodie",
@@ -5952,6 +6823,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -5959,7 +6844,7 @@
         "sku": "MH09-XS-Blue",
         "name": "Abominable Hoodie-XS-Blue",
         "color": "Blue",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 69,
         "weight": {
@@ -6036,14 +6921,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH09-XS-Green",
         "name": "Abominable Hoodie-XS-Green",
-        "color": "",
-        "size": "",
+        "color": "Green",
+        "size": "XS",
         "material": "",
         "price": 69,
         "weight": {
@@ -6137,6 +7044,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6144,7 +7065,7 @@
         "sku": "MH09-XS-Red",
         "name": "Abominable Hoodie-XS-Red",
         "color": "Red",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 69,
         "weight": {
@@ -6231,13 +7152,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Blue",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH09-S-Blue",
         "name": "Abominable Hoodie-S-Blue",
-        "color": "",
+        "color": "Blue",
         "size": "S",
         "material": "",
         "price": 69,
@@ -6317,13 +7252,27 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH09-S-Green",
         "name": "Abominable Hoodie-S-Green",
-        "color": "",
+        "color": "Green",
         "size": "S",
         "material": "",
         "price": 69,
@@ -6402,14 +7351,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH09-S-Red",
         "name": "Abominable Hoodie-S-Red",
-        "color": "",
-        "size": "",
+        "color": "Red",
+        "size": "S",
         "material": "",
         "price": 69,
         "weight": {
@@ -6513,6 +7484,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "material",
+              "before": "",
+              "after": "LumaTech™",
+              "rules": [
+                "ai-extract-from-description"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -6521,7 +7506,7 @@
         "name": "Mach Street Sweatshirt",
         "color": "",
         "size": "",
-        "material": "",
+        "material": "LumaTech™",
         "price": 62,
         "weight": {
           "value": 1,
@@ -6598,14 +7583,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH10-XS-Black",
         "name": "Mach Street Sweatshirt -XS-Black",
-        "color": "",
-        "size": "",
+        "color": "Black",
+        "size": "XS",
         "material": "",
         "price": 62,
         "weight": {
@@ -6684,14 +7691,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Blue",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH10-XS-Blue",
         "name": "Mach Street Sweatshirt -XS-Blue",
-        "color": "",
-        "size": "",
+        "color": "Blue",
+        "size": "XS",
         "material": "",
         "price": 62,
         "weight": {
@@ -6778,14 +7807,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH10-XS-Red",
         "name": "Mach Street Sweatshirt -XS-Red",
-        "color": "",
-        "size": "",
+        "color": "Red",
+        "size": "XS",
         "material": "",
         "price": 62,
         "weight": {
@@ -6872,14 +7923,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH10-S-Black",
         "name": "Mach Street Sweatshirt -S-Black",
-        "color": "",
-        "size": "",
+        "color": "Black",
+        "size": "S",
         "material": "",
         "price": 62,
         "weight": {
@@ -6966,13 +8039,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Blue",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH10-S-Blue",
         "name": "Mach Street Sweatshirt -S-Blue",
-        "color": "",
+        "color": "Blue",
         "size": "S",
         "material": "",
         "price": 62,
@@ -7052,14 +8139,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH10-S-Red",
         "name": "Mach Street Sweatshirt -S-Red",
-        "color": "",
-        "size": "",
+        "color": "Red",
+        "size": "S",
         "material": "",
         "price": 62,
         "weight": {
@@ -7154,6 +8263,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cotton, Polyester, Fleece",
+              "rules": [
+                "ai-extract-from-description"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -7168,7 +8291,7 @@
         "name": "Grayson Crewneck Sweatshirt",
         "color": "",
         "size": "",
-        "material": "",
+        "material": "Cotton, Polyester, Fleece",
         "price": null,
         "weight": {
           "value": 1,
@@ -7244,14 +8367,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Orange",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH11-XS-Orange",
         "name": "Grayson Crewneck Sweatshirt -XS-Orange",
-        "color": "",
-        "size": "",
+        "color": "Orange",
+        "size": "XS",
         "material": "",
         "price": 64,
         "weight": {
@@ -7338,14 +8483,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH11-XS-Red",
         "name": "Grayson Crewneck Sweatshirt -XS-Red",
-        "color": "",
-        "size": "",
+        "color": "Red",
+        "size": "XS",
         "material": "",
         "price": 64,
         "weight": {
@@ -7422,14 +8589,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "White",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH11-XS-White",
         "name": "Grayson Crewneck Sweatshirt -XS-White",
-        "color": "",
-        "size": "",
+        "color": "White",
+        "size": "XS",
         "material": "",
         "price": 64,
         "weight": {
@@ -7517,6 +8706,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7524,7 +8727,7 @@
         "sku": "MH11-S-Orange",
         "name": "Grayson Crewneck Sweatshirt -S-Orange",
         "color": "Orange",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 64,
         "weight": {
@@ -7601,13 +8804,27 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH11-S-Red",
         "name": "Grayson Crewneck Sweatshirt -S-Red",
-        "color": "",
+        "color": "Red",
         "size": "S",
         "material": "",
         "price": 64,
@@ -7685,14 +8902,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "White",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH11-S-White",
         "name": "Grayson Crewneck Sweatshirt -S-White",
-        "color": "",
-        "size": "",
+        "color": "White",
+        "size": "S",
         "material": "",
         "price": 64,
         "weight": {
@@ -7787,6 +9026,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "material",
+              "before": "",
+              "after": "Polyester, Fleece",
+              "rules": [
+                "ai-extract-from-description"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7795,7 +9048,7 @@
         "name": "Ajax Full-Zip Sweatshirt",
         "color": "",
         "size": "",
-        "material": "",
+        "material": "Polyester, Fleece",
         "price": 69,
         "weight": {
           "value": 1,
@@ -7872,6 +9125,28 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Blue",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -7884,8 +9159,8 @@
       "final": {
         "sku": "MH12-XS-Blue",
         "name": "Ajax Full-Zip Sweatshirt -XS-Blue",
-        "color": "",
-        "size": "",
+        "color": "Blue",
+        "size": "XS",
         "material": "",
         "price": null,
         "weight": {
@@ -7972,6 +9247,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -7979,7 +9268,7 @@
         "sku": "MH12-XS-Green",
         "name": "Ajax Full-Zip Sweatshirt -XS-Green",
         "color": "Green",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 69,
         "weight": {
@@ -8066,14 +9355,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH12-XS-Red",
         "name": "Ajax Full-Zip Sweatshirt -XS-Red",
-        "color": "",
-        "size": "",
+        "color": "Red",
+        "size": "XS",
         "material": "",
         "price": 69,
         "weight": {
@@ -8160,6 +9471,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8167,7 +9492,7 @@
         "sku": "MH12-S-Blue",
         "name": "Ajax Full-Zip Sweatshirt -S-Blue",
         "color": "Blue",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 69,
         "weight": {
@@ -8243,6 +9568,11 @@
         {
           "stage": 3,
           "name": "Werte-Standardisierung",
+          "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
           "changes": []
         }
       ],
@@ -8338,13 +9668,27 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH12-S-Red",
         "name": "Ajax Full-Zip Sweatshirt -S-Red",
-        "color": "",
+        "color": "Red",
         "size": "S",
         "material": "",
         "price": 69,
@@ -8432,6 +9776,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "material",
+              "before": "",
+              "after": "Cocona®",
+              "rules": [
+                "ai-extract-from-description"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8440,7 +9798,7 @@
         "name": "Marco Lightweight Active Hoodie",
         "color": "",
         "size": "",
-        "material": "",
+        "material": "Cocona®",
         "price": 74,
         "weight": {
           "value": 1,
@@ -8526,6 +9884,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8533,7 +9905,7 @@
         "sku": "MH13-XS-Blue",
         "name": "Marco Lightweight Active Hoodie-XS-Blue",
         "color": "Blue",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 74,
         "weight": {
@@ -8610,14 +9982,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH13-XS-Green",
         "name": "Marco Lightweight Active Hoodie-XS-Green",
-        "color": "",
-        "size": "",
+        "color": "Green",
+        "size": "XS",
         "material": "",
         "price": 74,
         "weight": {
@@ -8705,6 +10099,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8712,7 +10120,7 @@
         "sku": "MH13-XS-Lavender",
         "name": "Marco Lightweight Active Hoodie-XS-Lavender",
         "color": "Lavender",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 74,
         "weight": {
@@ -8790,14 +10198,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Blue",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MH13-S-Blue",
         "name": "Marco Lightweight Active Hoodie-S-Blue",
-        "color": "",
-        "size": "",
+        "color": "Blue",
+        "size": "S",
         "material": "",
         "price": 74,
         "weight": {
@@ -8876,6 +10306,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -8883,7 +10327,7 @@
         "sku": "MH13-S-Green",
         "name": "Marco Lightweight Active Hoodie-S-Green",
         "color": "Green",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 74,
         "weight": {
@@ -8969,6 +10413,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Lavender",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -8981,7 +10439,7 @@
       "final": {
         "sku": "MH13-S-Lavender",
         "name": "Marco Lightweight Active Hoodie-S-Lavender",
-        "color": "",
+        "color": "Lavender",
         "size": "S",
         "material": "",
         "price": null,
@@ -9069,6 +10527,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "material",
+              "before": "",
+              "after": "Nylon, Fleece",
+              "rules": [
+                "ai-extract-from-description"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9077,7 +10549,7 @@
         "name": "Beaumont Summit Kit",
         "color": "",
         "size": "",
-        "material": "",
+        "material": "Nylon, Fleece",
         "price": 42,
         "weight": {
           "value": 1,
@@ -9163,6 +10635,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9247,14 +10724,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Red",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ01-XS-Red",
         "name": "Beaumont Summit Kit-XS-Red",
-        "color": "",
-        "size": "",
+        "color": "Red",
+        "size": "XS",
         "material": "",
         "price": 42,
         "weight": {
@@ -9340,6 +10839,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9347,7 +10860,7 @@
         "sku": "MJ01-XS-Yellow",
         "name": "Beaumont Summit Kit-XS-Yellow",
         "color": "Yellow",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 42,
         "weight": {
@@ -9433,6 +10946,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [
@@ -9542,6 +11060,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -9636,6 +11159,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -9643,7 +11180,7 @@
         "sku": "MJ01-S-Yellow",
         "name": "Beaumont Summit Kit-S-Yellow",
         "color": "Yellow",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 42,
         "weight": {
@@ -9730,9 +11267,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MJ02",
         "name": "Hyperion Elements Jacket",
@@ -9825,14 +11373,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ02-XS-Green",
         "name": "Hyperion Elements Jacket-XS-Green",
-        "color": "",
-        "size": "",
+        "color": "Green",
+        "size": "XS",
         "material": "",
         "price": 51,
         "weight": {
@@ -9909,13 +11479,27 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Orange",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ02-XS-Orange",
         "name": "Hyperion Elements Jacket-XS-Orange",
-        "color": "",
+        "color": "Orange",
         "size": "XS",
         "material": "",
         "price": 51,
@@ -10002,6 +11586,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10009,7 +11607,7 @@
         "sku": "MJ02-XS-Red",
         "name": "Hyperion Elements Jacket-XS-Red",
         "color": "Red",
-        "size": "",
+        "size": "XS",
         "material": "XS",
         "price": 51,
         "weight": {
@@ -10096,6 +11694,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10103,7 +11715,7 @@
         "sku": "MJ02-S-Green",
         "name": "Hyperion Elements Jacket-S-Green",
         "color": "Green",
-        "size": "",
+        "size": "S",
         "material": "",
         "price": 51,
         "weight": {
@@ -10182,14 +11794,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "S",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Orange",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ02-S-Orange",
         "name": "Hyperion Elements Jacket-S-Orange",
-        "color": "",
-        "size": "",
+        "color": "Orange",
+        "size": "S",
         "material": "",
         "price": 51,
         "weight": {
@@ -10275,6 +11909,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],
@@ -10370,9 +12009,20 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
       "final": {
         "sku": "MJ04",
         "name": "Kenobi Trail Jacket",
@@ -10456,14 +12106,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ04-XS-Black",
         "name": "Kenobi Trail Jacket-XS-Black",
-        "color": "",
-        "size": "",
+        "color": "Black",
+        "size": "XS",
         "material": "",
         "price": 47,
         "weight": {
@@ -10559,6 +12231,20 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
@@ -10566,7 +12252,7 @@
         "sku": "MJ04-XS-Blue",
         "name": "Kenobi Trail Jacket-XS-Blue",
         "color": "Blue",
-        "size": "",
+        "size": "XS",
         "material": "",
         "price": 47,
         "weight": {
@@ -10644,14 +12330,36 @@
           "stage": 3,
           "name": "Werte-Standardisierung",
           "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Purple",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
       "final": {
         "sku": "MJ04-XS-Purple",
         "name": "Kenobi Trail Jacket-XS-Purple",
-        "color": "",
-        "size": "",
+        "color": "Purple",
+        "size": "XS",
         "material": "",
         "price": 47,
         "weight": {
@@ -10737,6 +12445,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
         }
       ],
       "issues": [],

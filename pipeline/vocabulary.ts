@@ -19,3 +19,8 @@ export const ALIASES: Record<'color' | 'size', Record<string, string>> = {
 };
 
 export const VOCAB = { color: COLORS, size: SIZES } as const;
+
+/** Material attribute options (multi-select). */
+export const MATERIALS = [
+  'Cocona®', 'Cotton', 'Fleece', 'LumaTech™', 'Nylon', 'Polyester', 'Wool',
+] as const;

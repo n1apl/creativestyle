@@ -1,0 +1,18 @@
+{
+  "MH01": { "material": [], "evidence": null },
+  "MH02": { "material": [], "evidence": null },
+  "MH03": { "material": [], "evidence": null },
+  "MH04": { "material": ["Fleece"], "evidence": "The soft fleece fabric keeps you toasty" },
+  "MH05": { "material": [], "evidence": null },
+  "MH06": { "material": [], "evidence": null },
+  "MH07": { "material": [], "evidence": null },
+  "MH08": { "material": [], "evidence": null },
+  "MH09": { "material": [], "evidence": null },
+  "MH10": { "material": ["LumaTech™"], "evidence": "LumaTech™ moisture-wicking fabric" },
+  "MH11": { "material": ["Cotton", "Polyester", "Fleece"], "evidence": "80% cotton/20% polyester fleece" },
+  "MH12": { "material": ["Polyester", "Fleece"], "evidence": "100% bonded polyester fleece" },
+  "MH13": { "material": ["Cocona®"], "evidence": "integrated Cocona® fibers" },
+  "MJ01": { "material": ["Nylon", "Fleece"], "evidence": "smooth nylon shell around the Beaumont Summit Kit combats wind, reinforced with a cold-fighting brushed fleece layer" },
+  "MJ02": { "material": [], "evidence": null },
+  "MJ04": { "material": [], "evidence": null }
+}
