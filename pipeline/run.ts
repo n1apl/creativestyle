@@ -5,12 +5,13 @@ import { dirname } from 'node:path';
 import { parseCsv } from './csv.ts';
 import { profile, printProfile } from './stages/stage0-profile.ts';
 import { syntactic } from './stages/stage1-syntactic.ts';
+import { format } from './stages/stage2-format.ts';
 import type { Product, Record_, Stage, Value } from './types.ts';
 
 const INPUT = 'data/input/magento_messy_input_100.csv';
 const OUTPUT = 'src/data/results.json';
 
-const STAGES: Stage[] = [syntactic];
+const STAGES: Stage[] = [syntactic, format];
 
 const [header, ...body] = parseCsv(readFileSync(INPUT, 'utf8'));
 const rows: Product[] = body
