@@ -1,0 +1,59 @@
+---
+import StageSection from '../StageSection.astro';
+import { column, data, fieldLabel, visible } from '../../lib/results';
+
+// Columns whose variety tells the story best; each shows its value formats.
+const shown = ['price', 'weight', 'product_online', 'size', 'sku', 'categories'].map(column);
+const findings = data.profile.columns.reduce(
+  (n, c) => n + c.leadingOrTrailingSpace + c.doubleSpace + c.htmlEntities,
+  0,
+);
+---
+
+<StageSection n={0} kinds={[]} result={`${data.profile.rows} Zeilen, ${data.profile.columns.length} Spalten vermessen, nichts verändert`}>
+  <Fragment slot="source">
+    Niemand weiß genau, was in einem Export steckt, bis man nachsieht. Jedes Quellsystem hat die Daten auf seine Art
+    geschrieben, und die Unterschiede sind beim Durchscrollen einer Tabelle kaum zu sehen.
+  </Fragment>
+  <Fragment slot="why">
+    Das Profil zählt pro Spalte leere Felder, Formate und Schreibweisen, ohne etwas zu ändern. Daraus ergibt sich,
+    welche Regeln überhaupt nötig sind. So wird nichts repariert, was gar nicht kaputt ist. Allein Leerzeichen,
+    doppelte Leerzeichen und HTML-Entities: {findings} Fundstellen.
+  </Fragment>
+
+  {
+    shown.map((c) => (
+      <article class="reveal rounded-xl border border-line bg-white p-4 sm:p-5">
+        <header class="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 class="font-semibold">
+            {fieldLabel(c.column)} <code class="ml-1 font-mono text-xs text-muted">{c.column}</code>
+          </h3>
+          <p class="font-mono text-xs text-muted">
+            {c.distinct} verschiedene Werte · {c.empty} leer
+          </p>
+        </header>
+        <ul class="mt-3 flex flex-wrap gap-2">
+          {(c.values
+            ? c.values.map((v) => ({ example: v.value, count: v.count }))
+            : c.shapes.map((s) => ({ example: s.example, count: s.count }))
+          )
+            .slice(0, 6)
+            .map((v) => (
+              <li class="flex max-w-full items-center gap-2 rounded-md bg-before-bg px-2 py-1 font-mono text-sm">
+                <span class="truncate text-before">{visible(v.example)}</span>
+                <span class="shrink-0 text-xs text-muted">×{v.count}</span>
+              </li>
+            ))}
+        </ul>
+        {c.caseVariants.length > 0 && (
+          <p class="mt-3 text-sm text-muted">
+            Gleich bis auf Groß-/Kleinschreibung: {c.caseVariants.map((g) => g.join(' / ')).join(', ')}
+          </p>
+        )}
+      </article>
+    ))
+  }
+  <p class="reveal text-sm text-muted">
+    ␣ markiert ein Leerzeichen, das man sonst nicht sehen würde. Bei langen Spalten steht ein Beispiel pro Format.
+  </p>
+</StageSection>

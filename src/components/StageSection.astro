@@ -1,0 +1,45 @@
+---
+import { STAGES, anchor } from '../lib/stages';
+
+interface Props {
+  n: number;
+  /** One-line result, e.g. "47 von 116 Zeilen geändert". */
+  result?: string;
+  /** Kinds of work in this stage. */
+  kinds: ('Regeln' | 'KI')[];
+}
+const { n, result, kinds } = Astro.props;
+const stage = STAGES.find((s) => s.n === n)!;
+---
+
+<section id={anchor(n)} class="scroll-mt-6 border-t border-line" aria-labelledby={`${anchor(n)}-title`}>
+  <div class="mx-auto grid max-w-5xl gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14">
+    <div class="lg:sticky lg:top-8 lg:self-start">
+      <div class="reveal">
+        <p class="flex items-center gap-3 font-mono text-xs tracking-widest text-muted uppercase">
+          <span class="flex size-8 items-center justify-center rounded-full bg-ink text-sm text-paper">{n}</span>
+          Stufe {n}
+          {kinds.map((k) => (
+            <span class:list={['rounded px-1.5 py-0.5 normal-case tracking-normal', k === 'KI' ? 'bg-ai-bg text-ai' : 'bg-line text-ink']}>{k}</span>
+          ))}
+        </p>
+        <h2 id={`${anchor(n)}-title`} class="mt-4 text-3xl font-bold tracking-tight text-balance">{stage.title}</h2>
+        <p class="mt-1 text-lg text-muted">{stage.teaser}</p>
+      </div>
+      <div class="reveal mt-6 space-y-5 leading-relaxed">
+        <div>
+          <h3 class="text-sm font-semibold tracking-wide text-accent uppercase">Woher der Fehler kommt</h3>
+          <p class="mt-1"><slot name="source" /></p>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold tracking-wide text-accent uppercase">Warum diese Maßnahme</h3>
+          <p class="mt-1"><slot name="why" /></p>
+        </div>
+        {result && <p class="font-mono text-sm text-muted">→ {result}</p>}
+      </div>
+    </div>
+    <div class="min-w-0 space-y-4">
+      <slot />
+    </div>
+  </div>
+</section>
