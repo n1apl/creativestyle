@@ -38,8 +38,7 @@ and committed as static data in `data/generated/`:
 The pipeline script only reads these files and checks every value before using
 it. Values must be allowed options, material evidence and copy sources must
 appear word for word in the description, and SEO texts must stay within length
-limits. Anything that
-fails a check is flagged for review, not applied. Changes that come from these
+limits. Anything that fails a check is flagged for review, not applied. Changes that come from these
 files carry rule ids starting with `ai-`.
 
 ### Enrichment is grounded in the existing description
@@ -56,8 +55,8 @@ covers the source passages, not every German sentence; the passages make it a
 matter of seconds for a person to confirm that a text says nothing beyond them.
 
 Copy is written once per configurable product. Variants inherit the parent's
-meta description, keywords and short description and get their own title with
-color and size. In Magento, variants of a configurable product are usually "Not
+meta description and short description unchanged, its keywords plus their own
+color, and get their own title with color and size. In Magento, variants of a configurable product are usually "Not
 Visible Individually", so search engines only see the parent page.
 
 `meta_keywords` is filled because Magento carries the field, although search
