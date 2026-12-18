@@ -1,21 +1,11 @@
 ---
-import '../styles/global.css';
-
-const base = import.meta.env.BASE_URL;
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="de">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
-		<link rel="icon" href={`${base}favicon.ico`} />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Produktdaten aufräumen</title>
-	</head>
-	<body class="min-h-screen bg-white px-6 py-16 text-neutral-900">
-		<main class="mx-auto max-w-2xl">
-			<h1 class="text-3xl font-bold">Produktdaten aufräumen</h1>
-			<p class="mt-4 text-lg">Von chaotischem Magento-Export zu sauberen Daten – in 7 Schritten. Bald hier.</p>
-		</main>
-	</body>
-</html>
+<Layout
+  title="Produktdaten aufräumen – vom Magento-Export zum sauberen Katalog"
+  description="Ein chaotischer Magento-Produktexport wird in 7 Stufen bereinigt und angereichert, gezeigt an echten Datenzeilen."
+>
+  <main>
+  </main>
+</Layout>
