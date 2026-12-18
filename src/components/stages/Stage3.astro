@@ -1,0 +1,45 @@
+---
+import StageSection from '../StageSection.astro';
+import ExampleCard from '../ExampleCard.astro';
+import { changesIn, countRule, examples } from '../../lib/results';
+import { COLORS, SIZES } from '../../../pipeline/vocabulary';
+
+const RULES = ['case-normalize', 'alias-table', 'ai-map-to-vocabulary'];
+// Two AI examples: the KI step only ever sees the few leftovers, worth showing both kinds.
+const shown = examples(3, [...RULES, 'ai-map-to-vocabulary'], { show: RULES });
+const aiValues = [...new Set(changesIn(3).filter(({ c }) => c.rules.includes('ai-map-to-vocabulary')).map(({ c }) => String(c.before)))];
+---
+
+<StageSection
+  n={3}
+  kinds={['Regeln', 'KI']}
+  result={`${countRule(3, 'case-normalize') + countRule(3, 'alias-table')} Werte per Regel, ${countRule(3, 'ai-map-to-vocabulary')} per KI vereinheitlicht`}
+>
+  <Fragment slot="source">
+    Farbe und Größe werden oft von Hand gepflegt, von verschiedenen Menschen in verschiedenen Systemen. So entstehen
+    <code class="font-mono text-sm">black</code>, <code class="font-mono text-sm">Black</code> und
+    <code class="font-mono text-sm">BLK</code> für dieselbe Farbe oder <code class="font-mono text-sm">xs</code>,
+    <code class="font-mono text-sm">x-small</code> und <code class="font-mono text-sm">Extra Small</code> für dieselbe
+    Größe.
+  </Fragment>
+  <Fragment slot="why">
+    Filter in der Shop-Navigation und Varianten in Magento funktionieren nur mit festen Optionswerten. Regeln erledigen
+    den Großteil: Groß-/Kleinschreibung und eine kurze Liste bekannter Kürzel. Nur was übrig bleibt, geht an die KI:
+    hier {aiValues.map((v, i) => <><code class="font-mono text-sm">{v}</code>{i < aiValues.length - 1 ? ' und ' : ''}</>)}.
+    Ihre Antwort muss ein erlaubter Wert sein, sonst wird nichts übernommen.
+  </Fragment>
+
+  <div class="reveal rounded-xl border border-line bg-white p-4 sm:p-5">
+    <h3 class="text-sm font-semibold">Erlaubte Werte im Shop</h3>
+    <p class="mt-2 text-sm text-muted">Farbe</p>
+    <ul class="mt-1 flex flex-wrap gap-1.5">
+      {COLORS.map((c) => <li class="rounded bg-after-bg px-2 py-0.5 font-mono text-sm text-after">{c}</li>)}
+    </ul>
+    <p class="mt-3 text-sm text-muted">Größe</p>
+    <ul class="mt-1 flex flex-wrap gap-1.5">
+      {SIZES.map((s) => <li class="rounded bg-after-bg px-2 py-0.5 font-mono text-sm text-after">{s}</li>)}
+    </ul>
+  </div>
+
+  {shown.map((e) => <ExampleCard example={e} />)}
+</StageSection>
