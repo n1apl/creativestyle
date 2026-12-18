@@ -1,0 +1,76 @@
+// Product data pipeline. Runs locally, writes static JSON for the site.
+// Usage: npm run pipeline
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { dirname } from 'node:path';
+import { parseCsv } from './csv.ts';
+import { profile, printProfile } from './stages/stage0-profile.ts';
+import type { Product, Record_, Stage, Value } from './types.ts';
+
+const INPUT = 'data/input/magento_messy_input_100.csv';
+const OUTPUT = 'src/data/results.json';
+
+const STAGES: Stage[] = [];
+
+const [header, ...body] = parseCsv(readFileSync(INPUT, 'utf8'));
+const rows: Product[] = body
+  .filter((cells) => cells.some((c) => c !== ''))
+  .map((cells) => Object.fromEntries(header.map((col, i) => [col, cells[i] ?? ''])));
+
+const prof = profile(header, rows);
+printProfile(prof);
+
+const records: Record_[] = rows.map((raw, i) => ({
+  row: i + 1,
+  raw,
+  current: structuredClone(raw),
+  stages: [],
+  issues: [],
+}));
+
+const show = (v: Value) => (v !== null && typeof v === 'object' ? `${v.value} ${v.unit}` : JSON.stringify(v));
+
+for (const stage of STAGES) {
+  const ruleCounts = new Map<string, { count: number; examples: string[] }>();
+  for (const rec of records) {
+    const { changes, issues = [] } = stage.apply(rec);
+    rec.stages.push({ stage: stage.stage, name: stage.name, changes });
+    rec.issues.push(...issues);
+    for (const ch of changes) {
+      for (const rule of ch.rules) {
+        const e = ruleCounts.get(rule) ?? { count: 0, examples: [] };
+        e.count++;
+        if (e.examples.length < 3) {
+          e.examples.push(`row ${rec.row} ${ch.field}: ${show(ch.before)} -> ${show(ch.after)}`);
+        }
+        ruleCounts.set(rule, e);
+      }
+    }
+  }
+  const touched = records.filter((r) => r.stages.at(-1)!.changes.length > 0).length;
+  console.log(`\n=== Stage ${stage.stage}: ${stage.name} (${touched}/${records.length} rows changed) ===`);
+  for (const [rule, e] of ruleCounts) {
+    console.log(`\n  ${rule}: ${e.count} fields`);
+    for (const ex of e.examples) console.log(`    ${ex.length > 160 ? ex.slice(0, 157) + '...' : ex}`);
+  }
+}
+
+const allIssues = records.flatMap((r) => r.issues.map((i) => ({ row: r.row, ...i })));
+if (allIssues.length) {
+  console.log(`\n=== Open issues for review: ${allIssues.length} ===`);
+  for (const i of allIssues.slice(0, 10)) console.log(`  row ${i.row} [stage ${i.stage}] ${i.field}: ${i.message}`);
+}
+
+mkdirSync(dirname(OUTPUT), { recursive: true });
+writeFileSync(
+  OUTPUT,
+  JSON.stringify(
+    {
+      generatedFrom: INPUT,
+      profile: prof,
+      products: records.map(({ current, ...r }) => ({ ...r, final: current })),
+    },
+    null,
+    2,
+  ) + '\n',
+);
+console.log(`\nWrote ${records.length} products to ${OUTPUT}`);
