@@ -1,0 +1,63 @@
+---
+import Mono from './Mono.astro';
+import { displayPair, fieldLabel, isAi, ruleLabel, type Example } from '../lib/results';
+
+interface Props {
+  example: Example;
+}
+const { example } = Astro.props;
+---
+
+<article class="reveal overflow-hidden rounded-xl border border-line bg-white">
+  <header class="flex flex-wrap items-baseline justify-between gap-2 border-b border-line bg-paper/60 px-4 py-2.5 sm:px-5">
+    <p class="font-mono text-sm font-semibold">{example.sku}</p>
+    <p class="font-mono text-xs text-muted">Zeile {example.row}</p>
+  </header>
+  <ul class="divide-y divide-line">
+    {
+      example.changes.map((c) => {
+        const [before, after] = displayPair(c.before, c.after);
+        return (
+          <li class="px-4 py-4 sm:px-5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-sm font-semibold">{fieldLabel(c.field)}</span>
+              {c.rules.map((r) => (
+                <span
+                  class:list={[
+                    'rounded px-1.5 py-0.5 text-xs',
+                    isAi(r) ? 'bg-ai-bg text-ai' : 'bg-line/70 text-muted',
+                  ]}
+                >
+                  {isAi(r) ? 'KI · ' : ''}
+                  {ruleLabel(r)}
+                </span>
+              ))}
+            </div>
+            <div class="mt-2 grid gap-1.5 sm:grid-cols-[1fr_auto_1fr] sm:items-stretch sm:gap-2">
+              <p
+                class:list={[
+                  'rounded-md bg-before-bg px-3 py-2 font-mono text-sm break-words',
+                  before.empty ? 'text-muted italic' : 'text-before',
+                ]}
+              >
+                <span class="sr-only">Vorher: </span>
+                <Mono text={before.text} />
+              </p>
+              <span class="hidden self-center text-muted sm:block" aria-hidden="true">→</span>
+              <p
+                class:list={[
+                  'rounded-md bg-after-bg px-3 py-2 font-mono text-sm break-words',
+                  after.empty ? 'text-muted italic' : 'text-after',
+                ]}
+              >
+                <span class="sr-only">Nachher: </span>
+                <Mono text={after.text} />
+              </p>
+            </div>
+          </li>
+        );
+      })
+    }
+  </ul>
+  <slot />
+</article>

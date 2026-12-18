@@ -1,0 +1,27 @@
+---
+import StageSection from '../StageSection.astro';
+import ExampleCard from '../ExampleCard.astro';
+import { countRule, examples, products, rowsChanged } from '../../lib/results';
+
+const shown = examples(1, ['trim', 'collapse-spaces', 'decode-html-entities']);
+---
+
+<StageSection
+  n={1}
+  kinds={['Regeln']}
+  result={`${rowsChanged(1)} von ${products.length} Zeilen geändert: ${countRule(1, 'trim')}× Rand-Leerzeichen, ${countRule(1, 'collapse-spaces')}× doppelte Leerzeichen, ${countRule(1, 'decode-html-entities')}× HTML-Entities`}
+>
+  <Fragment slot="source">
+    Leerzeichen am Zellenrand stammen aus Excel und aus ERP-Exporten mit festen Feldbreiten. Doppelte Leerzeichen
+    entstehen beim Kopieren aus Word oder PDF. HTML-Entities wie <code class="font-mono text-sm">&amp;amp;</code>
+    schreibt ein Editor, der Text vorsorglich maskiert, und ein zweiter Export maskiert ihn dann noch einmal.
+  </Fragment>
+  <Fragment slot="why">
+    Für einen Computer ist <code class="font-mono text-sm">MH01</code> mit einem Leerzeichen davor eine andere SKU als
+    <code class="font-mono text-sm">MH01</code> ohne. Solange solche unsichtbaren Unterschiede drin sind, scheitert jeder
+    Abgleich danach: Dubletten bleiben unentdeckt, Kategorien passen nicht. Diese Stufe ändert nur Zeichen, nie die
+    Bedeutung, deshalb reichen feste Regeln.
+  </Fragment>
+
+  {shown.map((e) => <ExampleCard example={e} />)}
+</StageSection>
