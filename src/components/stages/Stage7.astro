@@ -1,0 +1,139 @@
+---
+import StageSection from '../StageSection.astro';
+import ExampleCard from '../ExampleCard.astro';
+import { data, examples, fieldLabel, formatValue, products, type Product } from '../../lib/results';
+
+const { ok, review, dropped } = data.summary;
+const total = ok + review + dropped;
+const bars = [
+  { label: 'bereit für den Import', n: ok, cls: 'bg-after' },
+  { label: 'zur Prüfung', n: review, cls: 'bg-amber-500' },
+  { label: 'als Dublette entfernt', n: dropped, cls: 'bg-muted' },
+];
+
+// Prefer a row where the cleared material was then inherited: shows both steps.
+const FIX_RULES = ['remove-misplaced-duplicate', 'move-to-correct-column', 'inherit-from-parent'];
+const withInherit = examples(7, ['inherit-from-parent'], { show: FIX_RULES });
+const fixed = withInherit.length ? withInherit : examples(7, ['remove-misplaced-duplicate', 'move-to-correct-column'], { show: FIX_RULES });
+
+// Why rows need a human, in plain German. One product can have several reasons.
+const REASONS: [string, (m: string, field: string) => boolean][] = [
+  ['Preis fehlt im Export', (m, f) => f === 'price'],
+  ['Beschreibung nennt kein Material', (m, f) => f === 'material'],
+  ['Widersprüchliche Dublette', (m) => m.startsWith('SKU occurs') || m.startsWith('same variant')],
+  ['SKU mit Tippfehler', (m) => m.startsWith('possible duplicate') || m.includes('does not match')],
+];
+const reasons = REASONS.map(([label, match]) => ({
+  label,
+  n: products.filter((p) => p.status === 'review' && p.issues.some((i) => match(i.message, i.field))).length,
+})).filter((r) => r.n > 0);
+
+// First conflicting pair: show field by field where the two rows disagree.
+const conflict = products.find((p) => p.status === 'review' && p.issues.some((i) => i.message.startsWith('same variant')));
+const twin: Product | undefined = conflict
+  ? products.find((o) => o !== conflict && !o.dropped && o.final.sku === conflict.final.sku)
+  : undefined;
+const diff = conflict && twin
+  ? Object.keys(conflict.final).filter((k) => JSON.stringify(conflict.final[k]) !== JSON.stringify(twin.final[k]))
+  : [];
+---
+
+<StageSection
+  n={7}
+  kinds={['Regeln']}
+  result={`${ok} von ${total} Zeilen importfähig, ${review} für einen Menschen markiert`}
+>
+  <Fragment slot="source">
+    Manche Fehler werden erst sichtbar, wenn alles andere sauber ist. Eine Größe ist in der Spalte Material gelandet,
+    zwei Zeilen beschreiben dieselbe Variante mit verschiedenen Preisen, einem Produkt fehlt der Preis. Das ist typisch
+    für Daten, die beim Export eine Spalte verrutscht oder aus zwei Quellen zusammengeführt wurden.
+  </Fragment>
+  <Fragment slot="why">
+    Die letzte Stufe prüft jede Zeile gegen die Regeln des Shops: Pflichtfelder, erlaubte Werte, Varianten mit
+    Hauptprodukt. Was eindeutig ist, repariert sie. Was eine Entscheidung braucht, etwa welcher von zwei Preisen
+    stimmt, markiert sie mit einer genauen Begründung. Eine Pipeline, die stattdessen rät, macht aus einem sichtbaren
+    Fehler einen unsichtbaren.
+  </Fragment>
+
+  <div class="reveal rounded-xl border border-line bg-white p-4 sm:p-5">
+    <h3 class="text-sm font-semibold">Ergebnis aller {total} Zeilen</h3>
+    <div class="mt-3 flex h-3 overflow-hidden rounded-full" role="img" aria-label={bars.map((b) => `${b.n} ${b.label}`).join(', ')}>
+      {bars.map((b) => <div class={b.cls} style={`width:${(b.n / total) * 100}%`} />)}
+    </div>
+    <dl class="mt-4 grid gap-3 sm:grid-cols-3">
+      {
+        bars.map((b) => (
+          <div class="flex items-baseline gap-2 sm:block">
+            <dt class="order-2 text-sm text-muted">
+              <span class:list={['mr-1.5 inline-block size-2.5 rounded-full', b.cls]} />
+              {b.label}
+            </dt>
+            <dd class="order-1 font-mono text-2xl font-semibold">{b.n}</dd>
+          </div>
+        ))
+      }
+    </dl>
+    <h4 class="mt-5 border-t border-line pt-4 text-sm font-semibold">Warum geprüft werden muss</h4>
+    <ul class="mt-2 space-y-1 text-sm">
+      {
+        reasons.map((r) => (
+          <li class="flex justify-between gap-4">
+            <span>{r.label}</span>
+            <span class="font-mono text-muted">{r.n} Zeilen</span>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-3 text-xs text-muted">Eine Zeile kann mehrere Gründe haben.</p>
+  </div>
+
+  {
+    fixed.map((e) => (
+      <ExampleCard example={e}>
+        <p class="border-t border-line px-4 py-2.5 text-sm text-muted sm:px-5">
+          Die Größe stand schon korrekt im Feld Größe. Der Eintrag im Material war also ein Rest aus einer verrutschten
+          Spalte und wird entfernt.
+          {e.changes.some((c) => c.rules.includes('inherit-from-parent')) && ' Danach übernimmt das Feld das Material des Hauptprodukts.'}
+        </p>
+      </ExampleCard>
+    ))
+  }
+
+  {
+    conflict && twin && (
+      <article class="reveal overflow-hidden rounded-xl border border-line bg-white">
+        <header class="flex flex-wrap items-baseline justify-between gap-2 border-b border-line bg-paper/60 px-4 py-2.5 sm:px-5">
+          <p class="font-mono text-sm font-semibold">
+            {String(conflict.final.sku)} <span class="font-sans text-xs font-normal text-muted">· Widersprüchliche Dublette</span>
+          </p>
+          <p class="font-mono text-xs text-muted">
+            Zeile {conflict.row} und {twin.row}
+          </p>
+        </header>
+        <table class="w-full text-left text-sm">
+          <thead class="text-xs text-muted">
+            <tr>
+              <th class="px-4 py-2 font-medium sm:px-5">Feld</th>
+              <th class="px-2 py-2 font-medium">Zeile {conflict.row}</th>
+              <th class="px-2 py-2 font-medium">Zeile {twin.row}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-line border-t border-line font-mono">
+            {diff.map((k) => (
+              <tr>
+                <th class="px-4 py-2 font-sans font-semibold sm:px-5">{fieldLabel(k)}</th>
+                <td class="px-2 py-2 text-before">{formatValue(conflict.final[k]).text}</td>
+                <td class="px-2 py-2 text-before">{formatValue(twin.final[k]).text}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="border-t border-amber-200 bg-amber-50 px-4 py-2.5 text-sm text-amber-900 sm:px-5">
+          <strong class="font-semibold">Zur Prüfung:</strong> Beide Zeilen beschreiben dieselbe Variante. Welche Werte
+          stimmen, weiß nur jemand, der das Produkt kennt. Deshalb bleiben beide stehen, mit genau diesen Unterschieden
+          als Begründung.
+        </p>
+      </article>
+    )
+  }
+</StageSection>
