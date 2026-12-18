@@ -81,6 +81,10 @@ export const enrich: Stage = {
     let values: Copy = copy;
     let rule = 'ai-generate-copy';
     if (rec !== parent) {
+      if (!cur.color || !cur.size) {
+        issues.push({ stage: 6, field: 'meta_title', message: 'variant has no color/size to name in its title' });
+        return { changes, issues };
+      }
       const colorDe = COLORS_DE[cur.color as keyof typeof COLORS_DE] ?? String(cur.color);
       values = {
         ...copy,

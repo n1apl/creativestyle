@@ -65,7 +65,7 @@ for (const stage of STAGES) {
       }
     }
   }
-  const touched = records.filter((r) => r.stages.at(-1)!.changes.length > 0).length;
+  const touched = records.filter((r) => r.stages.at(-1)?.stage === stage.stage && r.stages.at(-1)!.changes.length > 0).length;
   console.log(`\n=== Stage ${stage.stage}: ${stage.name} (${touched}/${records.length} rows changed) ===`);
   for (const [rule, e] of ruleCounts) {
     const fields = [...new Set(e.examples.map((x) => x.field))];
@@ -77,7 +77,7 @@ for (const stage of STAGES) {
   }
 }
 
-const allIssues = records.flatMap((r) => r.issues.map((i) => ({ row: r.row, ...i })));
+const allIssues = records.filter((r) => !r.dropped).flatMap((r) => r.issues.map((i) => ({ row: r.row, ...i })));
 if (allIssues.length) {
   console.log(`\n=== Open issues for review: ${allIssues.length} ===`);
   for (const i of allIssues.slice(0, 10)) console.log(`  row ${i.row} [stage ${i.stage}] ${i.field}: ${i.message}`);
