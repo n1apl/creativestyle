@@ -10,13 +10,14 @@ import { standardize } from './stages/stage3-standardize.ts';
 import { extract } from './stages/stage4-extract.ts';
 import { relations } from './stages/stage5-relations.ts';
 import { enrich } from './stages/stage6-enrich.ts';
+import { validate } from './stages/stage7-validate.ts';
 import { writePending } from './generated.ts';
 import type { Product, Record_, Stage, Value } from './types.ts';
 
 const INPUT = 'data/input/magento_messy_input_100.csv';
 const OUTPUT = 'src/data/results.json';
 
-const STAGES: Stage[] = [syntactic, format, standardize, extract, relations, enrich];
+const STAGES: Stage[] = [syntactic, format, standardize, extract, relations, enrich, validate];
 
 const [header, ...body] = parseCsv(readFileSync(INPUT, 'utf8'));
 const rows: Product[] = body
@@ -77,6 +78,12 @@ for (const stage of STAGES) {
   }
 }
 
+// Any finding that no later stage resolved means a human has to look at the row.
+for (const rec of records) rec.status = rec.dropped ? 'dropped' : rec.issues.length ? 'review' : 'ok';
+const summary = { ok: 0, review: 0, dropped: 0 };
+for (const rec of records) summary[rec.status!]++;
+console.log(`\n=== Result: ${summary.ok} ready for import, ${summary.review} need review, ${summary.dropped} dropped ===`);
+
 const allIssues = records.filter((r) => !r.dropped).flatMap((r) => r.issues.map((i) => ({ row: r.row, ...i })));
 if (allIssues.length) {
   console.log(`\n=== Open issues for review: ${allIssues.length} ===`);
@@ -93,6 +100,7 @@ writeFileSync(
     {
       generatedFrom: INPUT,
       profile: prof,
+      summary,
       products: records.map(({ current, ...r }) => ({ ...r, final: current })),
     },
     null,

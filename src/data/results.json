@@ -553,6 +553,11 @@
       }
     ]
   },
+  "summary": {
+    "ok": 91,
+    "review": 22,
+    "dropped": 3
+  },
   "products": [
     {
       "row": 1,
@@ -689,6 +694,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -698,6 +708,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH01",
         "name": "Chaz Kangeroo Hoodie",
@@ -872,9 +883,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH01-XS-Black",
         "name": "Chaz Kangeroo Hoodie-XS-Black",
@@ -1042,6 +1059,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -1051,6 +1073,7 @@
           "message": "possible duplicate of MH01-XS-Gry (SKU typo?)"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH01-XS-Gray",
         "name": "Chaz Kangeroo Hoodie-XS-Gray",
@@ -1227,9 +1250,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH01-XS-Orange",
         "name": "Chaz Kangeroo Hoodie-XS-Orange",
@@ -1396,9 +1425,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH01-S-Black",
         "name": "Chaz Kangeroo Hoodie-S-Black",
@@ -1567,9 +1602,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH01-S-Gray",
         "name": "Chaz Kangeroo Hoodie-S-Gray",
@@ -1746,9 +1787,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH01-S-Orange",
         "name": "Chaz Kangeroo Hoodie-S-Orange",
@@ -1906,6 +1953,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -1915,6 +1967,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH02",
         "name": "Teton Pullover Hoodie",
@@ -2087,9 +2140,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH02-XS-Black",
         "name": "Teton Pullover Hoodie-XS-Black",
@@ -2265,9 +2324,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH02-XS-Purple",
         "name": "Teton Pullover Hoodie-XS-Purple",
@@ -2434,9 +2499,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH02-XS-Red",
         "name": "Teton Pullover Hoodie-XS-Red",
@@ -2613,9 +2684,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH02-S-Black",
         "name": "Teton Pullover Hoodie-S-Black",
@@ -2792,9 +2869,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH02-S-Purple",
         "name": "Teton Pullover Hoodie-S-Purple",
@@ -2954,9 +3037,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH02-S-Red",
         "name": "Teton Pullover Hoodie-S-Red",
@@ -3115,6 +3204,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -3124,6 +3218,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH03",
         "name": "Bruno Compete Hoodie",
@@ -3298,6 +3393,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -3305,8 +3405,14 @@
           "stage": 5,
           "field": "sku",
           "message": "SKU occurs more than once with different data"
+        },
+        {
+          "stage": 7,
+          "field": "sku",
+          "message": "same variant as row 113: price 63 ≠ 54, weight 1 kg ≠ 1.2 kg, product_online true ≠ false"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH03-XS-Black",
         "name": "Bruno Compete Hoodie-XS-Black",
@@ -3473,9 +3579,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH03-XS-Blue",
         "name": "Bruno Compete Hoodie-XS-Blue",
@@ -3651,9 +3763,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH03-XS-Green",
         "name": "Bruno Compete Hoodie-XS-Green",
@@ -3828,9 +3946,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH03-S-Black",
         "name": "Bruno Compete Hoodie-S-Black",
@@ -4006,15 +4130,30 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": [
+            {
+              "field": "material",
+              "before": "S",
+              "after": "",
+              "rules": [
+                "remove-misplaced-duplicate"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH03-S-Blue",
         "name": "Bruno Compete Hoodie-S-Blue",
         "color": "Blue",
         "size": "S",
-        "material": "S",
+        "material": "",
         "price": 63,
         "weight": {
           "value": 1,
@@ -4183,9 +4322,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH03-S-Green",
         "name": "Bruno Compete Hoodie-S-Green",
@@ -4354,9 +4499,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH04",
         "name": "Frankie Sweatshirt",
@@ -4546,6 +4697,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -4553,8 +4709,14 @@
           "stage": 5,
           "field": "sku",
           "message": "SKU occurs more than once with different data"
+        },
+        {
+          "stage": 7,
+          "field": "sku",
+          "message": "same variant as row 114: price 60 ≠ 41"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH04-XS-Green",
         "name": "Frankie Sweatshirt-XS-Green",
@@ -4739,9 +4901,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH04-XS-White",
         "name": "Frankie Sweatshirt-XS-White",
@@ -4925,6 +5093,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -4934,6 +5107,7 @@
           "message": "missing value"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH04-XS-Yellow",
         "name": "Frankie Sweatshirt-XS-Yellow",
@@ -5126,15 +5300,38 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": [
+            {
+              "field": "material",
+              "before": "S",
+              "after": "",
+              "rules": [
+                "remove-misplaced-duplicate"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH04-S-Green",
         "name": "Frankie Sweatshirt-S-Green",
         "color": "Green",
         "size": "S",
-        "material": "S",
+        "material": "Fleece",
         "price": 60,
         "weight": {
           "value": 1,
@@ -5304,9 +5501,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH04-S-White",
         "name": "Frankie Sweatshirt-S-White",
@@ -5499,6 +5702,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -5508,6 +5716,7 @@
           "message": "missing value"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH04-S-Yellow",
         "name": "Frankie Sweatshirt-S-Yellow",
@@ -5666,6 +5875,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -5675,6 +5889,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH05",
         "name": "Hollister Backyard Sweatshirt",
@@ -5849,9 +6064,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH05-XS-Green",
         "name": "Hollister Backyard Sweatshirt-XS-Green",
@@ -6018,9 +6239,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH05-XS-Red",
         "name": "Hollister Backyard Sweatshirt-XS-Red",
@@ -6186,9 +6413,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH05-XS-White",
         "name": "Hollister Backyard Sweatshirt-XS-White",
@@ -6363,9 +6596,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH05-S-Green",
         "name": "Hollister Backyard Sweatshirt-S-Green",
@@ -6533,9 +6772,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH05-S-Red",
         "name": "Hollister Backyard Sweatshirt-S-Red",
@@ -6710,9 +6955,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH05-S-White",
         "name": "Hollister Backyard Sweatshirt-S-White",
@@ -6862,6 +7113,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -6871,6 +7127,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH06",
         "name": "Stark Fundamental Hoodie",
@@ -7035,9 +7292,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH06-XS-Black",
         "name": "Stark Fundamental Hoodie-XS-Black",
@@ -7196,9 +7459,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH06-XS-Blue",
         "name": "Stark Fundamental Hoodie-XS-Blue",
@@ -7358,9 +7627,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH06-XS-Purple",
         "name": "Stark Fundamental Hoodie-XS-Purple",
@@ -7545,9 +7820,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH06-S-Black",
         "name": "Stark Fundamental Hoodie-S-Black",
@@ -7723,9 +8004,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH06-S-Blue",
         "name": "Stark Fundamental Hoodie-S-Blue",
@@ -7909,9 +8196,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH06-S-Purple",
         "name": "Stark Fundamental Hoodie-S-Purple",
@@ -8062,6 +8355,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -8071,6 +8369,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH07",
         "name": "Hero Hoodie",
@@ -8245,9 +8544,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH07-XS-Black",
         "name": "Hero Hoodie-XS-Black",
@@ -8415,9 +8720,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH07-XS-Gray",
         "name": "Hero Hoodie-XS-Gray",
@@ -8592,9 +8903,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH07-XS-Green",
         "name": "Hero Hoodie-XS-Green",
@@ -8763,9 +9080,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH07-S-Black",
         "name": "Hero Hoodie-S-Black",
@@ -8948,9 +9271,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH07-S-Gray",
         "name": "Hero Hoodie-S-Gray",
@@ -9117,9 +9446,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH07-S-Green",
         "name": "Hero Hoodie-S-Green",
@@ -9271,6 +9606,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -9280,6 +9620,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH08",
         "name": "Oslo Trek Hoodie",
@@ -9454,15 +9795,30 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": [
+            {
+              "field": "material",
+              "before": "XS",
+              "after": "",
+              "rules": [
+                "remove-misplaced-duplicate"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH08-XS-Brown",
         "name": "Oslo Trek Hoodie-XS-Brown",
         "color": "Brown",
         "size": "XS",
-        "material": "XS",
+        "material": "",
         "price": 42,
         "weight": {
           "value": 1,
@@ -9633,15 +9989,30 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": [
+            {
+              "field": "material",
+              "before": "XS",
+              "after": "",
+              "rules": [
+                "remove-misplaced-duplicate"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH08-XS-Purple",
         "name": "Oslo Trek Hoodie-XS-Purple",
         "color": "Purple",
         "size": "XS",
-        "material": "XS",
+        "material": "",
         "price": 42,
         "weight": {
           "value": 1,
@@ -9802,9 +10173,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH08-XS-Red",
         "name": "Oslo Trek Hoodie-XS-Red",
@@ -9980,9 +10357,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH08-S-Brown",
         "name": "Oslo Trek Hoodie-S-Brown",
@@ -10157,9 +10540,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH08-S-Purple",
         "name": "Oslo Trek Hoodie-S-Purple",
@@ -10318,9 +10707,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH08-S-Red",
         "name": "Oslo Trek Hoodie-S-Red",
@@ -10479,6 +10874,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -10488,6 +10888,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH09",
         "name": "Abominable Hoodie",
@@ -10662,9 +11063,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH09-XS-Blue",
         "name": "Abominable Hoodie-XS-Blue",
@@ -10830,9 +11237,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH09-XS-Green",
         "name": "Abominable Hoodie-XS-Green",
@@ -11007,9 +11420,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH09-XS-Red",
         "name": "Abominable Hoodie-XS-Red",
@@ -11185,9 +11604,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH09-S-Blue",
         "name": "Abominable Hoodie-S-Blue",
@@ -11355,9 +11780,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH09-S-Green",
         "name": "Abominable Hoodie-S-Green",
@@ -11524,9 +11955,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH09-S-Red",
         "name": "Abominable Hoodie-S-Red",
@@ -11703,9 +12140,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH10",
         "name": "Mach Street Sweatshirt",
@@ -11887,9 +12330,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH10-XS-Black",
         "name": "Mach Street Sweatshirt -XS-Black",
@@ -12073,9 +12522,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH10-XS-Blue",
         "name": "Mach Street Sweatshirt -XS-Blue",
@@ -12259,9 +12714,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH10-XS-Red",
         "name": "Mach Street Sweatshirt -XS-Red",
@@ -12445,9 +12906,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH10-S-Black",
         "name": "Mach Street Sweatshirt -S-Black",
@@ -12623,9 +13090,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH10-S-Blue",
         "name": "Mach Street Sweatshirt -S-Blue",
@@ -12809,9 +13282,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH10-S-Red",
         "name": "Mach Street Sweatshirt -S-Red",
@@ -12987,6 +13466,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -12996,6 +13480,7 @@
           "message": "missing value"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH11",
         "name": "Grayson Crewneck Sweatshirt",
@@ -13176,9 +13661,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH11-XS-Orange",
         "name": "Grayson Crewneck Sweatshirt -XS-Orange",
@@ -13370,9 +13861,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH11-XS-Red",
         "name": "Grayson Crewneck Sweatshirt -XS-Red",
@@ -13554,9 +14051,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH11-XS-White",
         "name": "Grayson Crewneck Sweatshirt -XS-White",
@@ -13733,9 +14236,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH11-S-Orange",
         "name": "Grayson Crewneck Sweatshirt -S-Orange",
@@ -13909,9 +14418,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH11-S-Red",
         "name": "Grayson Crewneck Sweatshirt -S-Red",
@@ -14085,9 +14600,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH11-S-White",
         "name": "Grayson Crewneck Sweatshirt -S-White",
@@ -14255,9 +14776,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH12",
         "name": "Ajax Full-Zip Sweatshirt",
@@ -14439,6 +14966,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -14448,6 +14980,7 @@
           "message": "missing value"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH12-XS-Blue",
         "name": "Ajax Full-Zip Sweatshirt -XS-Blue",
@@ -14623,9 +15156,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH12-XS-Green",
         "name": "Ajax Full-Zip Sweatshirt -XS-Green",
@@ -14817,9 +15356,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH12-XS-Red",
         "name": "Ajax Full-Zip Sweatshirt -XS-Red",
@@ -15003,9 +15548,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH12-S-Blue",
         "name": "Ajax Full-Zip Sweatshirt -S-Blue",
@@ -15170,9 +15721,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH12-S-Green",
         "name": "Ajax Full-Zip Sweatshirt -S-Green",
@@ -15356,9 +15913,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH12-S-Red",
         "name": "Ajax Full-Zip Sweatshirt -S-Red",
@@ -15526,9 +16089,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH13",
         "name": "Marco Lightweight Active Hoodie",
@@ -15711,9 +16280,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH13-XS-Blue",
         "name": "Marco Lightweight Active Hoodie-XS-Blue",
@@ -15895,9 +16470,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH13-XS-Green",
         "name": "Marco Lightweight Active Hoodie-XS-Green",
@@ -16074,9 +16655,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH13-XS-Lavender",
         "name": "Marco Lightweight Active Hoodie-XS-Lavender",
@@ -16251,9 +16838,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH13-S-Blue",
         "name": "Marco Lightweight Active Hoodie-S-Blue",
@@ -16429,9 +17022,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MH13-S-Green",
         "name": "Marco Lightweight Active Hoodie-S-Green",
@@ -16606,6 +17205,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -16615,6 +17219,7 @@
           "message": "missing value"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH13-S-Lavender",
         "name": "Marco Lightweight Active Hoodie-S-Lavender",
@@ -16774,9 +17379,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ01",
         "name": "Beaumont Summit Kit",
@@ -16942,9 +17553,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ01-XS-Orange",
         "name": "Beaumont Summit Kit-XS-Orange",
@@ -17126,9 +17743,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ01-XS-Red",
         "name": "Beaumont Summit Kit-XS-Red",
@@ -17311,9 +17934,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ01-XS-Yellow",
         "name": "Beaumont Summit Kit-XS-Yellow",
@@ -17479,6 +18108,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -17488,6 +18122,7 @@
           "message": "missing value"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MJ01-S-Orange",
         "name": "Beaumont Summit Kit-S-Orange",
@@ -17671,9 +18306,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ01-S-Red",
         "name": "Beaumont Summit Kit-S-Red",
@@ -17849,9 +18490,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ01-S-Yellow",
         "name": "Beaumont Summit Kit-S-Yellow",
@@ -18002,6 +18649,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -18011,6 +18663,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MJ02",
         "name": "Hyperion Elements Jacket",
@@ -18194,9 +18847,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ02-XS-Green",
         "name": "Hyperion Elements Jacket-XS-Green",
@@ -18362,9 +19021,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ02-XS-Orange",
         "name": "Hyperion Elements Jacket-XS-Orange",
@@ -18531,15 +19196,30 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": [
+            {
+              "field": "material",
+              "before": "XS",
+              "after": "",
+              "rules": [
+                "remove-misplaced-duplicate"
+              ]
+            }
+          ]
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ02-XS-Red",
         "name": "Hyperion Elements Jacket-XS-Red",
         "color": "Red",
         "size": "XS",
-        "material": "XS",
+        "material": "",
         "price": 51,
         "weight": {
           "value": 1,
@@ -18701,9 +19381,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ02-S-Green",
         "name": "Hyperion Elements Jacket-S-Green",
@@ -18879,9 +19565,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ02-S-Orange",
         "name": "Hyperion Elements Jacket-S-Orange",
@@ -19039,9 +19731,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ02-S-Red",
         "name": "Hyperion Elements Jacket-S-Red",
@@ -19193,6 +19891,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -19202,6 +19905,7 @@
           "message": "description names no material"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MJ04",
         "name": "Kenobi Trail Jacket",
@@ -19368,9 +20072,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ04-XS-Black",
         "name": "Kenobi Trail Jacket-XS-Black",
@@ -19547,9 +20257,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ04-XS-Blue",
         "name": "Kenobi Trail Jacket-XS-Blue",
@@ -19716,9 +20432,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ04-XS-Purple",
         "name": "Kenobi Trail Jacket-XS-Purple",
@@ -19876,9 +20598,15 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [],
+      "status": "ok",
       "final": {
         "sku": "MJ04-S-Black",
         "name": "Kenobi Trail Jacket-S-Black",
@@ -20004,6 +20732,7 @@
       ],
       "issues": [],
       "dropped": "exact duplicate",
+      "status": "dropped",
       "final": {
         "sku": "MH01-XS-Gray",
         "name": "Chaz Kangeroo Hoodie-XS-Gray",
@@ -20123,6 +20852,7 @@
         }
       ],
       "dropped": "exact duplicate",
+      "status": "dropped",
       "final": {
         "sku": "MH02",
         "name": "Teton Pullover Hoodie",
@@ -20295,6 +21025,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -20302,8 +21037,14 @@
           "stage": 5,
           "field": "sku",
           "message": "SKU occurs more than once with different data"
+        },
+        {
+          "stage": 7,
+          "field": "sku",
+          "message": "same variant as row 16: price 54 ≠ 63, weight 1.2 kg ≠ 1 kg, product_online false ≠ true"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH03-XS-Black",
         "name": "Bruno Compete Hoodie-XS-Black",
@@ -20495,6 +21236,11 @@
               ]
             }
           ]
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -20502,8 +21248,14 @@
           "stage": 5,
           "field": "sku",
           "message": "SKU occurs more than once with different data"
+        },
+        {
+          "stage": 7,
+          "field": "sku",
+          "message": "same variant as row 23: price 41 ≠ 60"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH04-XS-Green",
         "name": "Frankie Sweatshirt-XS-Green",
@@ -20629,6 +21381,11 @@
           "stage": 6,
           "name": "Anreicherung",
           "changes": []
+        },
+        {
+          "stage": 7,
+          "name": "Validierung & Ausgabe",
+          "changes": []
         }
       ],
       "issues": [
@@ -20646,8 +21403,29 @@
           "stage": 6,
           "field": "meta_title",
           "message": "variant has no color/size to name in its title"
+        },
+        {
+          "stage": 7,
+          "field": "meta_description",
+          "message": "required field is empty"
+        },
+        {
+          "stage": 7,
+          "field": "meta_keywords",
+          "message": "required field is empty"
+        },
+        {
+          "stage": 7,
+          "field": "short_description",
+          "message": "required field is empty"
+        },
+        {
+          "stage": 7,
+          "field": "color",
+          "message": "required field is empty"
         }
       ],
+      "status": "review",
       "final": {
         "sku": "MH01-XS-Gry",
         "name": "Chaz Kangaroo Hoodie-XS-Gray",
@@ -20790,6 +21568,7 @@
       ],
       "issues": [],
       "dropped": "exact duplicate",
+      "status": "dropped",
       "final": {
         "sku": "MH05-XS-Green",
         "name": "Hollister Backyard Sweatshirt-XS-Green",
