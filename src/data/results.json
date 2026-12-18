@@ -1,30 +1,35 @@
 {
   "generatedFrom": "data/input/magento_messy_input_100.csv",
   "profile": {
-    "rows": 110,
+    "rows": 116,
     "columns": [
       {
         "column": "sku",
         "empty": 0,
-        "distinct": 110,
+        "distinct": 112,
         "shapes": [
           {
             "shape": "a9-a-a",
-            "count": 79,
+            "count": 83,
             "example": "MH01-XS-Gray"
           },
           {
             "shape": "a9",
-            "count": 16,
+            "count": 17,
             "example": "MH01"
           },
           {
             "shape": " a9-a-a ",
             "count": 15,
             "example": " MH01-XS-Black "
+          },
+          {
+            "shape": " a9-a-a",
+            "count": 1,
+            "example": " MH05-XS-Green"
           }
         ],
-        "leadingOrTrailingSpace": 15,
+        "leadingOrTrailingSpace": 16,
         "doubleSpace": 0,
         "htmlEntities": 0,
         "caseVariants": []
@@ -32,12 +37,17 @@
       {
         "column": "name",
         "empty": 0,
-        "distinct": 110,
+        "distinct": 112,
         "shapes": [
           {
             "shape": "a a a-a-a",
-            "count": 47,
+            "count": 49,
             "example": "Chaz Kangeroo Hoodie-XS-Black"
+          },
+          {
+            "shape": "a a a",
+            "count": 10,
+            "example": "Chaz Kangeroo Hoodie"
           },
           {
             "shape": "a a-a-a",
@@ -50,24 +60,19 @@
             "example": "Mach Street Sweatshirt -XS-Black"
           },
           {
-            "shape": "a a a",
-            "count": 9,
-            "example": "Chaz Kangeroo Hoodie"
+            "shape": "a  a-a-a",
+            "count": 8,
+            "example": "Frankie  Sweatshirt-XS-Green"
           },
           {
-            "shape": "a  a-a-a",
+            "shape": "a  a a-a-a",
             "count": 7,
-            "example": "Frankie  Sweatshirt-XS-Green"
+            "example": "Bruno  Compete Hoodie-XS-Black"
           },
           {
             "shape": "a a-a a -a-a",
             "count": 6,
             "example": "Ajax Full-Zip Sweatshirt -XS-Blue"
-          },
-          {
-            "shape": "a  a a-a-a",
-            "count": 5,
-            "example": "Bruno  Compete Hoodie-XS-Black"
           },
           {
             "shape": "a a a a-a-a",
@@ -116,13 +121,13 @@
           }
         ],
         "leadingOrTrailingSpace": 3,
-        "doubleSpace": 16,
+        "doubleSpace": 19,
         "htmlEntities": 0,
         "caseVariants": []
       },
       {
         "column": "color",
-        "empty": 73,
+        "empty": 79,
         "distinct": 17,
         "shapes": [
           {
@@ -163,7 +168,7 @@
       },
       {
         "column": "size",
-        "empty": 80,
+        "empty": 84,
         "distinct": 7,
         "shapes": [
           {
@@ -173,7 +178,7 @@
           },
           {
             "shape": "a-a",
-            "count": 2,
+            "count": 4,
             "example": "x-small"
           },
           {
@@ -201,7 +206,7 @@
           },
           {
             "value": "x-small",
-            "count": 2
+            "count": 4
           },
           {
             "value": "s",
@@ -228,7 +233,7 @@
       },
       {
         "column": "material",
-        "empty": 105,
+        "empty": 111,
         "distinct": 2,
         "shapes": [
           {
@@ -255,21 +260,21 @@
       {
         "column": "price",
         "empty": 6,
-        "distinct": 48,
+        "distinct": 49,
         "shapes": [
           {
             "shape": "9.9",
-            "count": 27,
+            "count": 28,
             "example": "52.0"
           },
           {
             "shape": "€9",
-            "count": 25,
+            "count": 27,
             "example": "€52"
           },
           {
             "shape": "9 a",
-            "count": 22,
+            "count": 24,
             "example": "52 EUR"
           },
           {
@@ -279,7 +284,7 @@
           },
           {
             "shape": "9",
-            "count": 14,
+            "count": 15,
             "example": "52"
           }
         ],
@@ -291,32 +296,37 @@
       {
         "column": "weight",
         "empty": 0,
-        "distinct": 4,
+        "distinct": 5,
         "shapes": [
+          {
+            "shape": "9",
+            "count": 42,
+            "example": "1"
+          },
           {
             "shape": "9 a",
             "count": 39,
             "example": "1 kg"
           },
           {
-            "shape": "9",
-            "count": 38,
-            "example": "1"
+            "shape": "9a",
+            "count": 34,
+            "example": "1000g"
           },
           {
-            "shape": "9a",
-            "count": 33,
-            "example": "1000g"
+            "shape": "9,9 a",
+            "count": 1,
+            "example": "1,2 kg"
           }
         ],
         "values": [
           {
             "value": "1",
-            "count": 38
+            "count": 42
           },
           {
             "value": "1000g",
-            "count": 33
+            "count": 34
           },
           {
             "value": "1 kg",
@@ -325,6 +335,10 @@
           {
             "value": "1000 g",
             "count": 14
+          },
+          {
+            "value": "1,2 kg",
+            "count": 1
           }
         ],
         "leadingOrTrailingSpace": 0,
@@ -335,35 +349,39 @@
       {
         "column": "product_online",
         "empty": 0,
-        "distinct": 4,
+        "distinct": 5,
         "shapes": [
           {
             "shape": "a",
-            "count": 60,
+            "count": 64,
             "example": "yes"
           },
           {
             "shape": "9",
-            "count": 50,
+            "count": 52,
             "example": "1"
           }
         ],
         "values": [
           {
             "value": "1",
-            "count": 50
+            "count": 51
           },
           {
             "value": "yes",
-            "count": 21
+            "count": 24
           },
           {
             "value": "Yes",
-            "count": 20
+            "count": 21
           },
           {
             "value": "true",
             "count": 19
+          },
+          {
+            "value": "0",
+            "count": 1
           }
         ],
         "leadingOrTrailingSpace": 0,
@@ -379,16 +397,16 @@
       {
         "column": "categories",
         "empty": 0,
-        "distinct": 10,
+        "distinct": 11,
         "shapes": [
           {
             "shape": "<text short>",
-            "count": 48,
+            "count": 51,
             "example": "Default Category/Men/Tops/Hoodies & Sweatshirts"
           },
           {
             "shape": "a > a > a & a",
-            "count": 25,
+            "count": 27,
             "example": "Men > Tops > Hoodies & Sweatshirts"
           },
           {
@@ -407,6 +425,11 @@
             "example": "Men>Tops>Hoodies & Sweatshirts"
           },
           {
+            "shape": "a/a/a",
+            "count": 3,
+            "example": "Herren/Oberteile/Jackets"
+          },
+          {
             "shape": "a>a>a",
             "count": 2,
             "example": "Men>Tops>Jackets"
@@ -415,21 +438,16 @@
             "shape": "a > a > a",
             "count": 2,
             "example": "Men > Tops > Jackets"
-          },
-          {
-            "shape": "a/a/a",
-            "count": 2,
-            "example": "Herren/Oberteile/Jackets"
           }
         ],
         "values": [
           {
             "value": "Default Category/Men/Tops/Hoodies & Sweatshirts",
-            "count": 38
+            "count": 41
           },
           {
             "value": "Men > Tops > Hoodies & Sweatshirts",
-            "count": 25
+            "count": 27
           },
           {
             "value": "Default Category/Men/Tops/Jackets",
@@ -462,6 +480,10 @@
           {
             "value": "Herren/Oberteile/Jackets",
             "count": 2
+          },
+          {
+            "value": "Herren/Oberteile/Hoodies",
+            "count": 1
           }
         ],
         "leadingOrTrailingSpace": 0,
@@ -471,23 +493,23 @@
       },
       {
         "column": "description",
-        "empty": 94,
+        "empty": 99,
         "distinct": 16,
         "shapes": [
           {
             "shape": "<text long>",
-            "count": 16,
+            "count": 17,
             "example": "<p>Ideal for cold-weather training or work outdoors, the Chaz Hoodie promises superior warmth with every wear. Thick material blocks out the wind as ribbed cuffs and bottom band seal in body heat.</p>\n<p>&bull; Two-tone gray heather hoodie.<br />&bull; Drawstring-adjustable hood. <br />&bull; Machine wash/dry.</p>"
           }
         ],
         "leadingOrTrailingSpace": 0,
         "doubleSpace": 0,
-        "htmlEntities": 16,
+        "htmlEntities": 17,
         "caseVariants": []
       },
       {
         "column": "short_description",
-        "empty": 110,
+        "empty": 116,
         "distinct": 0,
         "shapes": [],
         "values": [],
@@ -498,7 +520,7 @@
       },
       {
         "column": "meta_title",
-        "empty": 110,
+        "empty": 116,
         "distinct": 0,
         "shapes": [],
         "values": [],
@@ -509,7 +531,7 @@
       },
       {
         "column": "meta_description",
-        "empty": 110,
+        "empty": 116,
         "distinct": 0,
         "shapes": [],
         "values": [],
@@ -520,7 +542,7 @@
       },
       {
         "column": "meta_keywords",
-        "empty": 110,
+        "empty": 116,
         "distinct": 0,
         "shapes": [],
         "values": [],
@@ -1022,7 +1044,13 @@
           ]
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 5,
+          "field": "sku",
+          "message": "possible duplicate of MH01-XS-Gry (SKU typo?)"
+        }
+      ],
       "final": {
         "sku": "MH01-XS-Gray",
         "name": "Chaz Kangeroo Hoodie-XS-Gray",
@@ -3272,7 +3300,13 @@
           ]
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 5,
+          "field": "sku",
+          "message": "SKU occurs more than once with different data"
+        }
+      ],
       "final": {
         "sku": "MH03-XS-Black",
         "name": "Bruno Compete Hoodie-XS-Black",
@@ -4514,7 +4548,13 @@
           ]
         }
       ],
-      "issues": [],
+      "issues": [
+        {
+          "stage": 5,
+          "field": "sku",
+          "message": "SKU occurs more than once with different data"
+        }
+      ],
       "final": {
         "sku": "MH04-XS-Green",
         "name": "Frankie Sweatshirt-XS-Green",
@@ -19859,6 +19899,915 @@
         "meta_keywords": "Kenobi Trail Jacket, Herren Jacke, Trailjacke, versiegelte Nähte, Media-Tasche, Schwarz",
         "product_type": "simple",
         "parent_sku": "MJ04"
+      }
+    },
+    {
+      "row": 111,
+      "raw": {
+        "sku": "MH01-XS-Gray",
+        "name": "Chaz Kangeroo Hoodie-XS-Gray",
+        "color": "",
+        "size": "x-small",
+        "material": "",
+        "price": "€52",
+        "weight": "1",
+        "product_online": "yes",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        },
+        {
+          "stage": 2,
+          "name": "Format & Datentyp",
+          "changes": [
+            {
+              "field": "price",
+              "before": "€52",
+              "after": 52,
+              "rules": [
+                "strip-currency",
+                "to-decimal"
+              ]
+            },
+            {
+              "field": "weight",
+              "before": "1",
+              "after": {
+                "value": 1,
+                "unit": "kg"
+              },
+              "rules": [
+                "assume-shop-unit-kg"
+              ]
+            },
+            {
+              "field": "product_online",
+              "before": "yes",
+              "after": true,
+              "rules": [
+                "to-boolean"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "x-small",
+              "after": "XS",
+              "rules": [
+                "alias-table"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "color",
+              "before": "",
+              "after": "Gray",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "sku",
+              "before": "MH01-XS-Gray",
+              "after": null,
+              "rules": [
+                "drop-exact-duplicate"
+              ]
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "dropped": "exact duplicate",
+      "final": {
+        "sku": "MH01-XS-Gray",
+        "name": "Chaz Kangeroo Hoodie-XS-Gray",
+        "color": "Gray",
+        "size": "XS",
+        "material": "",
+        "price": 52,
+        "weight": {
+          "value": 1,
+          "unit": "kg"
+        },
+        "product_online": true,
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+      }
+    },
+    {
+      "row": 112,
+      "raw": {
+        "sku": "MH02",
+        "name": "Teton Pullover Hoodie",
+        "color": "",
+        "size": "",
+        "material": "",
+        "price": "70",
+        "weight": "1",
+        "product_online": "Yes",
+        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "description": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>&bull; Black pullover hoodie.<br />&bull; Soft, brushed interior. <br />&bull; Front hand pockets. <br />&bull; Machine wash/dry.</p>",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>&bull; Black pullover hoodie.<br />&bull; Soft, brushed interior. <br />&bull; Front hand pockets. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>• Black pullover hoodie.<br />• Soft, brushed interior. <br />• Front hand pockets. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 2,
+          "name": "Format & Datentyp",
+          "changes": [
+            {
+              "field": "price",
+              "before": "70",
+              "after": 70,
+              "rules": [
+                "to-decimal"
+              ]
+            },
+            {
+              "field": "weight",
+              "before": "1",
+              "after": {
+                "value": 1,
+                "unit": "kg"
+              },
+              "rules": [
+                "assume-shop-unit-kg"
+              ]
+            },
+            {
+              "field": "product_online",
+              "before": "Yes",
+              "after": true,
+              "rules": [
+                "to-boolean"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "sku",
+              "before": "MH02",
+              "after": null,
+              "rules": [
+                "drop-exact-duplicate"
+              ]
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "material",
+          "message": "description names no material"
+        }
+      ],
+      "dropped": "exact duplicate",
+      "final": {
+        "sku": "MH02",
+        "name": "Teton Pullover Hoodie",
+        "color": "",
+        "size": "",
+        "material": "",
+        "price": 70,
+        "weight": {
+          "value": 1,
+          "unit": "kg"
+        },
+        "product_online": true,
+        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "description": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>• Black pullover hoodie.<br />• Soft, brushed interior. <br />• Front hand pockets. <br />• Machine wash/dry.</p>",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+      }
+    },
+    {
+      "row": 113,
+      "raw": {
+        "sku": "MH03-XS-Black",
+        "name": "Bruno  Compete Hoodie-XS-Black",
+        "color": "",
+        "size": "",
+        "material": "",
+        "price": "54.00",
+        "weight": "1,2 kg",
+        "product_online": "0",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Bruno  Compete Hoodie-XS-Black",
+              "after": "Bruno Compete Hoodie-XS-Black",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 2,
+          "name": "Format & Datentyp",
+          "changes": [
+            {
+              "field": "price",
+              "before": "54.00",
+              "after": 54,
+              "rules": [
+                "to-decimal"
+              ]
+            },
+            {
+              "field": "weight",
+              "before": "1,2 kg",
+              "after": {
+                "value": 1.2,
+                "unit": "kg"
+              },
+              "rules": [
+                "split-number-unit"
+              ]
+            },
+            {
+              "field": "product_online",
+              "before": "0",
+              "after": false,
+              "rules": [
+                "to-boolean"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Black",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH03",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 6,
+          "name": "Anreicherung",
+          "changes": [
+            {
+              "field": "meta_title",
+              "before": "",
+              "after": "Bruno Compete Hoodie in Schwarz, Größe XS",
+              "rules": [
+                "derive-from-parent-copy"
+              ]
+            },
+            {
+              "field": "meta_description",
+              "before": "",
+              "after": "Bruno Compete Hoodie für Herren mit wasserabweisender Außenseite, feuchtigkeitsableitendem Innenstoff, durchgehendem Reißverschluss und Kängurutasche.",
+              "rules": [
+                "derive-from-parent-copy"
+              ]
+            },
+            {
+              "field": "meta_keywords",
+              "before": "",
+              "after": "Bruno Compete Hoodie, Herren Zip Hoodie, wasserabweisend, Lauf Hoodie, Kängurutasche, Schwarz",
+              "rules": [
+                "derive-from-parent-copy"
+              ]
+            },
+            {
+              "field": "short_description",
+              "before": "",
+              "after": "Wettkampftauglich bei jedem Wetter: Die wasserabweisende Außenseite schützt vor den Elementen, innen leitet der Stoff Feuchtigkeit ab. Durchgehender Reißverschluss, verstellbare Kordelkapuze, Rippbündchen und Kängurutasche, maschinenwaschbar.",
+              "rules": [
+                "derive-from-parent-copy"
+              ]
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "stage": 5,
+          "field": "sku",
+          "message": "SKU occurs more than once with different data"
+        }
+      ],
+      "final": {
+        "sku": "MH03-XS-Black",
+        "name": "Bruno Compete Hoodie-XS-Black",
+        "color": "Black",
+        "size": "XS",
+        "material": "",
+        "price": 54,
+        "weight": {
+          "value": 1.2,
+          "unit": "kg"
+        },
+        "product_online": false,
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "Wettkampftauglich bei jedem Wetter: Die wasserabweisende Außenseite schützt vor den Elementen, innen leitet der Stoff Feuchtigkeit ab. Durchgehender Reißverschluss, verstellbare Kordelkapuze, Rippbündchen und Kängurutasche, maschinenwaschbar.",
+        "meta_title": "Bruno Compete Hoodie in Schwarz, Größe XS",
+        "meta_description": "Bruno Compete Hoodie für Herren mit wasserabweisender Außenseite, feuchtigkeitsableitendem Innenstoff, durchgehendem Reißverschluss und Kängurutasche.",
+        "meta_keywords": "Bruno Compete Hoodie, Herren Zip Hoodie, wasserabweisend, Lauf Hoodie, Kängurutasche, Schwarz",
+        "product_type": "simple",
+        "parent_sku": "MH03"
+      }
+    },
+    {
+      "row": 114,
+      "raw": {
+        "sku": "MH04-XS-Green",
+        "name": "Frankie  Sweatshirt-XS-Green",
+        "color": "",
+        "size": "",
+        "material": "",
+        "price": "41 EUR",
+        "weight": "1",
+        "product_online": "yes",
+        "categories": "Herren/Oberteile/Hoodies",
+        "description": "",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Frankie  Sweatshirt-XS-Green",
+              "after": "Frankie Sweatshirt-XS-Green",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 2,
+          "name": "Format & Datentyp",
+          "changes": [
+            {
+              "field": "price",
+              "before": "41 EUR",
+              "after": 41,
+              "rules": [
+                "strip-currency",
+                "to-decimal"
+              ]
+            },
+            {
+              "field": "weight",
+              "before": "1",
+              "after": {
+                "value": 1,
+                "unit": "kg"
+              },
+              "rules": [
+                "assume-shop-unit-kg"
+              ]
+            },
+            {
+              "field": "product_online",
+              "before": "yes",
+              "after": true,
+              "rules": [
+                "to-boolean"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH04",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            },
+            {
+              "field": "material",
+              "before": "",
+              "after": "Fleece",
+              "rules": [
+                "inherit-from-parent"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Herren/Oberteile/Hoodies",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "ai-match-category"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 6,
+          "name": "Anreicherung",
+          "changes": [
+            {
+              "field": "meta_title",
+              "before": "",
+              "after": "Frankie Sweatshirt in Grün, Größe XS",
+              "rules": [
+                "derive-from-parent-copy"
+              ]
+            },
+            {
+              "field": "meta_description",
+              "before": "",
+              "after": "Frankie Sweatshirt aus weichem Fleece: warm im Stadion oder am Zeltplatz, mit feuchtigkeitsableitender Technologie, Rundhals und Eingrifftaschen.",
+              "rules": [
+                "derive-from-parent-copy"
+              ]
+            },
+            {
+              "field": "meta_keywords",
+              "before": "",
+              "after": "Frankie Sweatshirt, Herren Sweatshirt, Fleece Sweatshirt, Rundhals, Relaxed Fit, Grün",
+              "rules": [
+                "derive-from-parent-copy"
+              ]
+            },
+            {
+              "field": "short_description",
+              "before": "",
+              "after": "Lässig geschnittenes Rundhals-Sweatshirt aus weichem Fleece, das bei langen Nachmittagen im Stadion oder auf dem winterlichen Zeltplatz warm hält. Feuchtigkeitsableitende Technologie, Eingrifftaschen, maschinenwaschbar.",
+              "rules": [
+                "derive-from-parent-copy"
+              ]
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "stage": 5,
+          "field": "sku",
+          "message": "SKU occurs more than once with different data"
+        }
+      ],
+      "final": {
+        "sku": "MH04-XS-Green",
+        "name": "Frankie Sweatshirt-XS-Green",
+        "color": "Green",
+        "size": "XS",
+        "material": "Fleece",
+        "price": 41,
+        "weight": {
+          "value": 1,
+          "unit": "kg"
+        },
+        "product_online": true,
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "Lässig geschnittenes Rundhals-Sweatshirt aus weichem Fleece, das bei langen Nachmittagen im Stadion oder auf dem winterlichen Zeltplatz warm hält. Feuchtigkeitsableitende Technologie, Eingrifftaschen, maschinenwaschbar.",
+        "meta_title": "Frankie Sweatshirt in Grün, Größe XS",
+        "meta_description": "Frankie Sweatshirt aus weichem Fleece: warm im Stadion oder am Zeltplatz, mit feuchtigkeitsableitender Technologie, Rundhals und Eingrifftaschen.",
+        "meta_keywords": "Frankie Sweatshirt, Herren Sweatshirt, Fleece Sweatshirt, Rundhals, Relaxed Fit, Grün",
+        "product_type": "simple",
+        "parent_sku": "MH04"
+      }
+    },
+    {
+      "row": 115,
+      "raw": {
+        "sku": "MH01-XS-Gry",
+        "name": "Chaz Kangaroo Hoodie-XS-Gray",
+        "color": "",
+        "size": "x-small",
+        "material": "",
+        "price": "€52",
+        "weight": "1",
+        "product_online": "yes",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        },
+        {
+          "stage": 2,
+          "name": "Format & Datentyp",
+          "changes": [
+            {
+              "field": "price",
+              "before": "€52",
+              "after": 52,
+              "rules": [
+                "strip-currency",
+                "to-decimal"
+              ]
+            },
+            {
+              "field": "weight",
+              "before": "1",
+              "after": {
+                "value": 1,
+                "unit": "kg"
+              },
+              "rules": [
+                "assume-shop-unit-kg"
+              ]
+            },
+            {
+              "field": "product_online",
+              "before": "yes",
+              "after": true,
+              "rules": [
+                "to-boolean"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": [
+            {
+              "field": "size",
+              "before": "x-small",
+              "after": "XS",
+              "rules": [
+                "alias-table"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": []
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "product_type",
+              "before": null,
+              "after": "simple",
+              "rules": [
+                "type-from-sku"
+              ]
+            },
+            {
+              "field": "parent_sku",
+              "before": null,
+              "after": "MH01",
+              "rules": [
+                "link-parent-by-sku-prefix"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 6,
+          "name": "Anreicherung",
+          "changes": []
+        }
+      ],
+      "issues": [
+        {
+          "stage": 4,
+          "field": "sku",
+          "message": "variant SKU MH01-XS-Gry does not match PARENT-SIZE-COLOR"
+        },
+        {
+          "stage": 5,
+          "field": "sku",
+          "message": "possible duplicate of MH01-XS-Gray (SKU typo?)"
+        },
+        {
+          "stage": 6,
+          "field": "meta_title",
+          "message": "variant has no color/size to name in its title"
+        }
+      ],
+      "final": {
+        "sku": "MH01-XS-Gry",
+        "name": "Chaz Kangaroo Hoodie-XS-Gray",
+        "color": "",
+        "size": "XS",
+        "material": "",
+        "price": 52,
+        "weight": {
+          "value": 1,
+          "unit": "kg"
+        },
+        "product_online": true,
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": "",
+        "product_type": "simple",
+        "parent_sku": "MH01"
+      }
+    },
+    {
+      "row": 116,
+      "raw": {
+        "sku": " MH05-XS-Green",
+        "name": "Hollister  Backyard Sweatshirt-XS-Green",
+        "color": "",
+        "size": "",
+        "material": "",
+        "price": "52 EUR",
+        "weight": "1000g",
+        "product_online": "1",
+        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+      },
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH05-XS-Green",
+              "after": "MH05-XS-Green",
+              "rules": [
+                "trim"
+              ]
+            },
+            {
+              "field": "name",
+              "before": "Hollister  Backyard Sweatshirt-XS-Green",
+              "after": "Hollister Backyard Sweatshirt-XS-Green",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 2,
+          "name": "Format & Datentyp",
+          "changes": [
+            {
+              "field": "price",
+              "before": "52 EUR",
+              "after": 52,
+              "rules": [
+                "strip-currency",
+                "to-decimal"
+              ]
+            },
+            {
+              "field": "weight",
+              "before": "1000g",
+              "after": {
+                "value": 1,
+                "unit": "kg"
+              },
+              "rules": [
+                "split-number-unit",
+                "convert-g-to-kg"
+              ]
+            },
+            {
+              "field": "product_online",
+              "before": "1",
+              "after": true,
+              "rules": [
+                "to-boolean"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 3,
+          "name": "Werte-Standardisierung",
+          "changes": []
+        },
+        {
+          "stage": 4,
+          "name": "Attribut-Extraktion",
+          "changes": [
+            {
+              "field": "size",
+              "before": "",
+              "after": "XS",
+              "rules": [
+                "extract-from-sku"
+              ]
+            },
+            {
+              "field": "color",
+              "before": "",
+              "after": "Green",
+              "rules": [
+                "extract-from-sku"
+              ]
+            }
+          ]
+        },
+        {
+          "stage": 5,
+          "name": "Beziehungen & Dubletten",
+          "changes": [
+            {
+              "field": "sku",
+              "before": "MH05-XS-Green",
+              "after": null,
+              "rules": [
+                "drop-exact-duplicate"
+              ]
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "dropped": "exact duplicate",
+      "final": {
+        "sku": "MH05-XS-Green",
+        "name": "Hollister Backyard Sweatshirt-XS-Green",
+        "color": "Green",
+        "size": "XS",
+        "material": "",
+        "price": 52,
+        "weight": {
+          "value": 1,
+          "unit": "kg"
+        },
+        "product_online": true,
+        "categories": "Men > Tops > Hoodies & Sweatshirts",
+        "description": "",
+        "short_description": "",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
       }
     }
   ]
