@@ -1,6 +1,7 @@
 import { loadGenerated, requestGenerated } from '../generated.ts';
 import type { Change, Issue, Record_, Stage } from '../types.ts';
 import { CATEGORIES } from '../vocabulary.ts';
+import { parseVariantSku } from './stage4-extract.ts';
 
 const FILE = 'stage5-categories.json';
 const ROOT = 'Default Category';
@@ -22,6 +23,20 @@ const parents = new Map<string, Record_>();
 /** Row numbers of exact duplicates to drop, and of SKUs that occur with conflicting data. */
 const exactDuplicates = new Set<number>();
 const conflictingSkus = new Set<string>();
+/** SKU -> other SKUs that are probably the same product with a typo. */
+const nearDuplicates = new Map<string, string[]>();
+
+function editDistance(a: string, b: string): number {
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = row;
+  }
+  return prev[b.length];
+}
 
 /** Stage 5: variant -> parent links, one category tree, duplicates. */
 export const relations: Stage = {
@@ -35,6 +50,20 @@ export const relations: Stage = {
       bySku.set(sku, [...(bySku.get(sku) ?? []), rec]);
       if (!sku.includes('-')) parents.set(sku, rec);
     }
+    // Near-duplicates: SKUs of the same parent and size that differ by a typo ("MH01-XS-Gry" vs "MH01-XS-Gray").
+    // Two well-formed variant SKUs are distinct products even when close ("MH01-XS-Red" vs "MH01-S-Red").
+    const skus = [...bySku.keys()];
+    for (const a of skus) {
+      for (const b of skus) {
+        const [pa, sa] = a.split('-');
+        const [pb, sb] = b.split('-');
+        if (a < b && pa === pb && sa === sb && editDistance(a, b) <= 2 && !(parseVariantSku(a) && parseVariantSku(b))) {
+          nearDuplicates.set(a, [...(nearDuplicates.get(a) ?? []), b]);
+          nearDuplicates.set(b, [...(nearDuplicates.get(b) ?? []), a]);
+        }
+      }
+    }
+
     for (const [sku, group] of bySku) {
       if (group.length < 2) continue;
       const first = JSON.stringify(group[0].current);
@@ -57,6 +86,10 @@ export const relations: Stage = {
     }
     if (conflictingSkus.has(sku)) {
       issues.push({ stage: 5, field: 'sku', message: 'SKU occurs more than once with different data' });
+    }
+    const similar = nearDuplicates.get(sku);
+    if (similar) {
+      issues.push({ stage: 5, field: 'sku', message: `possible duplicate of ${similar.join(', ')} (SKU typo?)` });
     }
 
     // Rules: variant -> configurable parent by SKU prefix.
