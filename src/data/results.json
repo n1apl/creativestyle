@@ -550,7 +550,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>Ideal for cold-weather training or work outdoors, the Chaz Hoodie promises superior warmth with every wear. Thick material blocks out the wind as ribbed cuffs and bottom band seal in body heat.</p>\n<p>&bull; Two-tone gray heather hoodie.<br />&bull; Drawstring-adjustable hood. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>Ideal for cold-weather training or work outdoors, the Chaz Hoodie promises superior warmth with every wear. Thick material blocks out the wind as ribbed cuffs and bottom band seal in body heat.</p>\n<p>• Two-tone gray heather hoodie.<br />• Drawstring-adjustable hood. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH01",
@@ -562,7 +577,7 @@
         "weight": "1 kg",
         "product_online": "yes",
         "categories": "Men > Tops > Hoodies & Sweatshirts",
-        "description": "<p>Ideal for cold-weather training or work outdoors, the Chaz Hoodie promises superior warmth with every wear. Thick material blocks out the wind as ribbed cuffs and bottom band seal in body heat.</p>\n<p>&bull; Two-tone gray heather hoodie.<br />&bull; Drawstring-adjustable hood. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>Ideal for cold-weather training or work outdoors, the Chaz Hoodie promises superior warmth with every wear. Thick material blocks out the wind as ribbed cuffs and bottom band seal in body heat.</p>\n<p>• Two-tone gray heather hoodie.<br />• Drawstring-adjustable hood. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -587,10 +602,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH01-XS-Black ",
+              "after": "MH01-XS-Black",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH01-XS-Black ",
+        "sku": "MH01-XS-Black",
         "name": "Chaz Kangeroo Hoodie-XS-Black",
         "color": "black",
         "size": "xs",
@@ -624,7 +654,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH01-XS-Gray",
@@ -661,10 +697,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH01-XS-Orange ",
+              "after": "MH01-XS-Orange",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH01-XS-Orange ",
+        "sku": "MH01-XS-Orange",
         "name": "Chaz Kangeroo Hoodie-XS-Orange",
         "color": "",
         "size": "",
@@ -698,7 +749,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH01-S-Black",
@@ -735,7 +792,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH01-S-Gray",
@@ -772,10 +835,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH01-S-Orange ",
+              "after": "MH01-S-Orange",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH01-S-Orange ",
+        "sku": "MH01-S-Orange",
         "name": "Chaz Kangeroo Hoodie-S-Orange",
         "color": "orange",
         "size": "",
@@ -809,7 +887,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>&bull; Black pullover hoodie.<br />&bull; Soft, brushed interior. <br />&bull; Front hand pockets. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>• Black pullover hoodie.<br />• Soft, brushed interior. <br />• Front hand pockets. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH02",
@@ -821,7 +914,7 @@
         "weight": "1",
         "product_online": "Yes",
         "categories": "Men > Tops > Hoodies & Sweatshirts",
-        "description": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>&bull; Black pullover hoodie.<br />&bull; Soft, brushed interior. <br />&bull; Front hand pockets. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>This Teton Pullover Hoodie gives you more than laid-back style. It's equipped with moisture-wicking fabric to keep light and dry inside, especially in chilly-weather workouts. An elasticized hem lets you move about freely.</p>\n<p>• Black pullover hoodie.<br />• Soft, brushed interior. <br />• Front hand pockets. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -846,7 +939,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH02-XS-Black",
@@ -883,7 +982,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH02-XS-Purple",
@@ -920,10 +1025,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH02-XS-Red ",
+              "after": "MH02-XS-Red",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH02-XS-Red ",
+        "sku": "MH02-XS-Red",
         "name": "Teton Pullover Hoodie-XS-Red",
         "color": "Red",
         "size": "",
@@ -957,10 +1077,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH02-S-Black ",
+              "after": "MH02-S-Black",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH02-S-Black ",
+        "sku": "MH02-S-Black",
         "name": "Teton Pullover Hoodie-S-Black",
         "color": "BLK",
         "size": "",
@@ -994,7 +1129,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH02-S-Purple",
@@ -1031,7 +1172,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH02-S-Red",
@@ -1068,7 +1215,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>Stay comfortable and stay in the race no matter what the weather's up to. The Bruno Compete Hoodie's water-repellent exterior shields you from the elements, while advanced fabric technology inside wicks moisture to keep you dry.</p>\n<p>&bull; Full zip black hoodie pullover. <br />&bull; Adjustable drawstring hood. <br />&bull; Ribbed cuffs/waistband. <br />&bull; Kangaroo pocket. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>Stay comfortable and stay in the race no matter what the weather's up to. The Bruno Compete Hoodie's water-repellent exterior shields you from the elements, while advanced fabric technology inside wicks moisture to keep you dry.</p>\n<p>• Full zip black hoodie pullover. <br />• Adjustable drawstring hood. <br />• Ribbed cuffs/waistband. <br />• Kangaroo pocket. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH03",
@@ -1080,7 +1242,7 @@
         "weight": "1000g",
         "product_online": "1",
         "categories": "Men > Tops > Hoodies & Sweatshirts",
-        "description": "<p>Stay comfortable and stay in the race no matter what the weather's up to. The Bruno Compete Hoodie's water-repellent exterior shields you from the elements, while advanced fabric technology inside wicks moisture to keep you dry.</p>\n<p>&bull; Full zip black hoodie pullover. <br />&bull; Adjustable drawstring hood. <br />&bull; Ribbed cuffs/waistband. <br />&bull; Kangaroo pocket. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>Stay comfortable and stay in the race no matter what the weather's up to. The Bruno Compete Hoodie's water-repellent exterior shields you from the elements, while advanced fabric technology inside wicks moisture to keep you dry.</p>\n<p>• Full zip black hoodie pullover. <br />• Adjustable drawstring hood. <br />• Ribbed cuffs/waistband. <br />• Kangaroo pocket. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -1105,11 +1267,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Bruno  Compete Hoodie-XS-Black",
+              "after": "Bruno Compete Hoodie-XS-Black",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH03-XS-Black",
-        "name": "Bruno  Compete Hoodie-XS-Black",
+        "name": "Bruno Compete Hoodie-XS-Black",
         "color": "",
         "size": "",
         "material": "",
@@ -1142,7 +1319,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH03-XS-Blue",
@@ -1179,7 +1362,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH03-XS-Green",
@@ -1216,7 +1405,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH03-S-Black",
@@ -1253,10 +1448,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH03-S-Blue ",
+              "after": "MH03-S-Blue",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH03-S-Blue ",
+        "sku": "MH03-S-Blue",
         "name": "Bruno Compete Hoodie-S-Blue",
         "color": "",
         "size": "",
@@ -1290,11 +1500,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Bruno  Compete Hoodie-S-Green",
+              "after": "Bruno Compete Hoodie-S-Green",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH03-S-Green",
-        "name": "Bruno  Compete Hoodie-S-Green",
+        "name": "Bruno Compete Hoodie-S-Green",
         "color": "Green",
         "size": "",
         "material": "",
@@ -1327,11 +1552,34 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Frankie  Sweatshirt",
+              "after": "Frankie Sweatshirt",
+              "rules": [
+                "collapse-spaces"
+              ]
+            },
+            {
+              "field": "description",
+              "before": "<p>The Frankie Sweatshirt is your best friend at long afternoon stadium stints or winter trailside campsites. The soft fleece fabric keeps you toasty as moisture-wicking technology kicks in when the sun comes out.</p>\n<p>&bull; Light green crewneck sweatshirt.<br />&bull; Hand pockets.<br />&bull; Relaxed fit.<br />&bull; Machine wash/dry.</p>",
+              "after": "<p>The Frankie Sweatshirt is your best friend at long afternoon stadium stints or winter trailside campsites. The soft fleece fabric keeps you toasty as moisture-wicking technology kicks in when the sun comes out.</p>\n<p>• Light green crewneck sweatshirt.<br />• Hand pockets.<br />• Relaxed fit.<br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH04",
-        "name": "Frankie  Sweatshirt",
+        "name": "Frankie Sweatshirt",
         "color": "",
         "size": "",
         "material": "",
@@ -1339,7 +1587,7 @@
         "weight": "1000g",
         "product_online": "1",
         "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
-        "description": "<p>The Frankie Sweatshirt is your best friend at long afternoon stadium stints or winter trailside campsites. The soft fleece fabric keeps you toasty as moisture-wicking technology kicks in when the sun comes out.</p>\n<p>&bull; Light green crewneck sweatshirt.<br />&bull; Hand pockets.<br />&bull; Relaxed fit.<br />&bull; Machine wash/dry.</p>",
+        "description": "<p>The Frankie Sweatshirt is your best friend at long afternoon stadium stints or winter trailside campsites. The soft fleece fabric keeps you toasty as moisture-wicking technology kicks in when the sun comes out.</p>\n<p>• Light green crewneck sweatshirt.<br />• Hand pockets.<br />• Relaxed fit.<br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -1364,11 +1612,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Frankie  Sweatshirt-XS-Green",
+              "after": "Frankie Sweatshirt-XS-Green",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH04-XS-Green",
-        "name": "Frankie  Sweatshirt-XS-Green",
+        "name": "Frankie Sweatshirt-XS-Green",
         "color": "",
         "size": "",
         "material": "",
@@ -1401,11 +1664,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Frankie  Sweatshirt-XS-White",
+              "after": "Frankie Sweatshirt-XS-White",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH04-XS-White",
-        "name": "Frankie  Sweatshirt-XS-White",
+        "name": "Frankie Sweatshirt-XS-White",
         "color": "",
         "size": "XS",
         "material": "",
@@ -1438,11 +1716,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Frankie   Sweatshirt-XS-Yellow",
+              "after": "Frankie Sweatshirt-XS-Yellow",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH04-XS-Yellow",
-        "name": "Frankie   Sweatshirt-XS-Yellow",
+        "name": "Frankie Sweatshirt-XS-Yellow",
         "color": "",
         "size": "",
         "material": "",
@@ -1475,11 +1768,34 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH04-S-Green ",
+              "after": "MH04-S-Green",
+              "rules": [
+                "trim"
+              ]
+            },
+            {
+              "field": "name",
+              "before": "Frankie  Sweatshirt-S-Green",
+              "after": "Frankie Sweatshirt-S-Green",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH04-S-Green ",
-        "name": "Frankie  Sweatshirt-S-Green",
+        "sku": "MH04-S-Green",
+        "name": "Frankie Sweatshirt-S-Green",
         "color": "green",
         "size": "",
         "material": "S",
@@ -1512,11 +1828,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Frankie  Sweatshirt-S-White",
+              "after": "Frankie Sweatshirt-S-White",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH04-S-White",
-        "name": "Frankie  Sweatshirt-S-White",
+        "name": "Frankie Sweatshirt-S-White",
         "color": "",
         "size": "S",
         "material": "",
@@ -1549,11 +1880,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Frankie  Sweatshirt-S-Yellow",
+              "after": "Frankie Sweatshirt-S-Yellow",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH04-S-Yellow",
-        "name": "Frankie  Sweatshirt-S-Yellow",
+        "name": "Frankie Sweatshirt-S-Yellow",
         "color": "",
         "size": "s",
         "material": "",
@@ -1586,7 +1932,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>Kick off your weekend in the Hollister Backyard Sweatshirt. Whether you're raking leaves or flipping burgers, this comfy layer blocks the bite of the crisp autumn air. Puffy thick from hood to hem, it traps heat against your core.</p>\n<p>&bull; Cream crewneck sweatshirt with navy sleeves/trim.<br />&bull; Relaxed fit. <br />&bull; Ribbed cuffs and hem. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>Kick off your weekend in the Hollister Backyard Sweatshirt. Whether you're raking leaves or flipping burgers, this comfy layer blocks the bite of the crisp autumn air. Puffy thick from hood to hem, it traps heat against your core.</p>\n<p>• Cream crewneck sweatshirt with navy sleeves/trim.<br />• Relaxed fit. <br />• Ribbed cuffs and hem. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH05",
@@ -1598,7 +1959,7 @@
         "weight": "1000 g",
         "product_online": "Yes",
         "categories": "Men > Tops > Hoodies & Sweatshirts",
-        "description": "<p>Kick off your weekend in the Hollister Backyard Sweatshirt. Whether you're raking leaves or flipping burgers, this comfy layer blocks the bite of the crisp autumn air. Puffy thick from hood to hem, it traps heat against your core.</p>\n<p>&bull; Cream crewneck sweatshirt with navy sleeves/trim.<br />&bull; Relaxed fit. <br />&bull; Ribbed cuffs and hem. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>Kick off your weekend in the Hollister Backyard Sweatshirt. Whether you're raking leaves or flipping burgers, this comfy layer blocks the bite of the crisp autumn air. Puffy thick from hood to hem, it traps heat against your core.</p>\n<p>• Cream crewneck sweatshirt with navy sleeves/trim.<br />• Relaxed fit. <br />• Ribbed cuffs and hem. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -1623,7 +1984,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH05-XS-Green",
@@ -1660,7 +2027,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH05-XS-Red",
@@ -1697,7 +2070,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH05-XS-White",
@@ -1734,7 +2113,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH05-S-Green",
@@ -1771,7 +2156,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH05-S-Red",
@@ -1808,7 +2199,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH05-S-White",
@@ -1845,7 +2242,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>You don't need bells and whistles when performance speaks for itself. The full-zip Stark Fundamental Hoodie give just what you need. Hood and fleece lining keep you warm, while breathable fabric and wicking technology won't let you overheat.</p>\n<p>&bull; Navy specked full zip hoodie.<br />&bull; Ribbed cuffs, banded waist.<br />&bull; Side pockets. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>You don't need bells and whistles when performance speaks for itself. The full-zip Stark Fundamental Hoodie give just what you need. Hood and fleece lining keep you warm, while breathable fabric and wicking technology won't let you overheat.</p>\n<p>• Navy specked full zip hoodie.<br />• Ribbed cuffs, banded waist.<br />• Side pockets. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH06",
@@ -1857,7 +2269,7 @@
         "weight": "1",
         "product_online": "yes",
         "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
-        "description": "<p>You don't need bells and whistles when performance speaks for itself. The full-zip Stark Fundamental Hoodie give just what you need. Hood and fleece lining keep you warm, while breathable fabric and wicking technology won't let you overheat.</p>\n<p>&bull; Navy specked full zip hoodie.<br />&bull; Ribbed cuffs, banded waist.<br />&bull; Side pockets. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>You don't need bells and whistles when performance speaks for itself. The full-zip Stark Fundamental Hoodie give just what you need. Hood and fleece lining keep you warm, while breathable fabric and wicking technology won't let you overheat.</p>\n<p>• Navy specked full zip hoodie.<br />• Ribbed cuffs, banded waist.<br />• Side pockets. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -1882,7 +2294,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH06-XS-Black",
@@ -1919,7 +2337,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH06-XS-Blue",
@@ -1956,7 +2380,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH06-XS-Purple",
@@ -1993,11 +2423,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Stark  Fundamental Hoodie-S-Black",
+              "after": "Stark Fundamental Hoodie-S-Black",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH06-S-Black",
-        "name": "Stark  Fundamental Hoodie-S-Black",
+        "name": "Stark Fundamental Hoodie-S-Black",
         "color": "",
         "size": "",
         "material": "",
@@ -2030,7 +2475,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH06-S-Blue",
@@ -2041,7 +2501,7 @@
         "price": "42",
         "weight": "1000g",
         "product_online": "1",
-        "categories": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
@@ -2067,10 +2527,33 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH06-S-Purple ",
+              "after": "MH06-S-Purple",
+              "rules": [
+                "trim"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH06-S-Purple ",
+        "sku": "MH06-S-Purple",
         "name": "Stark Fundamental Hoodie-S-Purple",
         "color": "",
         "size": "",
@@ -2078,7 +2561,7 @@
         "price": "42,00",
         "weight": "1",
         "product_online": "1",
-        "categories": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
@@ -2104,7 +2587,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>Gray and black color blocking sets you apart as the Hero Hoodie keeps you warm on the bus, campus or cold mean streets. Slanted outsize front pockets keep your style real . . . convenient.</p>\n<p>&bull; Full-zip gray and black hoodie.<br />&bull; Ribbed hem.<br />&bull; Standard fit.<br />&bull; Drawcord hood cinch.<br />&bull; Water-resistant coating.</p>",
+              "after": "<p>Gray and black color blocking sets you apart as the Hero Hoodie keeps you warm on the bus, campus or cold mean streets. Slanted outsize front pockets keep your style real . . . convenient.</p>\n<p>• Full-zip gray and black hoodie.<br />• Ribbed hem.<br />• Standard fit.<br />• Drawcord hood cinch.<br />• Water-resistant coating.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH07",
@@ -2116,7 +2614,7 @@
         "weight": "1",
         "product_online": "1",
         "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
-        "description": "<p>Gray and black color blocking sets you apart as the Hero Hoodie keeps you warm on the bus, campus or cold mean streets. Slanted outsize front pockets keep your style real . . . convenient.</p>\n<p>&bull; Full-zip gray and black hoodie.<br />&bull; Ribbed hem.<br />&bull; Standard fit.<br />&bull; Drawcord hood cinch.<br />&bull; Water-resistant coating.</p>",
+        "description": "<p>Gray and black color blocking sets you apart as the Hero Hoodie keeps you warm on the bus, campus or cold mean streets. Slanted outsize front pockets keep your style real . . . convenient.</p>\n<p>• Full-zip gray and black hoodie.<br />• Ribbed hem.<br />• Standard fit.<br />• Drawcord hood cinch.<br />• Water-resistant coating.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -2141,7 +2639,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH07-XS-Black",
@@ -2178,7 +2682,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH07-XS-Gray",
@@ -2215,7 +2725,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH07-XS-Green",
@@ -2252,11 +2768,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Hero  Hoodie-S-Black",
+              "after": "Hero Hoodie-S-Black",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH07-S-Black",
-        "name": "Hero  Hoodie-S-Black",
+        "name": "Hero Hoodie-S-Black",
         "color": "",
         "size": "S",
         "material": "",
@@ -2289,10 +2820,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH07-S-Gray ",
+              "after": "MH07-S-Gray",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH07-S-Gray ",
+        "sku": "MH07-S-Gray",
         "name": "Hero Hoodie-S-Gray",
         "color": "",
         "size": "",
@@ -2326,7 +2872,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH07-S-Green",
@@ -2363,7 +2915,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>Chilly weather is just an excuse to throw on your toasty, handsome new Oslo Trek Hoodie. It features an adjustable drawstring hood and a kangaroo pocket for extra hand warmth. The ultra-soft, cozy lining will have you wishing for more brisk days.</p>\n<p>&bull; Brown hoodie with black detail.<br />&bull; Pullover. <br />&bull; Adjustable drawstring hood. <br />&bull; Ribbed cuffs/waistband. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>Chilly weather is just an excuse to throw on your toasty, handsome new Oslo Trek Hoodie. It features an adjustable drawstring hood and a kangaroo pocket for extra hand warmth. The ultra-soft, cozy lining will have you wishing for more brisk days.</p>\n<p>• Brown hoodie with black detail.<br />• Pullover. <br />• Adjustable drawstring hood. <br />• Ribbed cuffs/waistband. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH08",
@@ -2375,7 +2942,7 @@
         "weight": "1000g",
         "product_online": "true",
         "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
-        "description": "<p>Chilly weather is just an excuse to throw on your toasty, handsome new Oslo Trek Hoodie. It features an adjustable drawstring hood and a kangaroo pocket for extra hand warmth. The ultra-soft, cozy lining will have you wishing for more brisk days.</p>\n<p>&bull; Brown hoodie with black detail.<br />&bull; Pullover. <br />&bull; Adjustable drawstring hood. <br />&bull; Ribbed cuffs/waistband. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>Chilly weather is just an excuse to throw on your toasty, handsome new Oslo Trek Hoodie. It features an adjustable drawstring hood and a kangaroo pocket for extra hand warmth. The ultra-soft, cozy lining will have you wishing for more brisk days.</p>\n<p>• Brown hoodie with black detail.<br />• Pullover. <br />• Adjustable drawstring hood. <br />• Ribbed cuffs/waistband. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -2400,7 +2967,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH08-XS-Brown",
@@ -2437,7 +3010,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH08-XS-Purple",
@@ -2448,7 +3036,7 @@
         "price": "42 EUR",
         "weight": "1 kg",
         "product_online": "yes",
-        "categories": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
@@ -2474,7 +3062,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH08-XS-Red",
@@ -2511,7 +3105,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH08-S-Brown",
@@ -2548,7 +3148,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH08-S-Purple",
@@ -2585,11 +3191,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Oslo  Trek Hoodie-S-Red",
+              "after": "Oslo Trek Hoodie-S-Red",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH08-S-Red",
-        "name": "Oslo  Trek Hoodie-S-Red",
+        "name": "Oslo Trek Hoodie-S-Red",
         "color": "Red",
         "size": "S",
         "material": "",
@@ -2622,7 +3243,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>It took CoolTech&trade; weather apparel know-how and lots of wind-resistant fabric to get the Abominable Hoodie just right. It's aggressively warm when it needs to be, while maintaining your comfort in milder climes.</p>\n<p>&bull; Blue heather hoodie.<br />&bull; Relaxed fit. <br />&bull; Moisture-wicking. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>It took CoolTech™ weather apparel know-how and lots of wind-resistant fabric to get the Abominable Hoodie just right. It's aggressively warm when it needs to be, while maintaining your comfort in milder climes.</p>\n<p>• Blue heather hoodie.<br />• Relaxed fit. <br />• Moisture-wicking. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH09",
@@ -2634,7 +3270,7 @@
         "weight": "1",
         "product_online": "true",
         "categories": "Men > Tops > Hoodies & Sweatshirts",
-        "description": "<p>It took CoolTech&trade; weather apparel know-how and lots of wind-resistant fabric to get the Abominable Hoodie just right. It's aggressively warm when it needs to be, while maintaining your comfort in milder climes.</p>\n<p>&bull; Blue heather hoodie.<br />&bull; Relaxed fit. <br />&bull; Moisture-wicking. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>It took CoolTech™ weather apparel know-how and lots of wind-resistant fabric to get the Abominable Hoodie just right. It's aggressively warm when it needs to be, while maintaining your comfort in milder climes.</p>\n<p>• Blue heather hoodie.<br />• Relaxed fit. <br />• Moisture-wicking. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -2659,7 +3295,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH09-XS-Blue",
@@ -2696,7 +3338,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH09-XS-Green",
@@ -2733,18 +3381,41 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Abominable  Hoodie-XS-Red",
+              "after": "Abominable Hoodie-XS-Red",
+              "rules": [
+                "collapse-spaces"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH09-XS-Red",
-        "name": "Abominable  Hoodie-XS-Red",
+        "name": "Abominable Hoodie-XS-Red",
         "color": "Red",
         "size": "",
         "material": "",
         "price": "69.00",
         "weight": "1",
         "product_online": "1",
-        "categories": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
         "description": "",
         "short_description": "",
         "meta_title": "",
@@ -2770,7 +3441,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH09-S-Blue",
@@ -2807,7 +3484,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH09-S-Green",
@@ -2844,7 +3527,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH09-S-Red",
@@ -2881,19 +3570,50 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Mach Street Sweatshirt ",
+              "after": "Mach Street Sweatshirt",
+              "rules": [
+                "trim"
+              ]
+            },
+            {
+              "field": "categories",
+              "before": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
+              "after": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+              "rules": [
+                "decode-html-entities"
+              ]
+            },
+            {
+              "field": "description",
+              "before": "<p>From hard streets to asphalt track, the Mach Street Sweatshirt holds up to wear and wind and rain. An infusion of performance and stylish comfort, with moisture-wicking LumaTech&trade; fabric, it's bound to become an everyday part of your active lifestyle</p>\n<p>&bull; Navy heather crewneck sweatshirt.<br />&bull; LumaTech&trade; moisture-wicking fabric.<br />&bull; Antimicrobial, odor-resistant.<br />&bull; Zip hand pockets.<br />&bull; Chafe-resistant flatlock seams.<br />&bull; Rib-knit cuffs and hem.</p>",
+              "after": "<p>From hard streets to asphalt track, the Mach Street Sweatshirt holds up to wear and wind and rain. An infusion of performance and stylish comfort, with moisture-wicking LumaTech™ fabric, it's bound to become an everyday part of your active lifestyle</p>\n<p>• Navy heather crewneck sweatshirt.<br />• LumaTech™ moisture-wicking fabric.<br />• Antimicrobial, odor-resistant.<br />• Zip hand pockets.<br />• Chafe-resistant flatlock seams.<br />• Rib-knit cuffs and hem.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH10",
-        "name": "Mach Street Sweatshirt ",
+        "name": "Mach Street Sweatshirt",
         "color": "",
         "size": "",
         "material": "",
         "price": "€62",
         "weight": "1000g",
         "product_online": "Yes",
-        "categories": "Default Category/Men/Tops/Hoodies &amp; Sweatshirts",
-        "description": "<p>From hard streets to asphalt track, the Mach Street Sweatshirt holds up to wear and wind and rain. An infusion of performance and stylish comfort, with moisture-wicking LumaTech&trade; fabric, it's bound to become an everyday part of your active lifestyle</p>\n<p>&bull; Navy heather crewneck sweatshirt.<br />&bull; LumaTech&trade; moisture-wicking fabric.<br />&bull; Antimicrobial, odor-resistant.<br />&bull; Zip hand pockets.<br />&bull; Chafe-resistant flatlock seams.<br />&bull; Rib-knit cuffs and hem.</p>",
+        "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
+        "description": "<p>From hard streets to asphalt track, the Mach Street Sweatshirt holds up to wear and wind and rain. An infusion of performance and stylish comfort, with moisture-wicking LumaTech™ fabric, it's bound to become an everyday part of your active lifestyle</p>\n<p>• Navy heather crewneck sweatshirt.<br />• LumaTech™ moisture-wicking fabric.<br />• Antimicrobial, odor-resistant.<br />• Zip hand pockets.<br />• Chafe-resistant flatlock seams.<br />• Rib-knit cuffs and hem.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -2918,7 +3638,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH10-XS-Black",
@@ -2955,7 +3681,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH10-XS-Blue",
@@ -2992,11 +3724,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Mach  Street Sweatshirt -XS-Red",
+              "after": "Mach Street Sweatshirt -XS-Red",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH10-XS-Red",
-        "name": "Mach  Street Sweatshirt -XS-Red",
+        "name": "Mach Street Sweatshirt -XS-Red",
         "color": "",
         "size": "",
         "material": "",
@@ -3029,10 +3776,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH10-S-Black ",
+              "after": "MH10-S-Black",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH10-S-Black ",
+        "sku": "MH10-S-Black",
         "name": "Mach Street Sweatshirt -S-Black",
         "color": "",
         "size": "",
@@ -3066,7 +3828,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH10-S-Blue",
@@ -3103,7 +3871,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH10-S-Red",
@@ -3140,11 +3914,34 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Grayson Crewneck Sweatshirt ",
+              "after": "Grayson Crewneck Sweatshirt",
+              "rules": [
+                "trim"
+              ]
+            },
+            {
+              "field": "description",
+              "before": "<p>The Grayson Crewneck Sweatshirt gives you that ageless, classic look &ndash; a style that comes back around nearly every season. What's more, its performance and temp-control values are always in vogue.</p>\n<p>&bull; Cream crewneck sweatshirt with black accents.<br />&bull; 80% cotton/20% polyester fleece. <br />&bull; Patterned knit hood lining. <br />&bull; Knit cuffs and waist. <br />&bull; Pouch pocket. <br />&bull; Curl edged seam detail</p>",
+              "after": "<p>The Grayson Crewneck Sweatshirt gives you that ageless, classic look – a style that comes back around nearly every season. What's more, its performance and temp-control values are always in vogue.</p>\n<p>• Cream crewneck sweatshirt with black accents.<br />• 80% cotton/20% polyester fleece. <br />• Patterned knit hood lining. <br />• Knit cuffs and waist. <br />• Pouch pocket. <br />• Curl edged seam detail</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH11",
-        "name": "Grayson Crewneck Sweatshirt ",
+        "name": "Grayson Crewneck Sweatshirt",
         "color": "",
         "size": "",
         "material": "",
@@ -3152,7 +3949,7 @@
         "weight": "1000g",
         "product_online": "yes",
         "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
-        "description": "<p>The Grayson Crewneck Sweatshirt gives you that ageless, classic look &ndash; a style that comes back around nearly every season. What's more, its performance and temp-control values are always in vogue.</p>\n<p>&bull; Cream crewneck sweatshirt with black accents.<br />&bull; 80% cotton/20% polyester fleece. <br />&bull; Patterned knit hood lining. <br />&bull; Knit cuffs and waist. <br />&bull; Pouch pocket. <br />&bull; Curl edged seam detail</p>",
+        "description": "<p>The Grayson Crewneck Sweatshirt gives you that ageless, classic look – a style that comes back around nearly every season. What's more, its performance and temp-control values are always in vogue.</p>\n<p>• Cream crewneck sweatshirt with black accents.<br />• 80% cotton/20% polyester fleece. <br />• Patterned knit hood lining. <br />• Knit cuffs and waist. <br />• Pouch pocket. <br />• Curl edged seam detail</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -3177,7 +3974,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH11-XS-Orange",
@@ -3214,11 +4017,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Grayson  Crewneck Sweatshirt -XS-Red",
+              "after": "Grayson Crewneck Sweatshirt -XS-Red",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH11-XS-Red",
-        "name": "Grayson  Crewneck Sweatshirt -XS-Red",
+        "name": "Grayson Crewneck Sweatshirt -XS-Red",
         "color": "",
         "size": "",
         "material": "",
@@ -3251,7 +4069,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH11-XS-White",
@@ -3288,7 +4112,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH11-S-Orange",
@@ -3325,7 +4155,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH11-S-Red",
@@ -3362,7 +4198,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH11-S-White",
@@ -3399,11 +4241,34 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Ajax Full-Zip Sweatshirt ",
+              "after": "Ajax Full-Zip Sweatshirt",
+              "rules": [
+                "trim"
+              ]
+            },
+            {
+              "field": "description",
+              "before": "<p>The Ajax Full-Zip Sweatshirt makes the optimal layering or outer piece for archers, golfers, hikers and virtually any other sportsmen. Not only does it have top-notch moisture-wicking abilities, but the tight-weave fabric also prevents pilling from repeated wash-and-wear cycles.</p>\n<p>&bull; Mint striped full zip hoodie.<br />&bull; 100% bonded polyester fleece.<br />&bull; Pouch pocket.<br />&bull; Rib cuffs and hem. <br />&bull; Machine washable.</p>",
+              "after": "<p>The Ajax Full-Zip Sweatshirt makes the optimal layering or outer piece for archers, golfers, hikers and virtually any other sportsmen. Not only does it have top-notch moisture-wicking abilities, but the tight-weave fabric also prevents pilling from repeated wash-and-wear cycles.</p>\n<p>• Mint striped full zip hoodie.<br />• 100% bonded polyester fleece.<br />• Pouch pocket.<br />• Rib cuffs and hem. <br />• Machine washable.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH12",
-        "name": "Ajax Full-Zip Sweatshirt ",
+        "name": "Ajax Full-Zip Sweatshirt",
         "color": "",
         "size": "",
         "material": "",
@@ -3411,7 +4276,7 @@
         "weight": "1000g",
         "product_online": "yes",
         "categories": "Default Category/Men/Tops/Hoodies & Sweatshirts",
-        "description": "<p>The Ajax Full-Zip Sweatshirt makes the optimal layering or outer piece for archers, golfers, hikers and virtually any other sportsmen. Not only does it have top-notch moisture-wicking abilities, but the tight-weave fabric also prevents pilling from repeated wash-and-wear cycles.</p>\n<p>&bull; Mint striped full zip hoodie.<br />&bull; 100% bonded polyester fleece.<br />&bull; Pouch pocket.<br />&bull; Rib cuffs and hem. <br />&bull; Machine washable.</p>",
+        "description": "<p>The Ajax Full-Zip Sweatshirt makes the optimal layering or outer piece for archers, golfers, hikers and virtually any other sportsmen. Not only does it have top-notch moisture-wicking abilities, but the tight-weave fabric also prevents pilling from repeated wash-and-wear cycles.</p>\n<p>• Mint striped full zip hoodie.<br />• 100% bonded polyester fleece.<br />• Pouch pocket.<br />• Rib cuffs and hem. <br />• Machine washable.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -3436,7 +4301,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH12-XS-Blue",
@@ -3473,7 +4344,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH12-XS-Green",
@@ -3510,10 +4387,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH12-XS-Red ",
+              "after": "MH12-XS-Red",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH12-XS-Red ",
+        "sku": "MH12-XS-Red",
         "name": "Ajax Full-Zip Sweatshirt -XS-Red",
         "color": "",
         "size": "",
@@ -3547,10 +4439,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MH12-S-Blue ",
+              "after": "MH12-S-Blue",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MH12-S-Blue ",
+        "sku": "MH12-S-Blue",
         "name": "Ajax Full-Zip Sweatshirt -S-Blue",
         "color": "Blue",
         "size": "",
@@ -3584,7 +4491,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH12-S-Green",
@@ -3621,7 +4534,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH12-S-Red",
@@ -3658,7 +4577,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>For cold-weather training or post-game layering, you need something more than a basic fleece. Our Marco Lightweight Active Hoodie brings both style and performance to the plate, court, or touchline. The smooth-faced, brushed-back fabric blocks wind and traps body heat, while integrated Cocona&reg; fibers pull moisture away.</p>\n<p>&bull; Light blue heather full zip hoodie.<br />&bull; Fitted flatlock seams.<br />&bull; Matching lining and drawstring. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>For cold-weather training or post-game layering, you need something more than a basic fleece. Our Marco Lightweight Active Hoodie brings both style and performance to the plate, court, or touchline. The smooth-faced, brushed-back fabric blocks wind and traps body heat, while integrated Cocona® fibers pull moisture away.</p>\n<p>• Light blue heather full zip hoodie.<br />• Fitted flatlock seams.<br />• Matching lining and drawstring. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH13",
@@ -3670,7 +4604,7 @@
         "weight": "1",
         "product_online": "1",
         "categories": "Herren/Oberteile/Hoodies & Sweatshirts",
-        "description": "<p>For cold-weather training or post-game layering, you need something more than a basic fleece. Our Marco Lightweight Active Hoodie brings both style and performance to the plate, court, or touchline. The smooth-faced, brushed-back fabric blocks wind and traps body heat, while integrated Cocona&reg; fibers pull moisture away.</p>\n<p>&bull; Light blue heather full zip hoodie.<br />&bull; Fitted flatlock seams.<br />&bull; Matching lining and drawstring. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>For cold-weather training or post-game layering, you need something more than a basic fleece. Our Marco Lightweight Active Hoodie brings both style and performance to the plate, court, or touchline. The smooth-faced, brushed-back fabric blocks wind and traps body heat, while integrated Cocona® fibers pull moisture away.</p>\n<p>• Light blue heather full zip hoodie.<br />• Fitted flatlock seams.<br />• Matching lining and drawstring. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -3695,7 +4629,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH13-XS-Blue",
@@ -3732,7 +4672,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH13-XS-Green",
@@ -3769,7 +4715,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH13-XS-Lavender",
@@ -3806,7 +4758,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH13-S-Blue",
@@ -3843,7 +4801,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH13-S-Green",
@@ -3880,7 +4844,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MH13-S-Lavender",
@@ -3917,7 +4887,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>The smooth nylon shell around the Beaumont Summit Kit combats wind, reinforced with a cold-fighting brushed fleece layer. The jacket is reversible, giving you a new look for the return trek. Ample pocket space rounds out this hiker's paradise package.</p>\n<p>&bull; Yellow full zip rain jacket.<br />&bull; Full-zip front. <br />&bull; Stand-up collar. <br />&bull; Elasticized cuffs. <br />&bull; Machine wash/dry.</p>",
+              "after": "<p>The smooth nylon shell around the Beaumont Summit Kit combats wind, reinforced with a cold-fighting brushed fleece layer. The jacket is reversible, giving you a new look for the return trek. Ample pocket space rounds out this hiker's paradise package.</p>\n<p>• Yellow full zip rain jacket.<br />• Full-zip front. <br />• Stand-up collar. <br />• Elasticized cuffs. <br />• Machine wash/dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ01",
@@ -3929,7 +4914,7 @@
         "weight": "1000g",
         "product_online": "Yes",
         "categories": "Default Category/Men/Tops/Jackets",
-        "description": "<p>The smooth nylon shell around the Beaumont Summit Kit combats wind, reinforced with a cold-fighting brushed fleece layer. The jacket is reversible, giving you a new look for the return trek. Ample pocket space rounds out this hiker's paradise package.</p>\n<p>&bull; Yellow full zip rain jacket.<br />&bull; Full-zip front. <br />&bull; Stand-up collar. <br />&bull; Elasticized cuffs. <br />&bull; Machine wash/dry.</p>",
+        "description": "<p>The smooth nylon shell around the Beaumont Summit Kit combats wind, reinforced with a cold-fighting brushed fleece layer. The jacket is reversible, giving you a new look for the return trek. Ample pocket space rounds out this hiker's paradise package.</p>\n<p>• Yellow full zip rain jacket.<br />• Full-zip front. <br />• Stand-up collar. <br />• Elasticized cuffs. <br />• Machine wash/dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -3954,7 +4939,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ01-XS-Orange",
@@ -3991,7 +4982,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ01-XS-Red",
@@ -4028,7 +5025,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ01-XS-Yellow",
@@ -4065,7 +5068,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ01-S-Orange",
@@ -4102,7 +5111,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ01-S-Red",
@@ -4139,10 +5154,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MJ01-S-Yellow ",
+              "after": "MJ01-S-Yellow",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MJ01-S-Yellow ",
+        "sku": "MJ01-S-Yellow",
         "name": "Beaumont Summit Kit-S-Yellow",
         "color": "Yellow",
         "size": "",
@@ -4176,7 +5206,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>Boldly face high winds, frigid temps and stormy weather the whole winter through in the Hyperion Elements Jacket. LumaTech&trade; insulating technology helps maintain your core temperature and wick sweat. The smooth shell is water repellent and quilted to retain body heat.</p>\n<p>&bull; Lime 1/4 zip pullover.<br />&bull; Split pocket. <br />&bull; Thumb holes. <br />&bull; Machine wash/hang to dry.</p>",
+              "after": "<p>Boldly face high winds, frigid temps and stormy weather the whole winter through in the Hyperion Elements Jacket. LumaTech™ insulating technology helps maintain your core temperature and wick sweat. The smooth shell is water repellent and quilted to retain body heat.</p>\n<p>• Lime 1/4 zip pullover.<br />• Split pocket. <br />• Thumb holes. <br />• Machine wash/hang to dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ02",
@@ -4188,7 +5233,7 @@
         "weight": "1 kg",
         "product_online": "true",
         "categories": "Default Category/Men/Tops/Jackets",
-        "description": "<p>Boldly face high winds, frigid temps and stormy weather the whole winter through in the Hyperion Elements Jacket. LumaTech&trade; insulating technology helps maintain your core temperature and wick sweat. The smooth shell is water repellent and quilted to retain body heat.</p>\n<p>&bull; Lime 1/4 zip pullover.<br />&bull; Split pocket. <br />&bull; Thumb holes. <br />&bull; Machine wash/hang to dry.</p>",
+        "description": "<p>Boldly face high winds, frigid temps and stormy weather the whole winter through in the Hyperion Elements Jacket. LumaTech™ insulating technology helps maintain your core temperature and wick sweat. The smooth shell is water repellent and quilted to retain body heat.</p>\n<p>• Lime 1/4 zip pullover.<br />• Split pocket. <br />• Thumb holes. <br />• Machine wash/hang to dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -4213,10 +5258,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MJ02-XS-Green ",
+              "after": "MJ02-XS-Green",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MJ02-XS-Green ",
+        "sku": "MJ02-XS-Green",
         "name": "Hyperion Elements Jacket-XS-Green",
         "color": "",
         "size": "",
@@ -4250,7 +5310,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ02-XS-Orange",
@@ -4287,7 +5353,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ02-XS-Red",
@@ -4324,10 +5396,25 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "sku",
+              "before": " MJ02-S-Green ",
+              "after": "MJ02-S-Green",
+              "rules": [
+                "trim"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
-        "sku": " MJ02-S-Green ",
+        "sku": "MJ02-S-Green",
         "name": "Hyperion Elements Jacket-S-Green",
         "color": "Green",
         "size": "",
@@ -4361,7 +5448,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ02-S-Orange",
@@ -4398,7 +5491,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ02-S-Red",
@@ -4435,7 +5534,22 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "description",
+              "before": "<p>Aside from sealed seams to keep moisture out and body heat in, the Kenobi Trail Vest is all about media convenience. Use your phone and music player without ever taking it out of its cozy compartment: an attached remote on the left chest lets you change songs, pause and raise/lower volume.</p>\n<p>&bull; Black 1/4 zip pullover with royal zipper. <br />&bull; Adjustable hood and sleeve cuffs. <br />&bull; Machine wash/air dry.</p>",
+              "after": "<p>Aside from sealed seams to keep moisture out and body heat in, the Kenobi Trail Vest is all about media convenience. Use your phone and music player without ever taking it out of its cozy compartment: an attached remote on the left chest lets you change songs, pause and raise/lower volume.</p>\n<p>• Black 1/4 zip pullover with royal zipper. <br />• Adjustable hood and sleeve cuffs. <br />• Machine wash/air dry.</p>",
+              "rules": [
+                "decode-html-entities"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ04",
@@ -4447,7 +5561,7 @@
         "weight": "1000 g",
         "product_online": "1",
         "categories": "Default Category/Men/Tops/Jackets",
-        "description": "<p>Aside from sealed seams to keep moisture out and body heat in, the Kenobi Trail Vest is all about media convenience. Use your phone and music player without ever taking it out of its cozy compartment: an attached remote on the left chest lets you change songs, pause and raise/lower volume.</p>\n<p>&bull; Black 1/4 zip pullover with royal zipper. <br />&bull; Adjustable hood and sleeve cuffs. <br />&bull; Machine wash/air dry.</p>",
+        "description": "<p>Aside from sealed seams to keep moisture out and body heat in, the Kenobi Trail Vest is all about media convenience. Use your phone and music player without ever taking it out of its cozy compartment: an attached remote on the left chest lets you change songs, pause and raise/lower volume.</p>\n<p>• Black 1/4 zip pullover with royal zipper. <br />• Adjustable hood and sleeve cuffs. <br />• Machine wash/air dry.</p>",
         "short_description": "",
         "meta_title": "",
         "meta_description": "",
@@ -4472,7 +5586,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ04-XS-Black",
@@ -4509,11 +5629,26 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": [
+            {
+              "field": "name",
+              "before": "Kenobi  Trail Jacket-XS-Blue",
+              "after": "Kenobi Trail Jacket-XS-Blue",
+              "rules": [
+                "collapse-spaces"
+              ]
+            }
+          ]
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ04-XS-Blue",
-        "name": "Kenobi  Trail Jacket-XS-Blue",
+        "name": "Kenobi Trail Jacket-XS-Blue",
         "color": "blue",
         "size": "",
         "material": "",
@@ -4546,7 +5681,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ04-XS-Purple",
@@ -4583,7 +5724,13 @@
         "meta_description": "",
         "meta_keywords": ""
       },
-      "stages": [],
+      "stages": [
+        {
+          "stage": 1,
+          "name": "Syntaktische Bereinigung",
+          "changes": []
+        }
+      ],
       "issues": [],
       "final": {
         "sku": "MJ04-S-Black",

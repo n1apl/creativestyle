@@ -4,12 +4,13 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { parseCsv } from './csv.ts';
 import { profile, printProfile } from './stages/stage0-profile.ts';
+import { syntactic } from './stages/stage1-syntactic.ts';
 import type { Product, Record_, Stage, Value } from './types.ts';
 
 const INPUT = 'data/input/magento_messy_input_100.csv';
 const OUTPUT = 'src/data/results.json';
 
-const STAGES: Stage[] = [];
+const STAGES: Stage[] = [syntactic];
 
 const [header, ...body] = parseCsv(readFileSync(INPUT, 'utf8'));
 const rows: Product[] = body
@@ -29,8 +30,20 @@ const records: Record_[] = rows.map((raw, i) => ({
 
 const show = (v: Value) => (v !== null && typeof v === 'object' ? `${v.value} ${v.unit}` : JSON.stringify(v));
 
+/** For long strings, show only a window around the first difference. */
+function showChange(before: Value, after: Value): string {
+  if (typeof before !== 'string' || typeof after !== 'string' || (before.length < 70 && after.length < 70)) {
+    return `${show(before)} -> ${show(after)}`;
+  }
+  let i = 0;
+  while (i < before.length && before[i] === after[i]) i++;
+  const from = Math.max(0, i - 25);
+  const cut = (s: string) => (from > 0 ? '…' : '') + JSON.stringify(s.slice(from, from + 60)).slice(1, -1) + '…';
+  return `"${cut(before)}" -> "${cut(after)}"`;
+}
+
 for (const stage of STAGES) {
-  const ruleCounts = new Map<string, { count: number; examples: string[] }>();
+  const ruleCounts = new Map<string, { count: number; examples: { field: string; text: string }[] }>();
   for (const rec of records) {
     const { changes, issues = [] } = stage.apply(rec);
     rec.stages.push({ stage: stage.stage, name: stage.name, changes });
@@ -39,9 +52,7 @@ for (const stage of STAGES) {
       for (const rule of ch.rules) {
         const e = ruleCounts.get(rule) ?? { count: 0, examples: [] };
         e.count++;
-        if (e.examples.length < 3) {
-          e.examples.push(`row ${rec.row} ${ch.field}: ${show(ch.before)} -> ${show(ch.after)}`);
-        }
+        e.examples.push({ field: ch.field, text: `row ${rec.row} ${ch.field}: ${showChange(ch.before, ch.after)}` });
         ruleCounts.set(rule, e);
       }
     }
@@ -49,8 +60,12 @@ for (const stage of STAGES) {
   const touched = records.filter((r) => r.stages.at(-1)!.changes.length > 0).length;
   console.log(`\n=== Stage ${stage.stage}: ${stage.name} (${touched}/${records.length} rows changed) ===`);
   for (const [rule, e] of ruleCounts) {
-    console.log(`\n  ${rule}: ${e.count} fields`);
-    for (const ex of e.examples) console.log(`    ${ex.length > 160 ? ex.slice(0, 157) + '...' : ex}`);
+    const fields = [...new Set(e.examples.map((x) => x.field))];
+    // 3 examples: first one of each field, then fill up in input order.
+    const firstPerField = fields.map((f) => e.examples.find((x) => x.field === f)!);
+    const picked = [...new Set([...firstPerField, ...e.examples])].slice(0, 3);
+    console.log(`\n  ${rule}: ${e.count} fields (${fields.join(', ')})`);
+    for (const ex of picked) console.log(`    ${ex.text}`);
   }
 }
 
