@@ -5,7 +5,7 @@
 import Mono from './Mono.astro';
 import { fieldLabel, formatValue, products, visible, type Product } from '../lib/results';
 
-/** The importable product the pipeline changed the most: most fields, then most stages. */
+/** The validated product the pipeline changed the most: most fields, then most stages. */
 function pick(): Product {
   const score = (p: Product) => {
     const fields = new Set<string>();

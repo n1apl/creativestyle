@@ -6,7 +6,7 @@ import { REVIEW_REASONS, data, examples, fieldLabel, formatValue, products, type
 const { ok, review, dropped } = data.summary;
 const total = ok + review + dropped;
 const bars = [
-  { label: 'bereit für den Import', n: ok, cls: 'bg-after' },
+  { label: 'ohne Befund', n: ok, cls: 'bg-after' },
   { label: 'zur Prüfung', n: review, cls: 'bg-amber-500' },
   { label: 'als Dublette entfernt', n: dropped, cls: 'bg-muted' },
 ];
@@ -35,7 +35,7 @@ const diff = conflict && twin
 <StageSection
   n={7}
   kinds={['Regeln']}
-  result={`${ok} von ${total} Zeilen importfähig, ${review} für einen Menschen markiert`}
+  result={`${ok} von ${total} Zeilen ohne Befund, ${review} für einen Menschen markiert`}
 >
   <Fragment slot="source">
     Manche Fehler werden erst sichtbar, wenn alles andere sauber ist. Eine Größe ist in der Spalte Material gelandet,

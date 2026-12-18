@@ -82,7 +82,7 @@ for (const stage of STAGES) {
 for (const rec of records) rec.status = rec.dropped ? 'dropped' : rec.issues.length ? 'review' : 'ok';
 const summary = { ok: 0, review: 0, dropped: 0 };
 for (const rec of records) summary[rec.status!]++;
-console.log(`\n=== Result: ${summary.ok} ready for import, ${summary.review} need review, ${summary.dropped} dropped ===`);
+console.log(`\n=== Result: ${summary.ok} passed validation, ${summary.review} need review, ${summary.dropped} dropped ===`);
 
 const allIssues = records.filter((r) => !r.dropped).flatMap((r) => r.issues.map((i) => ({ row: r.row, ...i })));
 if (allIssues.length) {

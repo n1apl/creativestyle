@@ -32,7 +32,7 @@ export type Record_ = {
   issues: Issue[];
   /** Set when the row is removed from the output (e.g. exact duplicate); says why. */
   dropped?: string;
-  /** Final verdict after stage 7: ready for import, needs a human, or removed. */
+  /** Final verdict after stage 7: passed validation, needs a human, or removed. */
   status?: 'ok' | 'review' | 'dropped';
 };
 
