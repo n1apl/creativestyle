@@ -3,6 +3,7 @@ import { column, data, products } from '../lib/results';
 import { STAGES, anchor } from '../lib/stages';
 import { statSync } from 'node:fs';
 import CsvPreview from './CsvPreview.astro';
+import { Icon } from 'astro-icon/components';
 
 const rows = data.profile.rows;
 const INPUT_FILE = 'magento_messy_input_100.csv';
@@ -15,19 +16,19 @@ const stats = [
 ];
 
 const sources = [
-  ['ERP- und Warenwirtschaftsexporte', 'mit eigenen Zahlen-, Einheiten- und Ja/Nein-Formaten.'],
-  ['Lieferantentabellen aus Excel', 'mit deutschem Dezimalkomma, Währungszeichen und Leerzeichen am Zellenrand.'],
-  ['Handpflege im Shop-Admin', 'jede Person schreibt „Black“ ein bisschen anders: black, BLK, Schwarz.'],
-  ['Übersetzungen und Shop-Migrationen', 'die Kategoriepfade halb übersetzt und mit Tippfehlern zurücklassen.'],
-  ['Mehrfache Importe', 'aus verschiedenen Quellen, die dieselbe SKU zweimal anlegen, mal identisch, mal mit anderem Preis.'],
+  ['lucide:database', 'ERP- und Warenwirtschaftsexporte', 'mit eigenen Zahlen-, Einheiten- und Ja/Nein-Formaten.'],
+  ['lucide:table', 'Lieferantentabellen aus Excel', 'mit deutschem Dezimalkomma, Währungszeichen und Leerzeichen am Zellenrand.'],
+  ['lucide:pencil', 'Handpflege im Shop-Admin', 'jede Person schreibt „Black“ ein bisschen anders: black, BLK, Schwarz.'],
+  ['lucide:languages', 'Übersetzungen und Shop-Migrationen', 'die Kategoriepfade halb übersetzt und mit Tippfehlern zurücklassen.'],
+  ['lucide:copy-plus', 'Mehrfache Importe', 'aus verschiedenen Quellen, die dieselbe SKU zweimal anlegen, mal identisch, mal mit anderem Preis.'],
 ];
 
 const problems = [
-  ['Filter finden nichts.', 'Wer in der Navigation nach „Black“ filtert, sieht die Produkte mit „blk“ nicht.'],
-  ['Importe brechen ab oder speichern Falsches.', 'Aus „52,00“ wird je nach System 52 oder 5200.'],
-  ['Varianten hängen lose.', 'Ohne saubere Größe und Farbe kann Magento keine konfigurierbaren Produkte bauen.'],
-  ['Suchmaschinen raten.', 'Ohne Meta-Titel und -Beschreibung baut sich Google selbst ein Snippet zusammen.'],
-  ['Dubletten überschreiben sich.', 'Zwei Zeilen mit derselben SKU und verschiedenen Preisen: Welcher gilt im Shop?'],
+  ['lucide:filter-x', 'Filter finden nichts.', 'Wer in der Navigation nach „Black“ filtert, sieht die Produkte mit „blk“ nicht.'],
+  ['lucide:triangle-alert', 'Importe brechen ab oder speichern Falsches.', 'Aus „52,00“ wird je nach System 52 oder 5200.'],
+  ['lucide:unlink', 'Varianten hängen lose.', 'Ohne saubere Größe und Farbe kann Magento keine konfigurierbaren Produkte bauen.'],
+  ['lucide:search-x', 'Suchmaschinen raten.', 'Ohne Meta-Titel und -Beschreibung baut sich Google selbst ein Snippet zusammen.'],
+  ['lucide:copy', 'Dubletten überschreiben sich.', 'Zwei Zeilen mit derselben SKU und verschiedenen Preisen: Welcher gilt im Shop?'],
 ];
 ---
 
@@ -97,8 +98,11 @@ const problems = [
       hinterlässt ihre eigenen Spuren:
     </p>
     <ul class="mt-5 space-y-3">
-      {sources.map(([t, d]) => (
-        <li class="border-l-2 border-line pl-4 leading-relaxed"><strong class="font-semibold">{t}</strong> {d}</li>
+      {sources.map(([icon, t, d]) => (
+        <li class="flex gap-3 leading-relaxed">
+          <Icon name={icon} class="size-5 shrink-0 text-accent mt-0.5" aria-hidden="true" />
+          <span><strong class="font-semibold">{t}</strong> {d}</span>
+        </li>
       ))}
     </ul>
   </div>
@@ -108,8 +112,11 @@ const problems = [
       Unsaubere Daten fallen nicht im Export auf, sondern später, im Shop und an der Kasse:
     </p>
     <ul class="mt-5 space-y-3">
-      {problems.map(([t, d]) => (
-        <li class="border-l-2 border-accent/40 pl-4 leading-relaxed"><strong class="font-semibold">{t}</strong> {d}</li>
+      {problems.map(([icon, t, d]) => (
+        <li class="flex gap-3 leading-relaxed">
+          <Icon name={icon} class="size-5 shrink-0 text-accent mt-0.5" aria-hidden="true" />
+          <span><strong class="font-semibold">{t}</strong> {d}</span>
+        </li>
       ))}
     </ul>
   </div>
@@ -133,7 +140,8 @@ const problems = [
         {
           STAGES.map((s) => (
             <li>
-              <a href={`#${anchor(s.n)}`} class="group flex gap-2 py-1 text-sm hover:text-white">
+              <a href={`#${anchor(s.n)}`} class="group flex items-start gap-2 py-1 text-sm hover:text-white">
+                <Icon name={s.icon} class="size-5 shrink-0 text-accent" aria-hidden="true" />
                 <span class="font-mono text-paper/50 group-hover:text-accent">{s.n}</span>
                 <span>{s.title}</span>
               </a>
