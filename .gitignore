@@ -22,3 +22,7 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# full-resolution originals of the page illustrations (the site uses the .webp)
+public/image1.png
+public/image2.png
