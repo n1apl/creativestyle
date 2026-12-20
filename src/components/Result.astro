@@ -1,6 +1,7 @@
 ---
 // Closing: the cleaned catalog, previewed like the raw export in the intro and downloadable.
 import CsvPreview from './CsvPreview.astro';
+import Gain from './Gain.astro';
 import { Icon } from 'astro-icon/components';
 import { data } from '../lib/results';
 import { RESULT_COLUMNS, RESULT_FILE, resultCsv, resultProducts, resultRow } from '../lib/export';
@@ -73,6 +74,8 @@ const COLS = ['sku', 'product_type', 'parent_sku', 'name', 'color', 'size', 'mat
       </p>
     </aside>
   </CsvPreview>
+
+  <Gain />
 
   <figure id="fazit" class="reveal mx-auto mb-16 flex max-w-2xl flex-col items-center px-5 text-center sm:px-8">
     <img

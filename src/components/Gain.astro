@@ -1,0 +1,99 @@
+---
+// The business gain in percentages: how much manual review the pipeline saves.
+// Pure HTML/CSS bars, no chart library, no JS.
+import { Icon } from 'astro-icon/components';
+
+const bars = [
+  { label: 'Ohne Pipeline', value: 100, note: 'alles manuell prüfen', tone: 'bg-line text-ink' },
+  { label: 'Mit Pipeline', value: 19, note: 'gezielte Prüfung mit strukturierten Hinweisen', tone: 'bg-accent text-paper' },
+];
+
+const kpis = [
+  { from: '100%', to: '19%', label: 'manuelle Durchsicht' },
+  { to: '81%', label: 'Produkte automatisch bereinigt' },
+  { from: '0%', to: '99%', label: 'Produkte mit SEO-Feldern' },
+  { to: '100%', label: 'einheitliche Formate (Preis, Gewicht, Online-Status)' },
+];
+
+const details = [
+  ['lucide:copy-x', '3 exakte Dubletten entfernt, 4 widersprüchliche gezielt markiert'],
+  ['lucide:palette', '128 Attributwerte (Farbe/Größe) aus Produktnamen rekonstruiert'],
+  ['lucide:folder-tree', '11 Kategorie-Schreibweisen auf 2 saubere Pfade'],
+];
+---
+
+<section class="mx-auto max-w-5xl px-5 pb-16 sm:px-8" aria-labelledby="gewinn">
+  <p class="reveal font-mono text-xs tracking-widest text-accent uppercase">Unterm Strich</p>
+  <h2 id="gewinn" class="reveal mt-2 text-2xl font-bold tracking-tight">Der Gewinn</h2>
+  <p class="reveal mt-1 max-w-2xl leading-relaxed text-muted">
+    Manueller Prüfaufwand für den gesamten Katalog, vorher und nachher.
+  </p>
+
+  <figure class="reveal mt-6 rounded-xl border border-line bg-white p-5 sm:p-6">
+    <figcaption class="sr-only">Manueller Prüfaufwand: ohne Pipeline 100 %, mit Pipeline 19 %.</figcaption>
+    <dl class="space-y-5">
+      {
+        bars.map((b) => (
+          <div>
+            <dt class="flex items-baseline justify-between gap-3 text-sm font-semibold">
+              {b.label}
+              <span class="font-mono text-2xl font-semibold tabular-nums sm:text-3xl">{b.value}%</span>
+            </dt>
+            <dd class="mt-2">
+              <div class="h-9 w-full rounded-md bg-paper">
+                <div class:list={['gain-bar h-full rounded-md', b.tone]} style={`--w:${b.value}%`} />
+              </div>
+              <p class="mt-1.5 text-sm text-muted">{b.note}</p>
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+  </figure>
+  <p class="reveal mt-3 max-w-2xl leading-relaxed">
+    Und die verbleibenden 19% werden nicht blind geprüft — jede Zeile trägt den Grund, warum ein Mensch draufschauen
+    soll.
+  </p>
+
+  <dl class="mt-8 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+    {
+      kpis.map((k) => (
+        <div class="reveal bg-paper p-5">
+          <dt class="sr-only">{k.label}</dt>
+          <dd class="font-mono text-3xl font-semibold tabular-nums">
+            {k.from && <span class="text-muted">{k.from} → </span>}
+            <span class="text-accent">{k.to}</span>
+          </dd>
+          <dd class="mt-1 text-sm leading-snug text-muted">{k.label}</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <ul class="reveal mt-6 space-y-2 text-sm leading-relaxed">
+    {
+      details.map(([icon, text]) => (
+        <li class="flex gap-3">
+          <Icon name={icon} class="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
+          {text}
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<style>
+  .gain-bar {
+    width: var(--w);
+  }
+  /* Grow the bars when the figure scrolls in; static without JS or with reduced motion. */
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.js-reveal) .gain-bar {
+      width: 0;
+      transition: width 0.9s ease-out 0.2s;
+    }
+    :global(.js-reveal .is-visible) .gain-bar {
+      width: var(--w);
+    }
+  }
+</style>
