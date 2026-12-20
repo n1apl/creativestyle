@@ -1,18 +1,26 @@
 ---
 // Illustrative estimate: what the 100% -> 19% review drop means on a real-size catalog.
-// Figures derived from 50,000 products x 1 min x 15 EUR/h; hard-coded on purpose.
+// Derived from 50,000 products x 1 min each (19% = 9,500 min with the pipeline),
+// costed at the 2026 German minimum wage and at a realistic editor rate. Hard-coded on purpose.
 const blocks = [
   {
     title: 'Aufwand',
     before: { value: '~104 Arbeitstage', note: 'alle 50.000 Produkte manuell (~5 Monate Vollzeit)' },
     after: { value: '~20 Arbeitstage', note: 'nur die ~19% zur gezielten Prüfung (~1 Monat)' },
     delta: '~84 Arbeitstage gespart',
+    wide: true,
   },
   {
-    title: 'Kosten',
-    before: { value: '~12.500 €', note: 'manuelle Durchsicht' },
-    after: { value: '~2.375 €', note: 'nur die gezielte Prüfung' },
-    delta: '~10.125 € gespart — pro Katalogdurchlauf',
+    title: 'Kosten · Mindestlohn 13,90 €/h',
+    before: { value: '~11.580 €', note: 'manuelle Durchsicht' },
+    after: { value: '~2.200 €', note: 'nur die gezielte Prüfung' },
+    delta: '~9.380 € gespart — konservativ gerechnet',
+  },
+  {
+    title: 'Kosten · Redaktion 30 €/h',
+    before: { value: '~25.000 €', note: 'manuelle Durchsicht' },
+    after: { value: '~4.750 €', note: 'nur die gezielte Prüfung' },
+    delta: '~20.250 € gespart — realistischer Satz',
   },
 ];
 ---
@@ -20,12 +28,15 @@ const blocks = [
 <div class="reveal mt-10 rounded-xl border border-dashed border-muted/50 p-5 sm:p-6" aria-labelledby="skalierung">
   <p class="font-mono text-xs tracking-widest text-muted uppercase">Schätzung · zur Veranschaulichung</p>
   <h3 id="skalierung" class="mt-2 text-xl font-bold tracking-tight">Was das bei einem echten Katalog bedeutet</h3>
-  <p class="mt-1 text-sm text-muted">Rechenbeispiel: 50.000 Produkte, 1 Minute Prüfung pro Produkt, 15 € Stundenlohn.</p>
+  <p class="mt-1 text-sm text-muted">
+    Rechenbeispiel: 50.000 Produkte, 1 Minute Prüfung pro Produkt. Kosten pro Katalogdurchlauf, einmal zum Mindestlohn,
+    einmal zu einem realistischen Redaktionssatz.
+  </p>
 
   <div class="mt-5 grid gap-4 md:grid-cols-2">
     {
       blocks.map((b) => (
-        <section class="overflow-hidden rounded-xl border border-line bg-white" aria-label={b.title}>
+        <section class:list={['overflow-hidden rounded-xl border border-line bg-white', b.wide && 'md:col-span-2']} aria-label={b.title}>
           <h4 class="px-5 pt-4 font-mono text-xs tracking-widest text-muted uppercase">{b.title}</h4>
           <dl class="grid grid-cols-2 gap-px bg-line">
             {[
@@ -46,10 +57,6 @@ const blocks = [
   </div>
 
   <p class="mt-4 text-sm leading-relaxed text-muted">
-    Zu Mindestlohn gerechnet. Redakteure kosten in der Regel etwa das Doppelte — dann rund 20.000 € Ersparnis pro
-    Durchlauf.
-  </p>
-  <p class="mt-2 text-sm leading-relaxed text-muted">
     Und die verbleibenden 19% werden nicht blind geprüft — jede Zeile trägt den Grund, warum ein Mensch draufschauen
     soll.
   </p>
