@@ -2,6 +2,7 @@
 // The business gain in percentages: how much manual review the pipeline saves.
 // Pure HTML/CSS bars, no chart library, no JS.
 import { Icon } from 'astro-icon/components';
+import Scale from './Scale.astro';
 
 const bars = [
   { label: 'Ohne Pipeline', value: 100, note: 'alles manuell prüfen', tone: 'bg-line text-ink' },
@@ -50,10 +51,8 @@ const details = [
       }
     </dl>
   </figure>
-  <p class="reveal mt-3 max-w-2xl leading-relaxed">
-    Und die verbleibenden 19% werden nicht blind geprüft — jede Zeile trägt den Grund, warum ein Mensch draufschauen
-    soll.
-  </p>
+
+  <Scale />
 
   <dl class="mt-8 grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
     {
